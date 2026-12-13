@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_understand/audio_you_understood_f.mp3",
         "audio/en/verbs/en_audio_to_understand/audio_they_understood_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_understand/ex_i_understood_the_question_m.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_you_understood_the_problem_m.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_he_understood_the_situation_m.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_we_understood_the_plan_m.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_you_understood_the_task_m.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_they_understood_the_rules_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_understand/ex_i_understood_the_question_f.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_you_understood_the_problem_f.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_he_understood_the_situation_f.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_we_understood_the_plan_f.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_you_understood_the_task_f.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_they_understood_the_rules_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_understand/audio_you_understand_f.mp3",
         "audio/en/verbs/en_audio_to_understand/audio_they_understand_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_understand/ex_i_understand_the_question_m.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_you_understand_the_problem_m.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_he_understands_the_situation_m.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_we_understand_the_plan_m.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_you_understand_the_task_m.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_they_understand_the_rules_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_understand/ex_i_understand_the_question_f.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_you_understand_the_problem_f.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_he_understands_the_situation_f.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_we_understand_the_plan_f.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_you_understand_the_task_f.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_they_understand_the_rules_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_understand/audio_you_will_understand_f.mp3",
         "audio/en/verbs/en_audio_to_understand/audio_they_will_understand_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_understand/ex_i_will_understand_the_question_m.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_you_will_understand_the_problem_m.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_he_will_understand_the_situation_m.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_we_will_understand_the_plan_m.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_you_will_understand_the_task_m.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_they_will_understand_the_rules_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_understand/ex_i_will_understand_the_question_f.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_you_will_understand_the_problem_f.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_he_will_understand_the_situation_f.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_we_will_understand_the_plan_f.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_you_will_understand_the_task_f.mp3",
+        "audio/en/verbs/en_audio_to_understand/ex_they_will_understand_the_rules_f.mp3"
+      ]
+    }
   }
 }

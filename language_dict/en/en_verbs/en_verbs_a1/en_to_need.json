@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_need/audio_you_needed_f.mp3",
         "audio/en/verbs/en_audio_to_need/audio_they_needed_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_need/ex_i_needed_help_m.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_you_needed_time_m.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_he_needed_money_m.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_we_needed_support_m.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_you_needed_advice_m.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_they_needed_rest_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_need/ex_i_needed_help_f.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_you_needed_time_f.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_he_needed_money_f.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_we_needed_support_f.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_you_needed_advice_f.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_they_needed_rest_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_need/audio_you_need_f.mp3",
         "audio/en/verbs/en_audio_to_need/audio_they_need_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_need/ex_i_need_help_m.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_you_need_time_m.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_he_needs_money_m.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_we_need_support_m.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_you_need_advice_m.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_they_need_rest_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_need/ex_i_need_help_f.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_you_need_time_f.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_he_needs_money_f.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_we_need_support_f.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_you_need_advice_f.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_they_need_rest_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_need/audio_you_will_need_f.mp3",
         "audio/en/verbs/en_audio_to_need/audio_they_will_need_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_need/ex_i_will_need_help_m.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_you_will_need_time_m.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_he_will_need_money_m.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_we_will_need_support_m.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_you_will_need_advice_m.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_they_will_need_rest_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_need/ex_i_will_need_help_f.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_you_will_need_time_f.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_he_will_need_money_f.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_we_will_need_support_f.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_you_will_need_advice_f.mp3",
+        "audio/en/verbs/en_audio_to_need/ex_they_will_need_rest_f.mp3"
+      ]
+    }
   }
 }

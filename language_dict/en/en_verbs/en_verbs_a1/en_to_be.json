@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_be/audio_you_were_f.mp3",
         "audio/en/verbs/en_audio_to_be/audio_they_were_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_be/ex_i_was_in_the_park_m.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_you_were_tired_m.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_he_was_happy_m.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_we_were_at_home_m.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_you_were_late_m.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_they_were_friendly_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_be/ex_i_was_in_the_park_f.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_you_were_tired_f.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_he_was_happy_f.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_we_were_at_home_f.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_you_were_late_f.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_they_were_friendly_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_be/audio_you_are_f.mp3",
         "audio/en/verbs/en_audio_to_be/audio_they_are_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_be/ex_i_am_tired_m.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_you_are_friendly_m.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_he_is_happy_m.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_we_are_at_home_m.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_you_are_late_m.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_they_are_friendly_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_be/ex_i_am_tired_f.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_you_are_friendly_f.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_he_is_happy_f.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_we_are_at_home_f.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_you_are_late_f.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_they_are_friendly_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_be/audio_you_will_be_f.mp3",
         "audio/en/verbs/en_audio_to_be/audio_they_will_be_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_be/ex_i_will_be_there_m.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_you_will_be_happy_m.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_he_will_be_here_m.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_we_will_be_there_m.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_you_will_be_late_m.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_they_will_be_ready_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_be/ex_i_will_be_there_f.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_you_will_be_happy_f.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_he_will_be_here_f.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_we_will_be_there_f.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_you_will_be_late_f.mp3",
+        "audio/en/verbs/en_audio_to_be/ex_they_will_be_ready_f.mp3"
+      ]
+    }
   }
 }

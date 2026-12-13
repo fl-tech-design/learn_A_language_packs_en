@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_like/audio_you_liked_f.mp3",
         "audio/en/verbs/en_audio_to_like/audio_they_liked_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_like/ex_i_liked_chocolate_m.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_you_liked_ice_cream_m.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_he_liked_pizza_m.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_we_liked_the_movie_m.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_you_liked_the_book_m.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_they_liked_the_music_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_like/ex_i_liked_chocolate_f.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_you_liked_ice_cream_f.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_he_liked_pizza_f.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_we_liked_the_movie_f.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_you_liked_the_book_f.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_they_liked_the_music_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_like/audio_you_like_f.mp3",
         "audio/en/verbs/en_audio_to_like/audio_they_like_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_like/ex_i_like_chocolate_m.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_you_like_ice_cream_m.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_he_likes_pizza_m.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_we_like_the_movie_m.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_you_like_the_book_m.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_they_like_the_music_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_like/ex_i_like_chocolate_f.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_you_like_ice_cream_f.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_he_likes_pizza_f.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_we_like_the_movie_f.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_you_like_the_book_f.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_they_like_the_music_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_like/audio_you_will_like_f.mp3",
         "audio/en/verbs/en_audio_to_like/audio_they_will_like_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_like/ex_i_will_like_chocolate_m.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_you_will_like_ice_cream_m.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_he_will_like_pizza_m.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_we_will_like_the_movie_m.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_you_will_like_the_book_m.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_they_will_like_the_music_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_like/ex_i_will_like_chocolate_f.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_you_will_like_ice_cream_f.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_he_will_like_pizza_f.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_we_will_like_the_movie_f.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_you_will_like_the_book_f.mp3",
+        "audio/en/verbs/en_audio_to_like/ex_they_will_like_the_music_f.mp3"
+      ]
+    }
   }
 }

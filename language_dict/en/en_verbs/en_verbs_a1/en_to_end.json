@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_end/audio_you_ended_f.mp3",
         "audio/en/verbs/en_audio_to_end/audio_they_ended_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_end/ex_i_ended_the_meeting_m.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_you_ended_the_call_m.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_he_ended_the_show_m.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_we_ended_the_party_m.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_you_ended_the_game_m.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_they_ended_the_event_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_end/ex_i_ended_the_meeting_f.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_you_ended_the_call_f.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_he_ended_the_show_f.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_we_ended_the_party_f.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_you_ended_the_game_f.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_they_ended_the_event_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_end/audio_you_end_f.mp3",
         "audio/en/verbs/en_audio_to_end/audio_they_end_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_end/ex_i_end_the_meeting_m.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_you_end_the_call_m.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_he_ends_the_show_m.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_we_end_the_party_m.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_you_end_the_game_m.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_they_end_the_event_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_end/ex_i_end_the_meeting_f.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_you_end_the_call_f.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_he_ends_the_show_f.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_we_end_the_party_f.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_you_end_the_game_f.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_they_end_the_event_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_end/audio_you_will_end_f.mp3",
         "audio/en/verbs/en_audio_to_end/audio_they_will_end_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_end/ex_i_will_end_the_meeting_m.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_you_will_end_the_call_m.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_he_will_end_the_show_m.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_we_will_end_the_party_m.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_you_will_end_the_game_m.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_they_will_end_the_event_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_end/ex_i_will_end_the_meeting_f.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_you_will_end_the_call_f.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_he_will_end_the_show_f.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_we_will_end_the_party_f.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_you_will_end_the_game_f.mp3",
+        "audio/en/verbs/en_audio_to_end/ex_they_will_end_the_event_f.mp3"
+      ]
+    }
   }
 }

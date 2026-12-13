@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_open/audio_you_opened_f.mp3",
         "audio/en/verbs/en_audio_to_open/audio_they_opened_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_open/ex_i_opened_the_door_m.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_you_opened_the_window_m.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_he_opened_the_box_m.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_we_opened_the_package_m.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_you_opened_the_doors_m.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_they_opened_the_windows_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_open/ex_i_opened_the_door_f.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_you_opened_the_window_f.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_he_opened_the_box_f.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_we_opened_the_package_f.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_you_opened_the_doors_f.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_they_opened_the_windows_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_open/audio_you_open_f.mp3",
         "audio/en/verbs/en_audio_to_open/audio_they_open_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_open/ex_i_open_the_door_m.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_you_open_the_window_m.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_he_opens_the_box_m.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_we_open_the_package_m.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_you_open_the_doors_m.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_they_open_the_windows_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_open/ex_i_open_the_door_f.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_you_open_the_window_f.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_he_opens_the_box_f.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_we_open_the_package_f.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_you_open_the_doors_f.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_they_open_the_windows_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_open/audio_you_will_open_f.mp3",
         "audio/en/verbs/en_audio_to_open/audio_they_will_open_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_open/ex_i_will_open_the_door_m.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_you_will_open_the_window_m.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_he_will_open_the_box_m.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_we_will_open_the_package_m.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_you_will_open_the_doors_m.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_they_will_open_the_windows_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_open/ex_i_will_open_the_door_f.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_you_will_open_the_window_f.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_he_will_open_the_box_f.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_we_will_open_the_package_f.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_you_will_open_the_doors_f.mp3",
+        "audio/en/verbs/en_audio_to_open/ex_they_will_open_the_windows_f.mp3"
+      ]
+    }
   }
 }

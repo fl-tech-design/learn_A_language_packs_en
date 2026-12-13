@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_work/audio_you_worked_f.mp3",
         "audio/en/verbs/en_audio_to_work/audio_they_worked_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_work/ex_i_worked_in_an_office_m.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_you_worked_hard_m.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_he_worked_in_a_factory_m.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_we_worked_together_m.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_you_worked_late_m.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_they_worked_on_a_project_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_work/ex_i_worked_in_an_office_f.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_you_worked_hard_f.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_he_worked_in_a_factory_f.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_we_worked_together_f.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_you_worked_late_f.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_they_worked_on_a_project_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_work/audio_you_work_f.mp3",
         "audio/en/verbs/en_audio_to_work/audio_they_work_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_work/ex_i_work_in_an_office_m.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_you_work_hard_m.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_he_works_in_a_factory_m.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_we_work_together_m.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_you_work_late_m.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_they_work_on_a_project_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_work/ex_i_work_in_an_office_f.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_you_work_hard_f.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_he_works_in_a_factory_f.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_we_work_together_f.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_you_work_late_f.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_they_work_on_a_project_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_work/audio_you_will_work_f.mp3",
         "audio/en/verbs/en_audio_to_work/audio_they_will_work_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_work/ex_i_will_work_in_an_office_m.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_you_will_work_hard_m.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_he_will_work_in_a_factory_m.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_we_will_work_together_m.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_you_will_work_late_m.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_they_will_work_on_a_project_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_work/ex_i_will_work_in_an_office_f.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_you_will_work_hard_f.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_he_will_work_in_a_factory_f.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_we_will_work_together_f.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_you_will_work_late_f.mp3",
+        "audio/en/verbs/en_audio_to_work/ex_they_will_work_on_a_project_f.mp3"
+      ]
+    }
   }
 }

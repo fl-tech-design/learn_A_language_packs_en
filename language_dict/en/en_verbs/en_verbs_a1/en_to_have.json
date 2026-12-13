@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_have/audio_you_had_f.mp3",
         "audio/en/verbs/en_audio_to_have/audio_they_had_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_have/ex_i_had_a_dog_m.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_you_had_a_car_m.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_he_had_a_book_m.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_we_had_time_m.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_you_had_fun_m.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_they_had_a_house_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_have/ex_i_had_a_dog_f.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_you_had_a_car_f.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_he_had_a_book_f.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_we_had_time_f.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_you_had_fun_f.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_they_had_a_house_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_have/audio_you_have_f.mp3",
         "audio/en/verbs/en_audio_to_have/audio_they_have_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_have/ex_i_have_a_cat_m.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_you_have_a_pen_m.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_he_has_a_bike_m.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_we_have_time_m.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_you_have_fun_m.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_they_have_a_house_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_have/ex_i_have_a_cat_f.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_you_have_a_pen_f.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_he_has_a_bike_f.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_we_have_time_f.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_you_have_fun_f.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_they_have_a_house_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_have/audio_you_will_have_f.mp3",
         "audio/en/verbs/en_audio_to_have/audio_they_will_have_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_have/ex_i_will_have_a_car_m.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_you_will_have_time_m.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_he_will_have_a_bike_m.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_we_will_have_fun_m.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_you_will_have_a_house_m.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_they_will_have_time_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_have/ex_i_will_have_a_car_f.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_you_will_have_time_f.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_he_will_have_a_bike_f.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_we_will_have_fun_f.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_you_will_have_a_house_f.mp3",
+        "audio/en/verbs/en_audio_to_have/ex_they_will_have_time_f.mp3"
+      ]
+    }
   }
 }

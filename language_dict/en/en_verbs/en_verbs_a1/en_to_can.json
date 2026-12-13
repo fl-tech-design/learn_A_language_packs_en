@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_can/audio_you_could_f.mp3",
         "audio/en/verbs/en_audio_to_can/audio_they_could_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_can/ex_i_could_swim_m.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_you_could_dance_m.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_he_could_sing_m.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_we_could_play_m.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_you_could_run_m.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_they_could_laugh_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_can/ex_i_could_swim_f.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_you_could_dance_f.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_he_could_sing_f.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_we_could_play_f.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_you_could_run_f.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_they_could_laugh_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_can/audio_you_can_f.mp3",
         "audio/en/verbs/en_audio_to_can/audio_they_can_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_can/ex_i_can_swim_m.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_you_can_dance_m.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_he_can_sing_m.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_we_can_play_m.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_you_can_run_m.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_they_can_laugh_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_can/ex_i_can_swim_f.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_you_can_dance_f.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_he_can_sing_f.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_we_can_play_f.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_you_can_run_f.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_they_can_laugh_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_can/audio_you_will_be_able_to_f.mp3",
         "audio/en/verbs/en_audio_to_can/audio_they_will_be_able_to_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_can/ex_i_will_be_able_to_swim_m.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_you_will_be_able_to_dance_m.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_he_will_be_able_to_sing_m.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_we_will_be_able_to_play_m.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_you_will_be_able_to_run_m.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_they_will_be_able_to_laugh_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_can/ex_i_will_be_able_to_swim_f.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_you_will_be_able_to_dance_f.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_he_will_be_able_to_sing_f.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_we_will_be_able_to_play_f.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_you_will_be_able_to_run_f.mp3",
+        "audio/en/verbs/en_audio_to_can/ex_they_will_be_able_to_laugh_f.mp3"
+      ]
+    }
   }
 }

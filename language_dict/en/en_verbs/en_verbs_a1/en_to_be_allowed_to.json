@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_be_allowed_to/audio_you_were_allowed_to_f.mp3",
         "audio/en/verbs/en_audio_to_be_allowed_to/audio_they_were_allowed_to_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_i_was_allowed_to_go_m.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_you_were_allowed_to_stay_m.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_he_was_allowed_to_play_m.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_we_were_allowed_to_leave_m.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_you_were_allowed_to_speak_m.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_they_were_allowed_to_laugh_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_i_was_allowed_to_go_f.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_you_were_allowed_to_stay_f.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_he_was_allowed_to_play_f.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_we_were_allowed_to_leave_f.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_you_were_allowed_to_speak_f.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_they_were_allowed_to_laugh_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_be_allowed_to/audio_you_are_allowed_to_f.mp3",
         "audio/en/verbs/en_audio_to_be_allowed_to/audio_they_are_allowed_to_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_i_am_allowed_to_go_m.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_you_are_allowed_to_stay_m.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_he_is_allowed_to_play_m.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_we_are_allowed_to_leave_m.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_you_are_allowed_to_speak_m.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_they_are_allowed_to_laugh_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_i_am_allowed_to_go_f.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_you_are_allowed_to_stay_f.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_he_is_allowed_to_play_f.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_we_are_allowed_to_leave_f.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_you_are_allowed_to_speak_f.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_they_are_allowed_to_laugh_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_be_allowed_to/audio_you_will_be_allowed_to_f.mp3",
         "audio/en/verbs/en_audio_to_be_allowed_to/audio_they_will_be_allowed_to_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_i_will_be_allowed_to_go_m.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_you_will_be_allowed_to_stay_m.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_he_will_be_allowed_to_play_m.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_we_will_be_allowed_to_leave_m.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_you_will_be_allowed_to_speak_m.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_they_will_be_allowed_to_laugh_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_i_will_be_allowed_to_go_f.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_you_will_be_allowed_to_stay_f.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_he_will_be_allowed_to_play_f.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_we_will_be_allowed_to_leave_f.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_you_will_be_allowed_to_speak_f.mp3",
+        "audio/en/verbs/en_audio_to_be_allowed_to/ex_they_will_be_allowed_to_laugh_f.mp3"
+      ]
+    }
   }
 }

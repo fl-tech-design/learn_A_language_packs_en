@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_want/audio_you_wanted_f.mp3",
         "audio/en/verbs/en_audio_to_want/audio_they_wanted_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_want/ex_i_wanted_an_ice_cream_m.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_you_wanted_a_book_m.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_he_wanted_a_car_m.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_we_wanted_a_break_m.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_you_wanted_a_snack_m.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_they_wanted_a_drink_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_want/ex_i_wanted_an_ice_cream_f.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_you_wanted_a_book_f.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_he_wanted_a_car_f.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_we_wanted_a_break_f.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_you_wanted_a_snack_f.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_they_wanted_a_drink_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_want/audio_you_want_f.mp3",
         "audio/en/verbs/en_audio_to_want/audio_they_want_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_want/ex_i_want_an_ice_cream_m.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_you_want_a_book_m.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_he_wants_a_car_m.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_we_want_a_break_m.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_you_want_a_snack_m.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_they_want_a_drink_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_want/ex_i_want_an_ice_cream_f.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_you_want_a_book_f.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_he_wants_a_car_f.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_we_want_a_break_f.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_you_want_a_snack_f.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_they_want_a_drink_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_want/audio_you_will_want_f.mp3",
         "audio/en/verbs/en_audio_to_want/audio_they_will_want_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_want/ex_i_will_want_an_ice_cream_m.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_you_will_want_a_book_m.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_he_will_want_a_car_m.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_we_will_want_a_break_m.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_you_will_want_a_snack_m.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_they_will_want_a_drink_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_want/ex_i_will_want_an_ice_cream_f.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_you_will_want_a_book_f.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_he_will_want_a_car_f.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_we_will_want_a_break_f.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_you_will_want_a_snack_f.mp3",
+        "audio/en/verbs/en_audio_to_want/ex_they_will_want_a_drink_f.mp3"
+      ]
+    }
   }
 }

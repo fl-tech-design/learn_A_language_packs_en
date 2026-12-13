@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_live/audio_you_lived_f.mp3",
         "audio/en/verbs/en_audio_to_live/audio_they_lived_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_live/ex_i_lived_in_berlin_m.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_you_lived_in_a_house_m.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_he_lived_in_a_flat_m.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_we_lived_together_m.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_you_lived_in_the_city_m.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_they_lived_in_a_village_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_live/ex_i_lived_in_berlin_f.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_you_lived_in_a_house_f.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_he_lived_in_a_flat_f.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_we_lived_together_f.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_you_lived_in_the_city_f.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_they_lived_in_a_village_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_live/audio_you_live_f.mp3",
         "audio/en/verbs/en_audio_to_live/audio_they_live_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_live/ex_i_live_in_berlin_m.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_you_live_in_a_house_m.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_he_lives_in_a_flat_m.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_we_live_together_m.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_you_live_in_the_city_m.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_they_live_in_a_village_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_live/ex_i_live_in_berlin_f.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_you_live_in_a_house_f.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_he_lives_in_a_flat_f.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_we_live_together_f.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_you_live_in_the_city_f.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_they_live_in_a_village_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_live/audio_you_will_live_f.mp3",
         "audio/en/verbs/en_audio_to_live/audio_they_will_live_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_live/ex_i_will_live_in_berlin_m.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_you_will_live_in_a_house_m.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_he_will_live_in_a_flat_m.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_we_will_live_together_m.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_you_will_live_in_the_city_m.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_they_will_live_in_a_village_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_live/ex_i_will_live_in_berlin_f.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_you_will_live_in_a_house_f.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_he_will_live_in_a_flat_f.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_we_will_live_together_f.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_you_will_live_in_the_city_f.mp3",
+        "audio/en/verbs/en_audio_to_live/ex_they_will_live_in_a_village_f.mp3"
+      ]
+    }
   }
 }

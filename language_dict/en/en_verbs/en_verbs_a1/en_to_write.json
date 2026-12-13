@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_write/audio_you_wrote_f.mp3",
         "audio/en/verbs/en_audio_to_write/audio_they_wrote_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_write/ex_i_wrote_a_letter_m.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_you_wrote_a_story_m.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_he_wrote_a_poem_m.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_we_wrote_a_book_m.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_you_wrote_a_note_m.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_they_wrote_a_report_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_write/ex_i_wrote_a_letter_f.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_you_wrote_a_story_f.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_he_wrote_a_poem_f.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_we_wrote_a_book_f.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_you_wrote_a_note_f.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_they_wrote_a_report_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_write/audio_you_write_f.mp3",
         "audio/en/verbs/en_audio_to_write/audio_they_write_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_write/ex_i_write_a_letter_m.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_you_write_a_story_m.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_he_writes_a_poem_m.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_we_write_a_book_m.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_you_write_a_note_m.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_they_write_a_report_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_write/ex_i_write_a_letter_f.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_you_write_a_story_f.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_he_writes_a_poem_f.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_we_write_a_book_f.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_you_write_a_note_f.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_they_write_a_report_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_write/audio_you_will_write_f.mp3",
         "audio/en/verbs/en_audio_to_write/audio_they_will_write_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_write/ex_i_will_write_a_letter_m.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_you_will_write_a_story_m.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_he_will_write_a_poem_m.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_we_will_write_a_book_m.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_you_will_write_a_note_m.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_they_will_write_a_report_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_write/ex_i_will_write_a_letter_f.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_you_will_write_a_story_f.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_he_will_write_a_poem_f.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_we_will_write_a_book_f.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_you_will_write_a_note_f.mp3",
+        "audio/en/verbs/en_audio_to_write/ex_they_will_write_a_report_f.mp3"
+      ]
+    }
   }
 }

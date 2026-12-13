@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_close/audio_you_closed_f.mp3",
         "audio/en/verbs/en_audio_to_close/audio_they_closed_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_close/ex_i_closed_the_door_m.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_you_closed_the_window_m.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_he_closed_the_box_m.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_we_closed_the_package_m.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_you_closed_the_doors_m.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_they_closed_the_windows_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_close/ex_i_closed_the_door_f.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_you_closed_the_window_f.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_he_closed_the_box_f.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_we_closed_the_package_f.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_you_closed_the_doors_f.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_they_closed_the_windows_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_close/audio_you_close_f.mp3",
         "audio/en/verbs/en_audio_to_close/audio_they_close_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_close/ex_i_close_the_door_m.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_you_close_the_window_m.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_he_closes_the_box_m.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_we_close_the_package_m.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_you_close_the_doors_m.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_they_close_the_windows_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_close/ex_i_close_the_door_f.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_you_close_the_window_f.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_he_closes_the_box_f.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_we_close_the_package_f.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_you_close_the_doors_f.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_they_close_the_windows_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_close/audio_you_will_close_f.mp3",
         "audio/en/verbs/en_audio_to_close/audio_they_will_close_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_close/ex_i_will_close_the_door_m.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_you_will_close_the_window_m.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_he_will_close_the_box_m.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_we_will_close_the_package_m.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_you_will_close_the_doors_m.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_they_will_close_the_windows_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_close/ex_i_will_close_the_door_f.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_you_will_close_the_window_f.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_he_will_close_the_box_f.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_we_will_close_the_package_f.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_you_will_close_the_doors_f.mp3",
+        "audio/en/verbs/en_audio_to_close/ex_they_will_close_the_windows_f.mp3"
+      ]
+    }
   }
 }

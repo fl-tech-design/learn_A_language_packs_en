@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_must/audio_you_had_to_f.mp3",
         "audio/en/verbs/en_audio_to_must/audio_they_had_to_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_must/ex_i_had_to_work_m.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_you_had_to_study_m.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_he_had_to_leave_m.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_we_had_to_wait_m.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_you_had_to_help_m.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_they_had_to_stay_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_must/ex_i_had_to_work_f.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_you_had_to_study_f.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_he_had_to_leave_f.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_we_had_to_wait_f.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_you_had_to_help_f.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_they_had_to_stay_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_must/audio_you_must_f.mp3",
         "audio/en/verbs/en_audio_to_must/audio_they_must_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_must/ex_i_must_work_m.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_you_must_study_m.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_he_must_leave_m.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_we_must_wait_m.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_you_must_help_m.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_they_must_stay_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_must/ex_i_must_work_f.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_you_must_study_f.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_he_must_leave_f.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_we_must_wait_f.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_you_must_help_f.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_they_must_stay_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_must/audio_you_will_have_to_f.mp3",
         "audio/en/verbs/en_audio_to_must/audio_they_will_have_to_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_must/ex_i_will_have_to_work_m.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_you_will_have_to_study_m.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_he_will_have_to_leave_m.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_we_will_have_to_wait_m.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_you_will_have_to_help_m.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_they_will_have_to_stay_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_must/ex_i_will_have_to_work_f.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_you_will_have_to_study_f.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_he_will_have_to_leave_f.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_we_will_have_to_wait_f.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_you_will_have_to_help_f.mp3",
+        "audio/en/verbs/en_audio_to_must/ex_they_will_have_to_stay_f.mp3"
+      ]
+    }
   }
 }

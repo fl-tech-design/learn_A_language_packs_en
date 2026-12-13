@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_find/audio_you_found_f.mp3",
         "audio/en/verbs/en_audio_to_find/audio_they_found_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_find/ex_i_found_my_key_m.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_you_found_your_phone_m.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_he_found_his_wallet_m.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_we_found_the_solution_m.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_you_found_the_keys_m.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_they_found_the_cat_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_find/ex_i_found_my_key_f.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_you_found_your_phone_f.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_he_found_his_wallet_f.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_we_found_the_solution_f.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_you_found_the_keys_f.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_they_found_the_cat_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_find/audio_you_find_f.mp3",
         "audio/en/verbs/en_audio_to_find/audio_they_find_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_find/ex_i_find_my_key_m.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_you_find_your_phone_m.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_he_finds_his_wallet_m.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_we_find_the_solution_m.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_you_find_the_keys_m.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_they_find_the_cat_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_find/ex_i_find_my_key_f.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_you_find_your_phone_f.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_he_finds_his_wallet_f.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_we_find_the_solution_f.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_you_find_the_keys_f.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_they_find_the_cat_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_find/audio_you_will_find_f.mp3",
         "audio/en/verbs/en_audio_to_find/audio_they_will_find_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_find/ex_i_will_find_my_key_m.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_you_will_find_your_phone_m.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_he_will_find_his_wallet_m.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_we_will_find_the_solution_m.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_you_will_find_the_keys_m.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_they_will_find_the_cat_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_find/ex_i_will_find_my_key_f.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_you_will_find_your_phone_f.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_he_will_find_his_wallet_f.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_we_will_find_the_solution_f.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_you_will_find_the_keys_f.mp3",
+        "audio/en/verbs/en_audio_to_find/ex_they_will_find_the_cat_f.mp3"
+      ]
+    }
   }
 }

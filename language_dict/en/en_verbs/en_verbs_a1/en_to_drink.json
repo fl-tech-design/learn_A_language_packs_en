@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_drink/audio_you_drank_f.mp3",
         "audio/en/verbs/en_audio_to_drink/audio_they_drank_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_drink/ex_i_drank_water_m.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_you_drank_coffee_m.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_he_drank_tea_m.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_we_drank_beer_m.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_you_drank_wine_m.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_they_drank_juice_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_drink/ex_i_drank_water_f.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_you_drank_coffee_f.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_he_drank_tea_f.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_we_drank_beer_f.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_you_drank_wine_f.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_they_drank_juice_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_drink/audio_you_drink_f.mp3",
         "audio/en/verbs/en_audio_to_drink/audio_they_drink_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_drink/ex_i_drink_water_m.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_you_drink_coffee_m.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_he_drinks_tea_m.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_we_drink_beer_m.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_you_drink_wine_m.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_they_drink_juice_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_drink/ex_i_drink_water_f.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_you_drink_coffee_f.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_he_drinks_tea_f.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_we_drink_beer_f.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_you_drink_wine_f.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_they_drink_juice_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_drink/audio_you_will_drink_f.mp3",
         "audio/en/verbs/en_audio_to_drink/audio_they_will_drink_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_drink/ex_i_will_drink_water_m.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_you_will_drink_coffee_m.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_he_will_drink_tea_m.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_we_will_drink_beer_m.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_you_will_drink_wine_m.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_they_will_drink_juice_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_drink/ex_i_will_drink_water_f.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_you_will_drink_coffee_f.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_he_will_drink_tea_f.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_we_will_drink_beer_f.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_you_will_drink_wine_f.mp3",
+        "audio/en/verbs/en_audio_to_drink/ex_they_will_drink_juice_f.mp3"
+      ]
+    }
   }
 }

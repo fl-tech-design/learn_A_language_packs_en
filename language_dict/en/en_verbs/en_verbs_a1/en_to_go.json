@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_go/audio_you_went_f.mp3",
         "audio/en/verbs/en_audio_to_go/audio_they_went_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_go/ex_i_went_to_the_park_m.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_you_went_home_m.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_he_went_to_school_m.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_we_went_shopping_m.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_you_went_to_the_cinema_m.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_they_went_to_the_party_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_go/ex_i_went_to_the_park_f.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_you_went_home_f.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_he_went_to_school_f.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_we_went_shopping_f.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_you_went_to_the_cinema_f.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_they_went_to_the_party_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_go/audio_you_go_f.mp3",
         "audio/en/verbs/en_audio_to_go/audio_they_go_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_go/ex_i_go_to_school_m.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_you_go_home_m.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_he_goes_to_work_m.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_we_go_shopping_m.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_you_go_to_the_cinema_m.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_they_go_to_the_party_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_go/ex_i_go_to_school_f.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_you_go_home_f.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_he_goes_to_work_f.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_we_go_shopping_f.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_you_go_to_the_cinema_f.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_they_go_to_the_party_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_go/audio_you_will_go_f.mp3",
         "audio/en/verbs/en_audio_to_go/audio_they_will_go_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_go/ex_i_will_go_to_school_m.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_you_will_go_home_m.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_he_will_go_to_work_m.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_we_will_go_shopping_m.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_you_will_go_to_the_cinema_m.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_they_will_go_to_the_party_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_go/ex_i_will_go_to_school_f.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_you_will_go_home_f.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_he_will_go_to_work_f.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_we_will_go_shopping_f.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_you_will_go_to_the_cinema_f.mp3",
+        "audio/en/verbs/en_audio_to_go/ex_they_will_go_to_the_party_f.mp3"
+      ]
+    }
   }
 }

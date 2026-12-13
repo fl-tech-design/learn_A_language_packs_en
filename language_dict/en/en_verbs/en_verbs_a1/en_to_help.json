@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_help/audio_you_helped_f.mp3",
         "audio/en/verbs/en_audio_to_help/audio_they_helped_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_help/ex_i_helped_my_friend_m.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_you_helped_your_sister_m.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_he_helped_his_neighbor_m.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_we_helped_the_teacher_m.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_you_helped_the_team_m.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_they_helped_the_student_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_help/ex_i_helped_my_friend_f.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_you_helped_your_sister_f.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_he_helped_his_neighbor_f.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_we_helped_the_teacher_f.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_you_helped_the_team_f.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_they_helped_the_student_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_help/audio_you_help_f.mp3",
         "audio/en/verbs/en_audio_to_help/audio_they_help_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_help/ex_i_help_my_friend_m.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_you_help_your_sister_m.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_he_helps_his_neighbor_m.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_we_help_the_teacher_m.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_you_help_the_team_m.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_they_help_the_student_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_help/ex_i_help_my_friend_f.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_you_help_your_sister_f.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_he_helps_his_neighbor_f.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_we_help_the_teacher_f.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_you_help_the_team_f.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_they_help_the_student_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_help/audio_you_will_help_f.mp3",
         "audio/en/verbs/en_audio_to_help/audio_they_will_help_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_help/ex_i_will_help_my_friend_m.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_you_will_help_your_sister_m.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_he_will_help_his_neighbor_m.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_we_will_help_the_teacher_m.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_you_will_help_the_team_m.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_they_will_help_the_student_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_help/ex_i_will_help_my_friend_f.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_you_will_help_your_sister_f.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_he_will_help_his_neighbor_f.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_we_will_help_the_teacher_f.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_you_will_help_the_team_f.mp3",
+        "audio/en/verbs/en_audio_to_help/ex_they_will_help_the_student_f.mp3"
+      ]
+    }
   }
 }

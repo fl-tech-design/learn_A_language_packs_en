@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_read/audio_you_read_f.mp3",
         "audio/en/verbs/en_audio_to_read/audio_they_read_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_read/ex_i_read_a_book_m.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_you_read_a_magazine_m.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_he_read_a_newspaper_m.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_we_read_a_story_m.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_you_read_a_poem_m.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_they_read_a_letter_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_read/ex_i_read_a_book_f.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_you_read_a_magazine_f.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_he_read_a_newspaper_f.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_we_read_a_story_f.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_you_read_a_poem_f.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_they_read_a_letter_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_read/audio_you_read_f.mp3",
         "audio/en/verbs/en_audio_to_read/audio_they_read_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_read/ex_i_read_a_book_m.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_you_read_a_magazine_m.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_he_reads_a_newspaper_m.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_we_read_a_story_m.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_you_read_a_poem_m.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_they_read_a_letter_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_read/ex_i_read_a_book_f.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_you_read_a_magazine_f.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_he_reads_a_newspaper_f.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_we_read_a_story_f.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_you_read_a_poem_f.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_they_read_a_letter_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_read/audio_you_will_read_f.mp3",
         "audio/en/verbs/en_audio_to_read/audio_they_will_read_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_read/ex_i_will_read_a_book_m.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_you_will_read_a_magazine_m.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_he_will_read_a_newspaper_m.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_we_will_read_a_story_m.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_you_will_read_a_poem_m.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_they_will_read_a_letter_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_read/ex_i_will_read_a_book_f.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_you_will_read_a_magazine_f.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_he_will_read_a_newspaper_f.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_we_will_read_a_story_f.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_you_will_read_a_poem_f.mp3",
+        "audio/en/verbs/en_audio_to_read/ex_they_will_read_a_letter_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_sell/audio_you_sold_f.mp3",
         "audio/en/verbs/en_audio_to_sell/audio_they_sold_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_sell/ex_i_sold_my_car_m.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_you_sold_your_phone_m.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_he_sold_his_bike_m.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_we_sold_our_house_m.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_you_sold_your_furniture_m.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_they_sold_their_car_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_sell/ex_i_sold_my_car_f.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_you_sold_your_phone_f.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_he_sold_his_bike_f.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_we_sold_our_house_f.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_you_sold_your_furniture_f.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_they_sold_their_car_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_sell/audio_you_sell_f.mp3",
         "audio/en/verbs/en_audio_to_sell/audio_they_sell_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_sell/ex_i_sell_my_car_m.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_you_sell_your_phone_m.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_he_sells_his_bike_m.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_we_sell_our_house_m.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_you_sell_your_furniture_m.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_they_sell_their_car_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_sell/ex_i_sell_my_car_f.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_you_sell_your_phone_f.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_he_sells_his_bike_f.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_we_sell_our_house_f.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_you_sell_your_furniture_f.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_they_sell_their_car_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_sell/audio_you_will_sell_f.mp3",
         "audio/en/verbs/en_audio_to_sell/audio_they_will_sell_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_sell/ex_i_will_sell_my_car_m.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_you_will_sell_your_phone_m.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_he_will_sell_his_bike_m.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_we_will_sell_our_house_m.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_you_will_sell_your_furniture_m.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_they_will_sell_their_car_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_sell/ex_i_will_sell_my_car_f.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_you_will_sell_your_phone_f.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_he_will_sell_his_bike_f.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_we_will_sell_our_house_f.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_you_will_sell_your_furniture_f.mp3",
+        "audio/en/verbs/en_audio_to_sell/ex_they_will_sell_their_car_f.mp3"
+      ]
+    }
   }
 }

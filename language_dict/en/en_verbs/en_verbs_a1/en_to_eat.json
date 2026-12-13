@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_eat/audio_you_ate_f.mp3",
         "audio/en/verbs/en_audio_to_eat/audio_they_ate_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_eat/ex_i_ate_breakfast_m.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_you_ate_lunch_m.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_he_ate_dinner_m.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_we_ate_together_m.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_you_ate_pizza_m.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_they_ate_sushi_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_eat/ex_i_ate_breakfast_f.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_you_ate_lunch_f.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_he_ate_dinner_f.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_we_ate_together_f.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_you_ate_pizza_f.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_they_ate_sushi_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_eat/audio_you_eat_f.mp3",
         "audio/en/verbs/en_audio_to_eat/audio_they_eat_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_eat/ex_i_eat_breakfast_m.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_you_eat_lunch_m.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_he_eats_dinner_m.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_we_eat_together_m.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_you_eat_pizza_m.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_they_eat_sushi_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_eat/ex_i_eat_breakfast_f.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_you_eat_lunch_f.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_he_eats_dinner_f.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_we_eat_together_f.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_you_eat_pizza_f.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_they_eat_sushi_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_eat/audio_you_will_eat_f.mp3",
         "audio/en/verbs/en_audio_to_eat/audio_they_will_eat_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_eat/ex_i_will_eat_breakfast_m.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_you_will_eat_lunch_m.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_he_will_eat_dinner_m.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_we_will_eat_together_m.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_you_will_eat_pizza_m.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_they_will_eat_sushi_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_eat/ex_i_will_eat_breakfast_f.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_you_will_eat_lunch_f.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_he_will_eat_dinner_f.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_we_will_eat_together_f.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_you_will_eat_pizza_f.mp3",
+        "audio/en/verbs/en_audio_to_eat/ex_they_will_eat_sushi_f.mp3"
+      ]
+    }
   }
 }

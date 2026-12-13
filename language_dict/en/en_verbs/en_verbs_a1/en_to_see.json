@@ -58,7 +58,25 @@
         "audio/en/verbs/en_audio_to_see/audio_you_saw_f.mp3",
         "audio/en/verbs/en_audio_to_see/audio_they_saw_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_see/ex_i_saw_a_movie_m.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_you_saw_a_car_m.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_he_saw_a_dog_m.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_we_saw_a_house_m.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_you_saw_a_tree_m.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_they_saw_a_bird_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_see/ex_i_saw_a_movie_f.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_you_saw_a_car_f.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_he_saw_a_dog_f.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_we_saw_a_house_f.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_you_saw_a_tree_f.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_they_saw_a_bird_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/en/verbs/en_audio_to_see/audio_you_see_f.mp3",
         "audio/en/verbs/en_audio_to_see/audio_they_see_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_see/ex_i_see_a_movie_m.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_you_see_a_car_m.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_he_sees_a_dog_m.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_we_see_a_house_m.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_you_see_a_tree_m.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_they_see_a_bird_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_see/ex_i_see_a_movie_f.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_you_see_a_car_f.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_he_sees_a_dog_f.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_we_see_a_house_f.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_you_see_a_tree_f.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_they_see_a_bird_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/en/verbs/en_audio_to_see/audio_you_will_see_f.mp3",
         "audio/en/verbs/en_audio_to_see/audio_they_will_see_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/en/verbs/en_audio_to_see/ex_i_will_see_a_movie_m.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_you_will_see_a_car_m.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_he_will_see_a_dog_m.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_we_will_see_a_house_m.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_you_will_see_a_tree_m.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_they_will_see_a_bird_m.mp3"
+      ],
+      "female": [
+        "audio/en/verbs/en_audio_to_see/ex_i_will_see_a_movie_f.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_you_will_see_a_car_f.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_he_will_see_a_dog_f.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_we_will_see_a_house_f.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_you_will_see_a_tree_f.mp3",
+        "audio/en/verbs/en_audio_to_see/ex_they_will_see_a_bird_f.mp3"
+      ]
+    }
   }
 }
