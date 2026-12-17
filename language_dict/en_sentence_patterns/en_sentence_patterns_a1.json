@@ -1,0 +1,107 @@
+{
+    "pack": "satzmuster_en_a1",
+    "language": "en",
+    "level": "A1",
+    "type": "sentence_patterns",
+    "version": "1.0",
+    "groups": [
+        {
+            "id": "wunsch_besitz",
+            "title": "Wishes & possession",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "want_01",
+                    "pattern": "I would like {X}.",
+                    "example": "I would like a coffee.",
+                    "variations": [
+                        "I would like a water.",
+                        "I would like a tea.",
+                        "I would like a sandwich."
+                    ],
+                    "note": "'would like' is more polite than 'want'; in a café 'a coffee' or 'a tea' means one cup."
+                },
+                {
+                    "id": "have_01",
+                    "pattern": "I have {X}.",
+                    "example": "I have a dog.",
+                    "variations": [
+                        "I have a car.",
+                        "I have a question.",
+                        "I have time."
+                    ],
+                    "note": "Uncountable nouns take no article: 'time', 'money'."
+                }
+            ]
+        },
+        {
+            "id": "fragen",
+            "title": "Questions",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "where_01",
+                    "pattern": "Where is {X}?",
+                    "example": "Where is the station?",
+                    "variations": [
+                        "Where is the toilet?",
+                        "Where is the hotel?",
+                        "Where is the pharmacy?"
+                    ],
+                    "note": "Use the definite article: 'the station', 'the toilet'."
+                },
+                {
+                    "id": "cost_01",
+                    "pattern": "How much does {X} cost?",
+                    "example": "How much does the bread cost?",
+                    "variations": [
+                        "How much does a coffee cost?",
+                        "How much does the ticket cost?",
+                        "How much does a room cost?"
+                    ],
+                    "note": "Singular: 'does ... cost'; plural: 'How much do the apples cost?'"
+                }
+            ]
+        },
+        {
+            "id": "person",
+            "title": "Origin, home & profession",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "from_01",
+                    "pattern": "I come from {X}.",
+                    "example": "I come from Germany.",
+                    "variations": [
+                        "I come from Spain.",
+                        "I come from Turkey.",
+                        "I come from Switzerland."
+                    ],
+                    "note": "Countries take no article in English: 'from Germany', 'from Turkey'."
+                },
+                {
+                    "id": "live_01",
+                    "pattern": "I live in {X}.",
+                    "example": "I live in Berlin.",
+                    "variations": [
+                        "I live in Hamburg.",
+                        "I live in a small town.",
+                        "I live in a village."
+                    ],
+                    "note": "'live in' + place; cities and countries take no article."
+                },
+                {
+                    "id": "work_01",
+                    "pattern": "I work as {X}.",
+                    "example": "I work as a teacher.",
+                    "variations": [
+                        "I work as a doctor.",
+                        "I work as a cook.",
+                        "I work as a shop assistant."
+                    ],
+                    "note": "English needs an article after 'as': 'as a teacher'."
+                }
+            ]
+        }
+    ]
+}
