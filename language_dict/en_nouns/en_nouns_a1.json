@@ -8,6 +8,7 @@
       "group": "people",
       "word": "the man",
       "plural": "the men",
+      "plural_type": "irregular",
       "ipa": "mæn",
       "examples": [
         "The man is tall.",
@@ -37,6 +38,7 @@
       "group": "people",
       "word": "the woman",
       "plural": "the women",
+      "plural_type": "irregular",
       "ipa": "ˈwʊmən",
       "examples": [
         "The woman is a teacher.",
@@ -66,6 +68,7 @@
       "group": "people",
       "word": "the child",
       "plural": "the children",
+      "plural_type": "irregular",
       "ipa": "tʃaɪld",
       "examples": [
         "The child plays in the garden.",
@@ -95,6 +98,7 @@
       "group": "people",
       "word": "the family",
       "plural": "the families",
+      "plural_type": "regular",
       "ipa": "ˈfaməli",
       "examples": [
         "My family is big.",
@@ -124,6 +128,7 @@
       "group": "people",
       "word": "the friend",
       "plural": "the friends",
+      "plural_type": "regular",
       "ipa": "fɹɛnd",
       "examples": [
         "This is my friend.",
@@ -153,6 +158,7 @@
       "group": "people",
       "word": "the friend (female)",
       "plural": "the friends",
+      "plural_type": "regular",
       "ipa": "fɹɛnd",
       "examples": [
         "My friend is called Anna.",
@@ -182,6 +188,7 @@
       "group": "people",
       "word": "the father",
       "plural": "the fathers",
+      "plural_type": "regular",
       "ipa": "ˈfɑːðə",
       "examples": [
         "My father works a lot.",
@@ -211,6 +218,7 @@
       "group": "people",
       "word": "the mother",
       "plural": "the mothers",
+      "plural_type": "regular",
       "ipa": "ˈmʌðə",
       "examples": [
         "My mother is a doctor.",
@@ -240,6 +248,7 @@
       "group": "people",
       "word": "the brother",
       "plural": "the brothers",
+      "plural_type": "regular",
       "ipa": "ˈbɹʌðə",
       "examples": [
         "My brother is ten years old.",
@@ -269,6 +278,7 @@
       "group": "people",
       "word": "the sister",
       "plural": "the sisters",
+      "plural_type": "regular",
       "ipa": "ˈsɪstə",
       "examples": [
         "My sister lives in Hamburg.",
@@ -298,6 +308,7 @@
       "group": "people",
       "word": "the son",
       "plural": "the sons",
+      "plural_type": "regular",
       "ipa": "sʌn",
       "examples": [
         "The son plays football.",
@@ -327,6 +338,7 @@
       "group": "people",
       "word": "the daughter",
       "plural": "the daughters",
+      "plural_type": "regular",
       "ipa": "ˈdɔːtə",
       "examples": [
         "My daughter goes to school.",
@@ -356,6 +368,7 @@
       "group": "people",
       "word": "the boy",
       "plural": "the boys",
+      "plural_type": "regular",
       "ipa": "bɔɪ",
       "examples": [
         "The boy is very nice.",
@@ -385,6 +398,7 @@
       "group": "people",
       "word": "the girl",
       "plural": "the girls",
+      "plural_type": "regular",
       "ipa": "ɡɜːl",
       "examples": [
         "The girl sings beautifully.",
@@ -414,6 +428,7 @@
       "group": "people",
       "word": "the neighbour",
       "plural": "the neighbours",
+      "plural_type": "regular",
       "ipa": "ˈneɪbə",
       "examples": [
         "My neighbour is friendly.",
@@ -443,6 +458,7 @@
       "group": "home",
       "word": "the flat",
       "plural": "the flats",
+      "plural_type": "regular",
       "ipa": "flat",
       "examples": [
         "The flat is small.",
@@ -472,6 +488,7 @@
       "group": "home",
       "word": "the house",
       "plural": "the houses",
+      "plural_type": "regular",
       "ipa": "haʊs",
       "examples": [
         "The house is old.",
@@ -501,6 +518,7 @@
       "group": "home",
       "word": "the room",
       "plural": "the rooms",
+      "plural_type": "regular",
       "ipa": "ɹuːm",
       "examples": [
         "My room is big.",
@@ -530,6 +548,7 @@
       "group": "home",
       "word": "the kitchen",
       "plural": "the kitchens",
+      "plural_type": "regular",
       "ipa": "ˈkɪtʃən",
       "examples": [
         "The kitchen is modern.",
@@ -559,6 +578,7 @@
       "group": "home",
       "word": "the bathroom",
       "plural": "the bathrooms",
+      "plural_type": "regular",
       "ipa": "ˈbɑːθɹuːm",
       "examples": [
         "The bathroom is clean.",
@@ -588,6 +608,7 @@
       "group": "home",
       "word": "the bedroom",
       "plural": "the bedrooms",
+      "plural_type": "regular",
       "ipa": "ˈbɛdɹuːm",
       "examples": [
         "The bedroom is upstairs.",
@@ -617,6 +638,7 @@
       "group": "home",
       "word": "the living room",
       "plural": "the living rooms",
+      "plural_type": "regular",
       "ipa": "ˈlɪvɪŋ ɹuːm",
       "examples": [
         "There is a sofa in the living room.",
@@ -646,6 +668,7 @@
       "group": "home",
       "word": "the table",
       "plural": "the tables",
+      "plural_type": "regular",
       "ipa": "ˈteɪbəl",
       "examples": [
         "The table is big.",
@@ -675,6 +698,7 @@
       "group": "home",
       "word": "the chair",
       "plural": "the chairs",
+      "plural_type": "regular",
       "ipa": "tʃeə",
       "examples": [
         "The chair is comfortable.",
@@ -704,6 +728,7 @@
       "group": "home",
       "word": "the bed",
       "plural": "the beds",
+      "plural_type": "regular",
       "ipa": "bɛd",
       "examples": [
         "The bed is soft.",
@@ -733,6 +758,7 @@
       "group": "home",
       "word": "the wardrobe",
       "plural": "the wardrobes",
+      "plural_type": "regular",
       "ipa": "ˈwɔːdɹəʊb",
       "examples": [
         "The wardrobe is new.",
@@ -762,6 +788,7 @@
       "group": "home",
       "word": "the sofa",
       "plural": "the sofas",
+      "plural_type": "regular",
       "ipa": "ˈsəʊfə",
       "examples": [
         "The sofa is grey.",
@@ -791,6 +818,7 @@
       "group": "home",
       "word": "the lamp",
       "plural": "the lamps",
+      "plural_type": "regular",
       "ipa": "lamp",
       "examples": [
         "The lamp is broken.",
@@ -820,6 +848,7 @@
       "group": "home",
       "word": "the door",
       "plural": "the doors",
+      "plural_type": "regular",
       "ipa": "dɔː",
       "examples": [
         "The door is open.",
@@ -849,6 +878,7 @@
       "group": "home",
       "word": "the window",
       "plural": "the windows",
+      "plural_type": "regular",
       "ipa": "ˈwɪndəʊ",
       "examples": [
         "The window is big.",
@@ -878,6 +908,7 @@
       "group": "home",
       "word": "the balcony",
       "plural": "the balconies",
+      "plural_type": "regular",
       "ipa": "ˈbalkəni",
       "examples": [
         "We have a balcony.",
@@ -907,6 +938,7 @@
       "group": "home",
       "word": "the garden",
       "plural": "the gardens",
+      "plural_type": "regular",
       "ipa": "ˈɡɑːdən",
       "examples": [
         "The garden is beautiful.",
@@ -936,6 +968,7 @@
       "group": "home",
       "word": "the rent",
       "plural": "the rents",
+      "plural_type": "regular",
       "ipa": "ɹɛnt",
       "examples": [
         "The rent is expensive.",
@@ -965,6 +998,7 @@
       "group": "food",
       "word": "the bread",
       "plural": null,
+      "plural_type": "none",
       "ipa": "bɹɛd",
       "note": "usually singular",
       "examples": [
@@ -991,6 +1025,7 @@
       "group": "food",
       "word": "the cheese",
       "plural": "the cheeses",
+      "plural_type": "regular",
       "ipa": "tʃiːz",
       "examples": [
         "The cheese tastes good.",
@@ -1020,6 +1055,7 @@
       "group": "food",
       "word": "the apple",
       "plural": "the apples",
+      "plural_type": "regular",
       "ipa": "ˈapəl",
       "examples": [
         "The apple is red.",
@@ -1049,6 +1085,7 @@
       "group": "food",
       "word": "the banana",
       "plural": "the bananas",
+      "plural_type": "regular",
       "ipa": "bəˈnɑːnə",
       "examples": [
         "The banana is yellow.",
@@ -1078,6 +1115,7 @@
       "group": "food",
       "word": "the water",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈwɔːtə",
       "note": "usually singular",
       "examples": [
@@ -1104,6 +1142,7 @@
       "group": "food",
       "word": "the coffee",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈkɒfi",
       "note": "usually singular",
       "examples": [
@@ -1130,6 +1169,7 @@
       "group": "food",
       "word": "the tea",
       "plural": "the teas",
+      "plural_type": "regular",
       "ipa": "tiː",
       "examples": [
         "The tea tastes good.",
@@ -1159,6 +1199,7 @@
       "group": "food",
       "word": "the milk",
       "plural": null,
+      "plural_type": "none",
       "ipa": "mɪlk",
       "note": "usually no plural",
       "examples": [
@@ -1185,6 +1226,7 @@
       "group": "food",
       "word": "the egg",
       "plural": "the eggs",
+      "plural_type": "regular",
       "ipa": "ɛɡ",
       "examples": [
         "The egg is boiled.",
@@ -1214,6 +1256,7 @@
       "group": "food",
       "word": "the fish",
       "plural": "the fish",
+      "plural_type": "irregular",
       "ipa": "fɪʃ",
       "examples": [
         "The fish is delicious.",
@@ -1243,6 +1286,7 @@
       "group": "food",
       "word": "the meat",
       "plural": null,
+      "plural_type": "none",
       "ipa": "miːt",
       "note": "usually singular",
       "examples": [
@@ -1269,6 +1313,7 @@
       "group": "food",
       "word": "the salad",
       "plural": "the salads",
+      "plural_type": "regular",
       "ipa": "ˈsaləd",
       "examples": [
         "The salad is fresh.",
@@ -1298,6 +1343,7 @@
       "group": "food",
       "word": "the soup",
       "plural": "the soups",
+      "plural_type": "regular",
       "ipa": "suːp",
       "examples": [
         "The soup is warm.",
@@ -1327,6 +1373,7 @@
       "group": "food",
       "word": "the cake",
       "plural": "the cakes",
+      "plural_type": "regular",
       "ipa": "keɪk",
       "examples": [
         "The cake is sweet.",
@@ -1356,6 +1403,7 @@
       "group": "food",
       "word": "the ice cream",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈaɪs kɹiːm",
       "note": "usually singular",
       "examples": [
@@ -1382,6 +1430,7 @@
       "group": "food",
       "word": "the fruit",
       "plural": null,
+      "plural_type": "none",
       "ipa": "fɹuːt",
       "note": "usually singular",
       "examples": [
@@ -1408,6 +1457,7 @@
       "group": "food",
       "word": "the vegetables",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈvɛdʒtəbəlz",
       "note": "usually plural",
       "examples": [
@@ -1434,6 +1484,7 @@
       "group": "food",
       "word": "the juice",
       "plural": "the juices",
+      "plural_type": "regular",
       "ipa": "dʒuːs",
       "examples": [
         "The juice is sweet.",
@@ -1463,6 +1514,7 @@
       "group": "work",
       "word": "the work",
       "plural": null,
+      "plural_type": "none",
       "ipa": "wɜːk",
       "note": "usually singular",
       "examples": [
@@ -1489,6 +1541,7 @@
       "group": "work",
       "word": "the profession",
       "plural": "the professions",
+      "plural_type": "regular",
       "ipa": "pɹəˈfɛʃən",
       "examples": [
         "What is your profession?",
@@ -1518,6 +1571,7 @@
       "group": "work",
       "word": "the office",
       "plural": "the offices",
+      "plural_type": "regular",
       "ipa": "ˈɒfɪs",
       "examples": [
         "The office is on the third floor.",
@@ -1547,6 +1601,7 @@
       "group": "work",
       "word": "the appointment",
       "plural": "the appointments",
+      "plural_type": "regular",
       "ipa": "əˈpɔɪntmənt",
       "examples": [
         "I have an appointment at 10 o'clock.",
@@ -1576,6 +1631,7 @@
       "group": "work",
       "word": "the break",
       "plural": "the breaks",
+      "plural_type": "regular",
       "ipa": "bɹeɪk",
       "examples": [
         "We take a break.",
@@ -1605,6 +1661,7 @@
       "group": "work",
       "word": "the computer",
       "plural": "the computers",
+      "plural_type": "regular",
       "ipa": "kəmˈpjuːtə",
       "examples": [
         "The computer is new.",
@@ -1634,6 +1691,7 @@
       "group": "work",
       "word": "the telephone",
       "plural": "the telephones",
+      "plural_type": "regular",
       "ipa": "ˈtɛlɪfəʊn",
       "examples": [
         "The telephone is ringing.",
@@ -1663,6 +1721,7 @@
       "group": "work",
       "word": "the email",
       "plural": "the emails",
+      "plural_type": "regular",
       "ipa": "ˈiːmeɪl",
       "examples": [
         "I write an email.",
@@ -1692,6 +1751,7 @@
       "group": "work",
       "word": "the day",
       "plural": "the days",
+      "plural_type": "regular",
       "ipa": "deɪ",
       "examples": [
         "The day is beautiful.",
@@ -1721,6 +1781,7 @@
       "group": "work",
       "word": "the week",
       "plural": "the weeks",
+      "plural_type": "regular",
       "ipa": "wiːk",
       "examples": [
         "The week is long.",
@@ -1750,6 +1811,7 @@
       "group": "work",
       "word": "the month",
       "plural": "the months",
+      "plural_type": "regular",
       "ipa": "mʌnθ",
       "examples": [
         "The month is almost over.",
@@ -1779,6 +1841,7 @@
       "group": "work",
       "word": "the year",
       "plural": "the years",
+      "plural_type": "regular",
       "ipa": "jɪə",
       "examples": [
         "The year has twelve months.",
@@ -1808,6 +1871,7 @@
       "group": "work",
       "word": "the clock",
       "plural": "the clocks",
+      "plural_type": "regular",
       "ipa": "klɒk",
       "examples": [
         "The clock is broken.",
@@ -1837,6 +1901,7 @@
       "group": "work",
       "word": "the morning",
       "plural": "the mornings",
+      "plural_type": "regular",
       "ipa": "ˈmɔːnɪŋ",
       "examples": [
         "The morning is quiet.",
@@ -1866,6 +1931,7 @@
       "group": "work",
       "word": "the evening",
       "plural": "the evenings",
+      "plural_type": "regular",
       "ipa": "ˈiːvnɪŋ",
       "examples": [
         "The evening is beautiful.",
@@ -1895,6 +1961,7 @@
       "group": "leisure",
       "word": "the sport",
       "plural": null,
+      "plural_type": "none",
       "ipa": "spɔːt",
       "note": "usually singular",
       "examples": [
@@ -1921,6 +1988,7 @@
       "group": "leisure",
       "word": "the cinema",
       "plural": "the cinemas",
+      "plural_type": "regular",
       "ipa": "ˈsɪnəmə",
       "examples": [
         "The cinema is new.",
@@ -1950,6 +2018,7 @@
       "group": "leisure",
       "word": "the music",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈmjuːzɪk",
       "note": "usually singular",
       "examples": [
@@ -1976,6 +2045,7 @@
       "group": "leisure",
       "word": "the park",
       "plural": "the parks",
+      "plural_type": "regular",
       "ipa": "pɑːk",
       "examples": [
         "The park is big.",
@@ -2005,6 +2075,7 @@
       "group": "leisure",
       "word": "the weather",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈwɛðə",
       "note": "usually singular",
       "examples": [
@@ -2031,6 +2102,7 @@
       "group": "leisure",
       "word": "the book",
       "plural": "the books",
+      "plural_type": "regular",
       "ipa": "bʊk",
       "examples": [
         "The book is interesting.",
@@ -2060,6 +2132,7 @@
       "group": "leisure",
       "word": "the film",
       "plural": "the films",
+      "plural_type": "regular",
       "ipa": "fɪlm",
       "examples": [
         "The film is good.",
@@ -2089,6 +2162,7 @@
       "group": "leisure",
       "word": "the game",
       "plural": "the games",
+      "plural_type": "regular",
       "ipa": "ɡeɪm",
       "examples": [
         "The game is fun.",
@@ -2118,6 +2192,7 @@
       "group": "leisure",
       "word": "the ball",
       "plural": "the balls",
+      "plural_type": "regular",
       "ipa": "bɔːl",
       "examples": [
         "The ball is round.",
@@ -2147,6 +2222,7 @@
       "group": "leisure",
       "word": "the bicycle",
       "plural": "the bicycles",
+      "plural_type": "regular",
       "ipa": "ˈbaɪsɪkəl",
       "examples": [
         "The bicycle is new.",
@@ -2176,6 +2252,7 @@
       "group": "leisure",
       "word": "the lake",
       "plural": "the lakes",
+      "plural_type": "regular",
       "ipa": "leɪk",
       "examples": [
         "The lake is deep.",
@@ -2205,6 +2282,7 @@
       "group": "leisure",
       "word": "the mountain",
       "plural": "the mountains",
+      "plural_type": "regular",
       "ipa": "ˈmaʊntɪn",
       "examples": [
         "The mountain is high.",
@@ -2234,6 +2312,7 @@
       "group": "leisure",
       "word": "the city",
       "plural": "the cities",
+      "plural_type": "regular",
       "ipa": "ˈsɪti",
       "examples": [
         "The city is big.",
@@ -2263,6 +2342,7 @@
       "group": "leisure",
       "word": "the country",
       "plural": "the countries",
+      "plural_type": "regular",
       "ipa": "ˈkʌntɹi",
       "examples": [
         "The country is beautiful.",
@@ -2292,6 +2372,7 @@
       "group": "leisure",
       "word": "the street",
       "plural": "the streets",
+      "plural_type": "regular",
       "ipa": "stɹiːt",
       "examples": [
         "The street is long.",
