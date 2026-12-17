@@ -8,6 +8,9 @@
             "The house is big.",
             "My brother is very big."
         ],
+        "synonyms": [
+            "large"
+        ],
         "opposite": "small",
         "comparative": "bigger",
         "superlative": "biggest",
@@ -34,6 +37,9 @@
         "examples": [
             "The child is small.",
             "The flat is small."
+        ],
+        "synonyms": [
+            "little"
         ],
         "opposite": "big",
         "comparative": "smaller",
@@ -224,6 +230,9 @@
             "The path is narrow.",
             "The bed is narrow."
         ],
+        "synonyms": [
+            "tight"
+        ],
         "opposite": "wide",
         "comparative": "narrower",
         "superlative": "narrowest",
@@ -413,6 +422,9 @@
             "The food is good.",
             "I am fine."
         ],
+        "synonyms": [
+            "fine"
+        ],
         "opposite": "bad",
         "comparative": "better",
         "superlative": "best",
@@ -440,6 +452,9 @@
             "The weather is bad.",
             "The film is bad."
         ],
+        "synonyms": [
+            "poor"
+        ],
         "opposite": "good",
         "comparative": "worse",
         "superlative": "worst",
@@ -466,6 +481,9 @@
         "examples": [
             "The bread is cheap.",
             "The shoes are cheap."
+        ],
+        "synonyms": [
+            "inexpensive"
         ],
         "opposite": "expensive",
         "comparative": "cheaper",
@@ -521,6 +539,9 @@
             "The task is easy.",
             "That is quite easy."
         ],
+        "synonyms": [
+            "simple"
+        ],
         "opposite": "difficult",
         "comparative": "easier",
         "superlative": "easiest",
@@ -547,6 +568,9 @@
         "examples": [
             "The question is difficult.",
             "German is not difficult."
+        ],
+        "synonyms": [
+            "hard"
         ],
         "opposite": "easy",
         "comparative": "more difficult",
@@ -602,6 +626,9 @@
             "The answer is right.",
             "That is right."
         ],
+        "synonyms": [
+            "correct"
+        ],
         "opposite": "wrong",
         "audio": {
             "male": "audio/en/adjectives/en_audio_right_m.mp3",
@@ -651,6 +678,9 @@
         "examples": [
             "The flower is beautiful.",
             "The weather is beautiful."
+        ],
+        "synonyms": [
+            "pretty"
         ],
         "opposite": "ugly",
         "comparative": "more beautiful",
@@ -706,6 +736,9 @@
             "The book is interesting.",
             "The film is interesting."
         ],
+        "synonyms": [
+            "fascinating"
+        ],
         "opposite": "boring",
         "comparative": "more interesting",
         "superlative": "most interesting",
@@ -760,6 +793,9 @@
             "The chair is comfortable.",
             "The shoes are comfortable."
         ],
+        "synonyms": [
+            "cozy"
+        ],
         "opposite": "uncomfortable",
         "comparative": "more comfortable",
         "superlative": "most comfortable",
@@ -786,6 +822,9 @@
         "examples": [
             "The bag is practical.",
             "That is very practical."
+        ],
+        "synonyms": [
+            "useful"
         ],
         "opposite": "impractical",
         "comparative": "more practical",
@@ -919,6 +958,9 @@
         "examples": [
             "The car is broken.",
             "My phone is broken."
+        ],
+        "synonyms": [
+            "damaged"
         ],
         "opposite": "whole",
         "audio": {
@@ -1717,6 +1759,9 @@
             "The woman is friendly.",
             "The seller is friendly."
         ],
+        "synonyms": [
+            "nice"
+        ],
         "opposite": "unfriendly",
         "comparative": "friendlier",
         "superlative": "friendliest",
@@ -1744,6 +1789,9 @@
             "The neighbour is nice.",
             "That is nice of you."
         ],
+        "synonyms": [
+            "friendly"
+        ],
         "opposite": "unfriendly",
         "comparative": "nicer",
         "superlative": "nicest",
@@ -1770,6 +1818,9 @@
         "examples": [
             "The film is funny.",
             "He is very funny."
+        ],
+        "synonyms": [
+            "amusing"
         ],
         "opposite": "sad",
         "comparative": "funnier",
@@ -1824,6 +1875,9 @@
         "examples": [
             "I am happy.",
             "The children are happy."
+        ],
+        "synonyms": [
+            "glad"
         ],
         "opposite": "sad",
         "comparative": "happier",
@@ -1905,6 +1959,9 @@
         "examples": [
             "The food is delicious.",
             "The cake is delicious."
+        ],
+        "synonyms": [
+            "tasty"
         ],
         "comparative": "more delicious",
         "superlative": "most delicious",

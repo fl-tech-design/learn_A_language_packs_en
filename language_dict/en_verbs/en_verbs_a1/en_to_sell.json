@@ -2,6 +2,17 @@
   "infinitive": "to sell",
   "ipa": "tə sɛl",
   "conjugation_type": "irregular",
+  "collocations": [
+    "to sell a car",
+    "to sell a house"
+  ],
+  "word_family": [
+    "the sale",
+    "the seller"
+  ],
+  "antonyms": [
+    "to buy"
+  ],
   "past": {
     "translations": [
       "I sold",

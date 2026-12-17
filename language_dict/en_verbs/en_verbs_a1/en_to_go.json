@@ -2,6 +2,16 @@
   "infinitive": "to go",
   "ipa": "tə ɡəʊ",
   "conjugation_type": "irregular",
+  "collocations": [
+    "to go home",
+    "to go shopping"
+  ],
+  "synonyms": [
+    "to leave"
+  ],
+  "antonyms": [
+    "to come"
+  ],
   "past": {
     "translations": [
       "I went",

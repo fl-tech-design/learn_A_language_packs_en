@@ -2,6 +2,16 @@
   "infinitive": "to come",
   "ipa": "tə kʌm",
   "conjugation_type": "irregular",
+  "collocations": [
+    "to come home",
+    "to come late"
+  ],
+  "synonyms": [
+    "to arrive"
+  ],
+  "antonyms": [
+    "to go"
+  ],
   "past": {
     "translations": [
       "I came",

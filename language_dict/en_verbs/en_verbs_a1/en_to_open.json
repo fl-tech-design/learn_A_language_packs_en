@@ -2,6 +2,17 @@
   "infinitive": "to open",
   "ipa": "tə ˈəʊpən",
   "conjugation_type": "regular",
+  "collocations": [
+    "to open the door",
+    "to open the window"
+  ],
+  "word_family": [
+    "open",
+    "the opening"
+  ],
+  "antonyms": [
+    "to close"
+  ],
   "past": {
     "translations": [
       "I opened",

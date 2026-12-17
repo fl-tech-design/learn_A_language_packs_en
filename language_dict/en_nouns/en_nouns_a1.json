@@ -464,6 +464,10 @@
         "The flat is small.",
         "I am looking for a flat."
       ],
+      "collocations": [
+        "to rent a flat",
+        "to live in a flat"
+      ],
       "audio": {
         "male": "audio/en/nouns/en_noun_the_flat_m.mp3",
         "female": "audio/en/nouns/en_noun_the_flat_f.mp3"
@@ -523,6 +527,10 @@
       "examples": [
         "My room is big.",
         "The room has a window."
+      ],
+      "collocations": [
+        "to book a room",
+        "to tidy the room"
       ],
       "audio": {
         "male": "audio/en/nouns/en_noun_the_room_m.mp3",
@@ -1149,6 +1157,10 @@
         "The coffee is hot.",
         "I would like a coffee, please."
       ],
+      "collocations": [
+        "to drink coffee",
+        "to make coffee"
+      ],
       "audio": {
         "male": "audio/en/nouns/en_noun_the_coffee_m.mp3",
         "female": "audio/en/nouns/en_noun_the_coffee_f.mp3"
@@ -1521,6 +1533,10 @@
         "I enjoy the work.",
         "I go to work."
       ],
+      "collocations": [
+        "to go to work",
+        "to look for work"
+      ],
       "audio": {
         "male": "audio/en/nouns/en_noun_the_work_m.mp3",
         "female": "audio/en/nouns/en_noun_the_work_f.mp3"
@@ -1607,6 +1623,10 @@
         "I have an appointment at 10 o'clock.",
         "The appointment is important."
       ],
+      "collocations": [
+        "to have an appointment",
+        "to make an appointment"
+      ],
       "audio": {
         "male": "audio/en/nouns/en_noun_the_appointment_m.mp3",
         "female": "audio/en/nouns/en_noun_the_appointment_f.mp3"
@@ -1636,6 +1656,10 @@
       "examples": [
         "We take a break.",
         "The break is at 12 o'clock."
+      ],
+      "collocations": [
+        "to take a break",
+        "to have a break"
       ],
       "audio": {
         "male": "audio/en/nouns/en_noun_the_break_m.mp3",
@@ -1726,6 +1750,10 @@
       "examples": [
         "I write an email.",
         "I received an email."
+      ],
+      "collocations": [
+        "to write an email",
+        "to send an email"
       ],
       "audio": {
         "male": "audio/en/nouns/en_noun_the_email_m.mp3",
@@ -1968,6 +1996,10 @@
         "Sport is healthy.",
         "I do sport every day."
       ],
+      "collocations": [
+        "to do sport",
+        "to play sport"
+      ],
       "audio": {
         "male": "audio/en/nouns/en_noun_the_sport_m.mp3",
         "female": "audio/en/nouns/en_noun_the_sport_f.mp3"
@@ -1993,6 +2025,10 @@
       "examples": [
         "The cinema is new.",
         "We go to the cinema."
+      ],
+      "collocations": [
+        "to go to the cinema",
+        "to see a film at the cinema"
       ],
       "audio": {
         "male": "audio/en/nouns/en_noun_the_cinema_m.mp3",
@@ -2024,6 +2060,10 @@
       "examples": [
         "The music is loud.",
         "I like to listen to music."
+      ],
+      "collocations": [
+        "to listen to music",
+        "to play music"
       ],
       "audio": {
         "male": "audio/en/nouns/en_noun_the_music_m.mp3",

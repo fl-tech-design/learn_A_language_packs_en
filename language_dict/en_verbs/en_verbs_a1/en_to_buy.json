@@ -2,6 +2,17 @@
   "infinitive": "to buy",
   "ipa": "tə baɪ",
   "conjugation_type": "irregular",
+  "collocations": [
+    "to buy a car",
+    "to buy bread"
+  ],
+  "word_family": [
+    "the buyer",
+    "the buying"
+  ],
+  "antonyms": [
+    "to sell"
+  ],
   "past": {
     "translations": [
       "I bought",

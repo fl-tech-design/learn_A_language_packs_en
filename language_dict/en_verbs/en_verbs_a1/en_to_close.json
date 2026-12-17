@@ -2,6 +2,17 @@
   "infinitive": "to close",
   "ipa": "tə kləʊz",
   "conjugation_type": "regular",
+  "collocations": [
+    "to close the door",
+    "to close the window"
+  ],
+  "word_family": [
+    "closed",
+    "the closing"
+  ],
+  "antonyms": [
+    "to open"
+  ],
   "past": {
     "translations": [
       "I closed",

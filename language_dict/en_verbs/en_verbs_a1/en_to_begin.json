@@ -2,6 +2,16 @@
   "infinitive": "to begin",
   "ipa": "tə bɪˈɡɪn",
   "conjugation_type": "irregular",
+  "collocations": [
+    "to begin work",
+    "to begin a conversation"
+  ],
+  "synonyms": [
+    "to start"
+  ],
+  "antonyms": [
+    "to end"
+  ],
   "past": {
     "translations": [
       "I began",
