@@ -1,6 +1,11 @@
 {
   "infinitive": "to sell",
   "ipa": "tə sɛl",
+  "tags": {
+    "topic": "work",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "collocations": [
     "to sell a car",

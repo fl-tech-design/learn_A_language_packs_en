@@ -2,6 +2,11 @@
     "big": {
         "word": "big",
         "ipa": "bɪɡ",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_01",
         "group": "size",
         "examples": [
@@ -32,6 +37,11 @@
     "small": {
         "word": "small",
         "ipa": "smɔːl",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_02",
         "group": "size",
         "examples": [
@@ -62,6 +72,11 @@
     "long": {
         "word": "long",
         "ipa": "lɒŋ",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_03",
         "group": "size",
         "examples": [
@@ -89,6 +104,11 @@
     "short": {
         "word": "short",
         "ipa": "ʃɔːt",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_04",
         "group": "size",
         "examples": [
@@ -116,6 +136,11 @@
     "high": {
         "word": "high",
         "ipa": "haɪ",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "size_05",
         "group": "size",
         "examples": [
@@ -143,6 +168,11 @@
     "low": {
         "word": "low",
         "ipa": "ləʊ",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_06",
         "group": "size",
         "examples": [
@@ -170,6 +200,11 @@
     "deep": {
         "word": "deep",
         "ipa": "diːp",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_07",
         "group": "size",
         "examples": [
@@ -197,6 +232,11 @@
     "wide": {
         "word": "wide",
         "ipa": "waɪd",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_08",
         "group": "size",
         "examples": [
@@ -224,6 +264,11 @@
     "narrow": {
         "word": "narrow",
         "ipa": "ˈnaɹəʊ",
+        "tags": {
+            "topic": "description",
+            "freq": "low",
+            "sublevel": "a1_2"
+        },
         "id": "size_09",
         "group": "size",
         "examples": [
@@ -254,6 +299,11 @@
     "thick": {
         "word": "thick",
         "ipa": "θɪk",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_10",
         "group": "size",
         "examples": [
@@ -281,6 +331,11 @@
     "thin": {
         "word": "thin",
         "ipa": "θɪn",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_11",
         "group": "size",
         "examples": [
@@ -308,6 +363,11 @@
     "far": {
         "word": "far",
         "ipa": "fɑː",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_12",
         "group": "size",
         "examples": [
@@ -335,6 +395,11 @@
     "tight": {
         "word": "tight",
         "ipa": "taɪt",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_13",
         "group": "size",
         "examples": [
@@ -362,6 +427,11 @@
     "light": {
         "word": "light",
         "ipa": "laɪt",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_14",
         "group": "size",
         "examples": [
@@ -389,6 +459,11 @@
     "heavy": {
         "word": "heavy",
         "ipa": "ˈhɛvi",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_15",
         "group": "size",
         "examples": [
@@ -416,6 +491,11 @@
     "good": {
         "word": "good",
         "ipa": "ɡʊd",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_01",
         "group": "quality",
         "examples": [
@@ -446,6 +526,11 @@
     "bad": {
         "word": "bad",
         "ipa": "bad",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_02",
         "group": "quality",
         "examples": [
@@ -476,6 +561,11 @@
     "cheap": {
         "word": "cheap",
         "ipa": "tʃiːp",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "quality_03",
         "group": "quality",
         "examples": [
@@ -506,6 +596,11 @@
     "expensive": {
         "word": "expensive",
         "ipa": "ɪkˈspɛnsɪv",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_04",
         "group": "quality",
         "examples": [
@@ -533,6 +628,11 @@
     "easy": {
         "word": "easy",
         "ipa": "ˈiːzi",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_05",
         "group": "quality",
         "examples": [
@@ -563,6 +663,11 @@
     "difficult": {
         "word": "difficult",
         "ipa": "ˈdɪfɪkəlt",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "quality_06",
         "group": "quality",
         "examples": [
@@ -593,6 +698,11 @@
     "important": {
         "word": "important",
         "ipa": "ɪmˈpɔːtənt",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_07",
         "group": "quality",
         "examples": [
@@ -620,6 +730,11 @@
     "right": {
         "word": "right",
         "ipa": "ɹaɪt",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_08",
         "group": "quality",
         "examples": [
@@ -648,6 +763,11 @@
     "wrong": {
         "word": "wrong",
         "ipa": "ɹɒŋ",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_09",
         "group": "quality",
         "examples": [
@@ -673,6 +793,11 @@
     "beautiful": {
         "word": "beautiful",
         "ipa": "ˈbjuːtɪfəl",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_10",
         "group": "quality",
         "examples": [
@@ -703,6 +828,11 @@
     "ugly": {
         "word": "ugly",
         "ipa": "ˈʌɡli",
+        "tags": {
+            "topic": "description",
+            "freq": "low",
+            "sublevel": "a1_2"
+        },
         "id": "quality_11",
         "group": "quality",
         "examples": [
@@ -730,6 +860,11 @@
     "interesting": {
         "word": "interesting",
         "ipa": "ˈɪntɹəstɪŋ",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "quality_12",
         "group": "quality",
         "examples": [
@@ -760,6 +895,11 @@
     "boring": {
         "word": "boring",
         "ipa": "ˈbɔːɹɪŋ",
+        "tags": {
+            "topic": "description",
+            "freq": "low",
+            "sublevel": "a1_2"
+        },
         "id": "quality_13",
         "group": "quality",
         "examples": [
@@ -787,6 +927,11 @@
     "comfortable": {
         "word": "comfortable",
         "ipa": "ˈkʌmftəbəl",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "quality_14",
         "group": "quality",
         "examples": [
@@ -817,6 +962,11 @@
     "practical": {
         "word": "practical",
         "ipa": "ˈpɹaktɪkəl",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "quality_15",
         "group": "quality",
         "examples": [
@@ -847,6 +997,11 @@
     "old": {
         "word": "old",
         "ipa": "əʊld",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_01",
         "group": "state",
         "examples": [
@@ -874,6 +1029,11 @@
     "young": {
         "word": "young",
         "ipa": "jʌŋ",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_02",
         "group": "state",
         "examples": [
@@ -901,6 +1061,11 @@
     "new": {
         "word": "new",
         "ipa": "njuː",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_03",
         "group": "state",
         "examples": [
@@ -928,6 +1093,11 @@
     "finished": {
         "word": "finished",
         "ipa": "ˈfɪnɪʃt",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_04",
         "group": "state",
         "examples": [
@@ -953,6 +1123,11 @@
     "broken": {
         "word": "broken",
         "ipa": "ˈbɹəʊkən",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "state_05",
         "group": "state",
         "examples": [
@@ -981,6 +1156,11 @@
     "open": {
         "word": "open",
         "ipa": "ˈəʊpən",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_06",
         "group": "state",
         "examples": [
@@ -1006,6 +1186,11 @@
     "closed": {
         "word": "closed",
         "ipa": "kləʊzd",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_07",
         "group": "state",
         "examples": [
@@ -1031,6 +1216,11 @@
     "free": {
         "word": "free",
         "ipa": "fɹiː",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_08",
         "group": "state",
         "examples": [
@@ -1058,6 +1248,11 @@
     "occupied": {
         "word": "occupied",
         "ipa": "ˈɒkjʊpaɪd",
+        "tags": {
+            "topic": "description",
+            "freq": "low",
+            "sublevel": "a1_2"
+        },
         "id": "state_09",
         "group": "state",
         "examples": [
@@ -1083,6 +1278,11 @@
     "full": {
         "word": "full",
         "ipa": "fʊl",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_10",
         "group": "state",
         "examples": [
@@ -1110,6 +1310,11 @@
     "empty": {
         "word": "empty",
         "ipa": "ˈɛmpti",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_11",
         "group": "state",
         "examples": [
@@ -1137,6 +1342,11 @@
     "clean": {
         "word": "clean",
         "ipa": "kliːn",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_12",
         "group": "state",
         "examples": [
@@ -1164,6 +1374,11 @@
     "dirty": {
         "word": "dirty",
         "ipa": "ˈdɜːti",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "state_13",
         "group": "state",
         "examples": [
@@ -1191,6 +1406,11 @@
     "married": {
         "word": "married",
         "ipa": "ˈmaɹid",
+        "tags": {
+            "topic": "people",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "state_14",
         "group": "state",
         "examples": [
@@ -1216,6 +1436,11 @@
     "single": {
         "word": "single",
         "ipa": "ˈsɪŋɡəl",
+        "tags": {
+            "topic": "people",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "state_15",
         "group": "state",
         "examples": [
@@ -1241,6 +1466,11 @@
     "warm": {
         "word": "warm",
         "ipa": "wɔːm",
+        "tags": {
+            "topic": "weather",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_01",
         "group": "senses",
         "examples": [
@@ -1268,6 +1498,11 @@
     "cold": {
         "word": "cold",
         "ipa": "kəʊld",
+        "tags": {
+            "topic": "weather",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_02",
         "group": "senses",
         "examples": [
@@ -1295,6 +1530,11 @@
     "hot": {
         "word": "hot",
         "ipa": "hɒt",
+        "tags": {
+            "topic": "weather",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_03",
         "group": "senses",
         "examples": [
@@ -1322,6 +1562,11 @@
     "cool": {
         "word": "cool",
         "ipa": "kuːl",
+        "tags": {
+            "topic": "weather",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "senses_04",
         "group": "senses",
         "examples": [
@@ -1349,6 +1594,11 @@
     "wet": {
         "word": "wet",
         "ipa": "wɛt",
+        "tags": {
+            "topic": "weather",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "senses_05",
         "group": "senses",
         "examples": [
@@ -1376,6 +1626,11 @@
     "dry": {
         "word": "dry",
         "ipa": "dɹaɪ",
+        "tags": {
+            "topic": "weather",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "senses_06",
         "group": "senses",
         "examples": [
@@ -1403,6 +1658,11 @@
     "bright": {
         "word": "bright",
         "ipa": "bɹaɪt",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_07",
         "group": "senses",
         "examples": [
@@ -1430,6 +1690,11 @@
     "dark": {
         "word": "dark",
         "ipa": "dɑːk",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_08",
         "group": "senses",
         "examples": [
@@ -1457,6 +1722,11 @@
     "loud": {
         "word": "loud",
         "ipa": "laʊd",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_09",
         "group": "senses",
         "examples": [
@@ -1484,6 +1754,11 @@
     "quiet": {
         "word": "quiet",
         "ipa": "ˈkwaɪət",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_10",
         "group": "senses",
         "examples": [
@@ -1511,6 +1786,11 @@
     "healthy": {
         "word": "healthy",
         "ipa": "ˈhɛlθi",
+        "tags": {
+            "topic": "health",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_11",
         "group": "senses",
         "examples": [
@@ -1538,6 +1818,11 @@
     "sick": {
         "word": "sick",
         "ipa": "sɪk",
+        "tags": {
+            "topic": "health",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_12",
         "group": "senses",
         "examples": [
@@ -1565,6 +1850,11 @@
     "hungry": {
         "word": "hungry",
         "ipa": "ˈhʌŋɡɹi",
+        "tags": {
+            "topic": "food",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_13",
         "group": "senses",
         "examples": [
@@ -1592,6 +1882,11 @@
     "thirsty": {
         "word": "thirsty",
         "ipa": "ˈθɜːsti",
+        "tags": {
+            "topic": "food",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_14",
         "group": "senses",
         "examples": [
@@ -1618,6 +1913,11 @@
     "tired": {
         "word": "tired",
         "ipa": "ˈtaɪəd",
+        "tags": {
+            "topic": "health",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_15",
         "group": "senses",
         "examples": [
@@ -1645,6 +1945,11 @@
     "late": {
         "word": "late",
         "ipa": "leɪt",
+        "tags": {
+            "topic": "time",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_01",
         "group": "feelings",
         "examples": [
@@ -1672,6 +1977,11 @@
     "early": {
         "word": "early",
         "ipa": "ˈɜːli",
+        "tags": {
+            "topic": "time",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_02",
         "group": "feelings",
         "examples": [
@@ -1699,6 +2009,11 @@
     "fast": {
         "word": "fast",
         "ipa": "fɑːst",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_03",
         "group": "feelings",
         "examples": [
@@ -1726,6 +2041,11 @@
     "slow": {
         "word": "slow",
         "ipa": "sləʊ",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_04",
         "group": "feelings",
         "examples": [
@@ -1753,6 +2073,11 @@
     "friendly": {
         "word": "friendly",
         "ipa": "ˈfɹɛndli",
+        "tags": {
+            "topic": "people",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_05",
         "group": "feelings",
         "examples": [
@@ -1783,6 +2108,11 @@
     "nice": {
         "word": "nice",
         "ipa": "naɪs",
+        "tags": {
+            "topic": "people",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_06",
         "group": "feelings",
         "examples": [
@@ -1813,6 +2143,11 @@
     "funny": {
         "word": "funny",
         "ipa": "ˈfʌni",
+        "tags": {
+            "topic": "feelings",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_07",
         "group": "feelings",
         "examples": [
@@ -1843,6 +2178,11 @@
     "sad": {
         "word": "sad",
         "ipa": "sad",
+        "tags": {
+            "topic": "feelings",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_08",
         "group": "feelings",
         "examples": [
@@ -1870,6 +2210,11 @@
     "happy": {
         "word": "happy",
         "ipa": "ˈhapi",
+        "tags": {
+            "topic": "feelings",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_09",
         "group": "feelings",
         "examples": [
@@ -1900,6 +2245,11 @@
     "angry": {
         "word": "angry",
         "ipa": "ˈaŋɡɹi",
+        "tags": {
+            "topic": "feelings",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "feelings_10",
         "group": "feelings",
         "examples": [
@@ -1927,6 +2277,11 @@
     "calm": {
         "word": "calm",
         "ipa": "kɑːm",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "feelings_11",
         "group": "feelings",
         "examples": [
@@ -1954,6 +2309,11 @@
     "delicious": {
         "word": "delicious",
         "ipa": "dɪˈlɪʃəs",
+        "tags": {
+            "topic": "food",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_12",
         "group": "feelings",
         "examples": [
@@ -1983,6 +2343,11 @@
     "sweet": {
         "word": "sweet",
         "ipa": "swiːt",
+        "tags": {
+            "topic": "food",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_13",
         "group": "feelings",
         "examples": [
@@ -2010,6 +2375,11 @@
     "salty": {
         "word": "salty",
         "ipa": "ˈsɔːlti",
+        "tags": {
+            "topic": "food",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "feelings_14",
         "group": "feelings",
         "examples": [
@@ -2036,6 +2406,11 @@
     "sour": {
         "word": "sour",
         "ipa": "ˈsaʊə",
+        "tags": {
+            "topic": "food",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "feelings_15",
         "group": "feelings",
         "examples": [

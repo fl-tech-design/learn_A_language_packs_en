@@ -1,6 +1,11 @@
 {
   "infinitive": "to come",
   "ipa": "tə kʌm",
+  "tags": {
+    "topic": "transport",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "collocations": [
     "to come home",

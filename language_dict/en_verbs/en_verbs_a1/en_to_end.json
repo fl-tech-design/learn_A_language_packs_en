@@ -1,6 +1,11 @@
 {
   "infinitive": "to end",
   "ipa": "tə ɛnd",
+  "tags": {
+    "topic": "time",
+    "freq": "medium",
+    "sublevel": "a1_2"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "to end well",

@@ -1,6 +1,11 @@
 {
   "infinitive": "to go",
   "ipa": "tə ɡəʊ",
+  "tags": {
+    "topic": "transport",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "collocations": [
     "to go home",

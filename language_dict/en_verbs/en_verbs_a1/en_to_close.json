@@ -1,6 +1,11 @@
 {
   "infinitive": "to close",
   "ipa": "tə kləʊz",
+  "tags": {
+    "topic": "home",
+    "freq": "medium",
+    "sublevel": "a1_2"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "to close the door",

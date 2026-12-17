@@ -1,6 +1,11 @@
 {
   "infinitive": "to open",
   "ipa": "tə ˈəʊpən",
+  "tags": {
+    "topic": "home",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "to open the door",

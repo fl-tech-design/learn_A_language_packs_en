@@ -1,6 +1,11 @@
 {
   "infinitive": "to begin",
   "ipa": "tə bɪˈɡɪn",
+  "tags": {
+    "topic": "time",
+    "freq": "medium",
+    "sublevel": "a1_2"
+  },
   "conjugation_type": "irregular",
   "collocations": [
     "to begin work",

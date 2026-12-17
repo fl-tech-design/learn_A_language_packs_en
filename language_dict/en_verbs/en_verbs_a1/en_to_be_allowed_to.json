@@ -1,6 +1,11 @@
 {
   "infinitive": "to be allowed to",
   "ipa": "tə biː əˈlaʊd tuː",
+  "tags": {
+    "topic": "grammar",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "past": {
     "translations": [

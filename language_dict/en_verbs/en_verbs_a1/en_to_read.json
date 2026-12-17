@@ -1,6 +1,11 @@
 {
   "infinitive": "to read",
   "ipa": "tə ɹiːd",
+  "tags": {
+    "topic": "leisure",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "past": {
     "translations": [

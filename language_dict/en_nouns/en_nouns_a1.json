@@ -10,6 +10,11 @@
       "plural": "the men",
       "plural_type": "irregular",
       "ipa": "mæn",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The man is tall.",
         "I know the man."
@@ -40,6 +45,11 @@
       "plural": "the women",
       "plural_type": "irregular",
       "ipa": "ˈwʊmən",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The woman is a teacher.",
         "The woman lives here."
@@ -70,6 +80,11 @@
       "plural": "the children",
       "plural_type": "irregular",
       "ipa": "tʃaɪld",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The child plays in the garden.",
         "I see a child."
@@ -100,6 +115,11 @@
       "plural": "the families",
       "plural_type": "regular",
       "ipa": "ˈfaməli",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "My family is big.",
         "The family lives in Berlin."
@@ -130,6 +150,11 @@
       "plural": "the friends",
       "plural_type": "regular",
       "ipa": "fɹɛnd",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "This is my friend.",
         "My friend comes from Spain."
@@ -160,6 +185,11 @@
       "plural": "the friends",
       "plural_type": "regular",
       "ipa": "fɹɛnd",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "My friend is called Anna.",
         "I meet my friend."
@@ -190,6 +220,11 @@
       "plural": "the fathers",
       "plural_type": "regular",
       "ipa": "ˈfɑːðə",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "My father works a lot.",
         "The father cooks today."
@@ -220,6 +255,11 @@
       "plural": "the mothers",
       "plural_type": "regular",
       "ipa": "ˈmʌðə",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "My mother is a doctor.",
         "The mother reads a book."
@@ -250,6 +290,11 @@
       "plural": "the brothers",
       "plural_type": "regular",
       "ipa": "ˈbɹʌðə",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "My brother is ten years old.",
         "I have a brother."
@@ -280,6 +325,11 @@
       "plural": "the sisters",
       "plural_type": "regular",
       "ipa": "ˈsɪstə",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "My sister lives in Hamburg.",
         "I love my sister."
@@ -310,6 +360,11 @@
       "plural": "the sons",
       "plural_type": "regular",
       "ipa": "sʌn",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "The son plays football.",
         "This is my son."
@@ -340,6 +395,11 @@
       "plural": "the daughters",
       "plural_type": "regular",
       "ipa": "ˈdɔːtə",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "My daughter goes to school.",
         "She has a daughter."
@@ -370,6 +430,11 @@
       "plural": "the boys",
       "plural_type": "regular",
       "ipa": "bɔɪ",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The boy is very nice.",
         "The boy likes to play."
@@ -400,6 +465,11 @@
       "plural": "the girls",
       "plural_type": "regular",
       "ipa": "ɡɜːl",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The girl sings beautifully.",
         "I know the girl."
@@ -430,6 +500,11 @@
       "plural": "the neighbours",
       "plural_type": "regular",
       "ipa": "ˈneɪbə",
+      "tags": {
+        "topic": "people",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "My neighbour is friendly.",
         "The neighbour helps me."
@@ -460,6 +535,11 @@
       "plural": "the flats",
       "plural_type": "regular",
       "ipa": "flat",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The flat is small.",
         "I am looking for a flat."
@@ -494,6 +574,11 @@
       "plural": "the houses",
       "plural_type": "regular",
       "ipa": "haʊs",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The house is old.",
         "We have a house."
@@ -524,6 +609,11 @@
       "plural": "the rooms",
       "plural_type": "regular",
       "ipa": "ɹuːm",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "My room is big.",
         "The room has a window."
@@ -558,6 +648,11 @@
       "plural": "the kitchens",
       "plural_type": "regular",
       "ipa": "ˈkɪtʃən",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The kitchen is modern.",
         "I cook in the kitchen."
@@ -588,6 +683,11 @@
       "plural": "the bathrooms",
       "plural_type": "regular",
       "ipa": "ˈbɑːθɹuːm",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The bathroom is clean.",
         "I clean the bathroom."
@@ -618,6 +718,11 @@
       "plural": "the bedrooms",
       "plural_type": "regular",
       "ipa": "ˈbɛdɹuːm",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "The bedroom is upstairs.",
         "I sleep in the bedroom."
@@ -648,6 +753,11 @@
       "plural": "the living rooms",
       "plural_type": "regular",
       "ipa": "ˈlɪvɪŋ ɹuːm",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "There is a sofa in the living room.",
         "We sit in the living room."
@@ -678,6 +788,11 @@
       "plural": "the tables",
       "plural_type": "regular",
       "ipa": "ˈteɪbəl",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The table is big.",
         "The book is on the table."
@@ -708,6 +823,11 @@
       "plural": "the chairs",
       "plural_type": "regular",
       "ipa": "tʃeə",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The chair is comfortable.",
         "I sit on the chair."
@@ -738,6 +858,11 @@
       "plural": "the beds",
       "plural_type": "regular",
       "ipa": "bɛd",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The bed is soft.",
         "I go to bed."
@@ -768,6 +893,11 @@
       "plural": "the wardrobes",
       "plural_type": "regular",
       "ipa": "ˈwɔːdɹəʊb",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "The wardrobe is new.",
         "The clothes are in the wardrobe."
@@ -798,6 +928,11 @@
       "plural": "the sofas",
       "plural_type": "regular",
       "ipa": "ˈsəʊfə",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "The sofa is grey.",
         "We sit on the sofa."
@@ -828,6 +963,11 @@
       "plural": "the lamps",
       "plural_type": "regular",
       "ipa": "lamp",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "The lamp is broken.",
         "The lamp is on the table."
@@ -858,6 +998,11 @@
       "plural": "the doors",
       "plural_type": "regular",
       "ipa": "dɔː",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The door is open.",
         "Please close the door."
@@ -888,6 +1033,11 @@
       "plural": "the windows",
       "plural_type": "regular",
       "ipa": "ˈwɪndəʊ",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The window is big.",
         "Please open the window."
@@ -918,6 +1068,11 @@
       "plural": "the balconies",
       "plural_type": "regular",
       "ipa": "ˈbalkəni",
+      "tags": {
+        "topic": "home",
+        "freq": "low",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "We have a balcony.",
         "I like to sit on the balcony."
@@ -948,6 +1103,11 @@
       "plural": "the gardens",
       "plural_type": "regular",
       "ipa": "ˈɡɑːdən",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "The garden is beautiful.",
         "The children play in the garden."
@@ -978,6 +1138,11 @@
       "plural": "the rents",
       "plural_type": "regular",
       "ipa": "ɹɛnt",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "The rent is expensive.",
         "I pay the rent at the end of the month."
@@ -1008,6 +1173,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "bɹɛd",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "The bread is fresh.",
@@ -1035,6 +1205,11 @@
       "plural": "the cheeses",
       "plural_type": "regular",
       "ipa": "tʃiːz",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The cheese tastes good.",
         "I eat bread with cheese."
@@ -1065,6 +1240,11 @@
       "plural": "the apples",
       "plural_type": "regular",
       "ipa": "ˈapəl",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The apple is red.",
         "I eat an apple every day."
@@ -1095,6 +1275,11 @@
       "plural": "the bananas",
       "plural_type": "regular",
       "ipa": "bəˈnɑːnə",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The banana is yellow.",
         "I buy three bananas."
@@ -1125,6 +1310,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈwɔːtə",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "The water is cold.",
@@ -1152,6 +1342,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈkɒfi",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "The coffee is hot.",
@@ -1183,6 +1378,11 @@
       "plural": "the teas",
       "plural_type": "regular",
       "ipa": "tiː",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The tea tastes good.",
         "I like to drink tea."
@@ -1213,6 +1413,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "mɪlk",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually no plural",
       "examples": [
         "The milk is fresh.",
@@ -1240,6 +1445,11 @@
       "plural": "the eggs",
       "plural_type": "regular",
       "ipa": "ɛɡ",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The egg is boiled.",
         "I eat two eggs for breakfast."
@@ -1270,6 +1480,11 @@
       "plural": "the fish",
       "plural_type": "irregular",
       "ipa": "fɪʃ",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The fish is delicious.",
         "I like to eat fish."
@@ -1300,6 +1515,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "miːt",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "The meat is expensive.",
@@ -1327,6 +1547,11 @@
       "plural": "the salads",
       "plural_type": "regular",
       "ipa": "ˈsaləd",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "The salad is fresh.",
         "I'll have the salad."
@@ -1357,6 +1582,11 @@
       "plural": "the soups",
       "plural_type": "regular",
       "ipa": "suːp",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "The soup is warm.",
         "The soup tastes good."
@@ -1387,6 +1617,11 @@
       "plural": "the cakes",
       "plural_type": "regular",
       "ipa": "keɪk",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The cake is sweet.",
         "I bake a cake."
@@ -1417,6 +1652,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈaɪs kɹiːm",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "The ice cream is cold.",
@@ -1444,6 +1684,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "fɹuːt",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "usually singular",
       "examples": [
         "The fruit is fresh.",
@@ -1471,6 +1716,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈvɛdʒtəbəlz",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "usually plural",
       "examples": [
         "The vegetables are healthy.",
@@ -1498,6 +1748,11 @@
       "plural": "the juices",
       "plural_type": "regular",
       "ipa": "dʒuːs",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "The juice is sweet.",
         "I drink a juice."
@@ -1528,6 +1783,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "wɜːk",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "I enjoy the work.",
@@ -1559,6 +1819,11 @@
       "plural": "the professions",
       "plural_type": "regular",
       "ipa": "pɹəˈfɛʃən",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "What is your profession?",
         "My profession is teacher."
@@ -1589,6 +1854,11 @@
       "plural": "the offices",
       "plural_type": "regular",
       "ipa": "ˈɒfɪs",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "The office is on the third floor.",
         "I work in the office."
@@ -1619,6 +1889,11 @@
       "plural": "the appointments",
       "plural_type": "regular",
       "ipa": "əˈpɔɪntmənt",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "I have an appointment at 10 o'clock.",
         "The appointment is important."
@@ -1653,6 +1928,11 @@
       "plural": "the breaks",
       "plural_type": "regular",
       "ipa": "bɹeɪk",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "We take a break.",
         "The break is at 12 o'clock."
@@ -1687,6 +1967,11 @@
       "plural": "the computers",
       "plural_type": "regular",
       "ipa": "kəmˈpjuːtə",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The computer is new.",
         "I work on the computer."
@@ -1717,6 +2002,11 @@
       "plural": "the telephones",
       "plural_type": "regular",
       "ipa": "ˈtɛlɪfəʊn",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The telephone is ringing.",
         "My telephone is broken."
@@ -1747,6 +2037,11 @@
       "plural": "the emails",
       "plural_type": "regular",
       "ipa": "ˈiːmeɪl",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "I write an email.",
         "I received an email."
@@ -1781,6 +2076,11 @@
       "plural": "the days",
       "plural_type": "regular",
       "ipa": "deɪ",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The day is beautiful.",
         "I have a good day."
@@ -1811,6 +2111,11 @@
       "plural": "the weeks",
       "plural_type": "regular",
       "ipa": "wiːk",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The week is long.",
         "I work five days per week."
@@ -1841,6 +2146,11 @@
       "plural": "the months",
       "plural_type": "regular",
       "ipa": "mʌnθ",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The month is almost over.",
         "I pay the rent every month."
@@ -1871,6 +2181,11 @@
       "plural": "the years",
       "plural_type": "regular",
       "ipa": "jɪə",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The year has twelve months.",
         "I have been learning German for a year."
@@ -1901,6 +2216,11 @@
       "plural": "the clocks",
       "plural_type": "regular",
       "ipa": "klɒk",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The clock is broken.",
         "What time is it?"
@@ -1931,6 +2251,11 @@
       "plural": "the mornings",
       "plural_type": "regular",
       "ipa": "ˈmɔːnɪŋ",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The morning is quiet.",
         "In the morning I drink coffee."
@@ -1961,6 +2286,11 @@
       "plural": "the evenings",
       "plural_type": "regular",
       "ipa": "ˈiːvnɪŋ",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The evening is beautiful.",
         "In the evening I watch TV."
@@ -1991,6 +2321,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "spɔːt",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "Sport is healthy.",
@@ -2022,6 +2357,11 @@
       "plural": "the cinemas",
       "plural_type": "regular",
       "ipa": "ˈsɪnəmə",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The cinema is new.",
         "We go to the cinema."
@@ -2056,6 +2396,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈmjuːzɪk",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "The music is loud.",
@@ -2087,6 +2432,11 @@
       "plural": "the parks",
       "plural_type": "regular",
       "ipa": "pɑːk",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The park is big.",
         "We go to the park."
@@ -2117,6 +2467,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈwɛðə",
+      "tags": {
+        "topic": "weather",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "The weather is beautiful.",
@@ -2144,6 +2499,11 @@
       "plural": "the books",
       "plural_type": "regular",
       "ipa": "bʊk",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The book is interesting.",
         "I read a book."
@@ -2174,6 +2534,11 @@
       "plural": "the films",
       "plural_type": "regular",
       "ipa": "fɪlm",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The film is good.",
         "I watch a film."
@@ -2204,6 +2569,11 @@
       "plural": "the games",
       "plural_type": "regular",
       "ipa": "ɡeɪm",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The game is fun.",
         "We play a game."
@@ -2234,6 +2604,11 @@
       "plural": "the balls",
       "plural_type": "regular",
       "ipa": "bɔːl",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The ball is round.",
         "The children play with the ball."
@@ -2264,6 +2639,11 @@
       "plural": "the bicycles",
       "plural_type": "regular",
       "ipa": "ˈbaɪsɪkəl",
+      "tags": {
+        "topic": "transport",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The bicycle is new.",
         "I ride the bicycle."
@@ -2294,6 +2674,11 @@
       "plural": "the lakes",
       "plural_type": "regular",
       "ipa": "leɪk",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "The lake is deep.",
         "We swim in the lake."
@@ -2324,6 +2709,11 @@
       "plural": "the mountains",
       "plural_type": "regular",
       "ipa": "ˈmaʊntɪn",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The mountain is high.",
         "We hike in the mountains."
@@ -2354,6 +2744,11 @@
       "plural": "the cities",
       "plural_type": "regular",
       "ipa": "ˈsɪti",
+      "tags": {
+        "topic": "nature",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The city is big.",
         "I live in a small city."
@@ -2384,6 +2779,11 @@
       "plural": "the countries",
       "plural_type": "regular",
       "ipa": "ˈkʌntɹi",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The country is beautiful.",
         "I come from a warm country."
@@ -2414,6 +2814,11 @@
       "plural": "the streets",
       "plural_type": "regular",
       "ipa": "stɹiːt",
+      "tags": {
+        "topic": "transport",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "The street is long.",
         "I live on this street."

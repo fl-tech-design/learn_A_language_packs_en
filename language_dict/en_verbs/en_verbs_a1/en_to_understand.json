@@ -1,6 +1,11 @@
 {
   "infinitive": "to understand",
   "ipa": "tə ˌʌndəˈstand",
+  "tags": {
+    "topic": "people",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "past": {
     "translations": [
