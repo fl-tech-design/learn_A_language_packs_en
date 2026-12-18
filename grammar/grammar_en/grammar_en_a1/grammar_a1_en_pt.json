@@ -1,0 +1,2294 @@
+{
+  "schema_version": "2.0.0",
+  "content_version": "0.1.0",
+  "generated": "2026-12-18",
+  "framework": "CEFR",
+  "direction": {
+    "l1": "en",
+    "l2": "pt"
+  },
+  "ui_languages": [
+    "en"
+  ],
+  "l1_variant": "en-GB",
+  "l2_variant": "pt-PT",
+  "content_status": "draft",
+  "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "sources": [
+      "CEFR A1 descriptors",
+      "CAPLE ACESSO (A1)"
+    ]
+  },
+  "field_docs": {
+    "id": "stable, unique, never reuse. Recommendation: L2 prefix, e.g. gr_a1_de_vrb_001 (progress key)",
+    "level": "CEFR level, e.g. A1",
+    "category": "ID of a category from categories",
+    "order": "sort order within the category, in steps of 10",
+    "title": "UI title, keyed by ui_languages",
+    "summary": "one sentence for the list view, keyed by ui_languages",
+    "explanation": "detailed explanation, keyed by ui_languages",
+    "contrast": "core difference L1 - L2, keyed by ui_languages",
+    "examples": "list of {l1, l2, hint?}; hint keyed by ui_languages",
+    "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+    "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+    "prerequisites": "optional, IDs of blocks that should be read first",
+    "exam_focus": "optional, exam hint, keyed by ui_languages",
+    "tags": "free keywords for filter/search"
+  },
+  "levels": [
+    "A1"
+  ],
+  "levels_info": [
+    {
+      "level": "A1",
+      "title": {
+        "en": "Beginner"
+      },
+      "can_do": {
+        "en": "Understand and build simple sentences about yourself and everyday life."
+      },
+      "exams": [
+        "CAPLE ACESSO (A1)"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "sentence_structure",
+      "order": 1,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Sentence structure and word order"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "questions_negation",
+      "order": 2,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Questions and negation"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "verbs_tenses",
+      "order": 3,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Verbs and tenses"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "nouns_articles",
+      "order": 4,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Nouns and articles"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "pronouns",
+      "order": 5,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Pronouns"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "adjectives_adverbs",
+      "order": 6,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Adjectives, adverbs, comparison"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "prepositions",
+      "order": 7,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Prepositions"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "ser_estar",
+      "order": 8,
+      "scope": "pt",
+      "parent": "verbs_tenses",
+      "title": {
+        "en": "ser, estar, ter, há"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "modal_verbs",
+      "order": 9,
+      "scope": "pt",
+      "parent": "verbs_tenses",
+      "title": {
+        "en": "poder, querer, dever, ter de (modal verbs)"
+      },
+      "levels": [
+        "A1"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "gr_a1_pt_vrb_001",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 10,
+      "title": {
+        "en": "Present tense: regular -ar, -er, -ir verbs"
+      },
+      "summary": {
+        "en": "Portuguese has three regular conjugation patterns, and the verb ending shows the person."
+      },
+      "explanation": {
+        "en": "English keeps almost the same form (I speak, you speak, we speak) and only adds -s for he speaks. Portuguese changes the ending for every person, so the verb itself tells you who acts. Remove -ar, -er or -ir from the infinitive and add the endings: falar gives falo, falas, fala, falamos, falam. The tu form always ends in -s and the eles, elas, vocês form ends in -m, which is why the subject pronoun can usually be dropped.\n\nPresent tense of falar (to speak), comer (to eat), partir (to leave):\n- eu → falo → como → parto\n- tu → falas → comes → partes\n- ele/ela/você → fala → come → parte\n- nós → falamos → comemos → partimos\n- eles/elas/vocês → falam → comem → partem"
+      },
+      "contrast": {
+        "en": "English has one present pattern; Portuguese has three conjugation classes (-ar, -er, -ir) with their own endings."
+      },
+      "examples": [
+        {
+          "l1": "I speak Portuguese a little.",
+          "l2": "Falo um pouco de português.",
+          "hint": {
+            "en": "falar: eu falo"
+          }
+        },
+        {
+          "l1": "You eat bread every morning.",
+          "l2": "Comes pão todas as manhãs.",
+          "hint": {
+            "en": "comer: tu comes"
+          }
+        },
+        {
+          "l1": "We leave at eight o'clock.",
+          "l2": "Partimos às oito horas.",
+          "hint": {
+            "en": "partir: nós partimos"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "eu fala",
+        "correct": "eu falo",
+        "why": {
+          "en": "Using one flat verb form as in English: 'eu fala' is wrong, it must be 'eu falo'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the tu form of comer?"
+        },
+        "solution": "comes",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "present_tense",
+        "regular_verbs"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_vrb_002",
+      "level": "A1",
+      "category": "ser_estar",
+      "order": 10,
+      "title": {
+        "en": "ser versus estar: two verbs for be"
+      },
+      "summary": {
+        "en": "Portuguese splits English be into ser for identity and estar for location and temporary states."
+      },
+      "explanation": {
+        "en": "English has one verb be: I am a teacher, I am tired, I am in Lisbon. Portuguese splits it into ser and estar. Ser covers identity, origin, profession and lasting qualities: 'Sou professor', 'Sou de Manchester', 'Ela é alta'. Estar covers location, mood and temporary states: 'Estou em casa', 'Estás cansado'. The choice can change the message: 'É simpático' means he is a nice person, while 'Está simpático' means he is being nice today. English speakers often use ser everywhere because be feels like one verb, but location and states normally need estar.\n\nser and estar in the present tense, with their typical uses:\n- eu → sou → estou\n- tu → és → estás\n- ele/ela/você → é → está\n- nós → somos → estamos\n- eles/elas/vocês → são → estão\n- identity, origin, profession → Sou de Londres. → not used\n- lasting quality → Ela é alta. → not used\n- location → not used → Estou em casa.\n- temporary state or mood → not used → Estás cansado."
+      },
+      "contrast": {
+        "en": "English 'be' is one verb; Portuguese splits ser (identity) from estar (place, temporary state)."
+      },
+      "examples": [
+        {
+          "l1": "I am a teacher and I am from Manchester.",
+          "l2": "Sou professor e sou de Manchester.",
+          "hint": {
+            "en": "ser for identity and origin"
+          }
+        },
+        {
+          "l1": "Are you tired today?",
+          "l2": "Estás cansado hoje?",
+          "hint": {
+            "en": "estar for a temporary state"
+          }
+        },
+        {
+          "l1": "The keys are on the table.",
+          "l2": "As chaves estão em cima da mesa.",
+          "hint": {
+            "en": "estar for location"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Sou cansado.",
+        "correct": "Estou cansado.",
+        "why": {
+          "en": "Using ser for a temporary state, 'Sou cansado' is wrong; say 'Estou cansado'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which verb would you use to say where you are right now?"
+        },
+        "solution": "estar (estou aqui)",
+        "accepted": [
+          "estar"
+        ]
+      },
+      "tags": [
+        "ser_estar",
+        "two_verbs"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_vrb_003",
+      "level": "A1",
+      "category": "ser_estar",
+      "order": 20,
+      "title": {
+        "en": "ter and haver: having, age and há"
+      },
+      "summary": {
+        "en": "Portuguese uses ter for possession and age, while há means there is or ago."
+      },
+      "explanation": {
+        "en": "English have shows possession and be expresses age (I am twenty-five); Portuguese uses ter for both: 'Tenho um carro', 'Tenho vinte e cinco anos'. English there is and there are become há, an impersonal form of haver that never changes for number: 'Há um problema', 'Há duas cadeiras'. Há also means ago with a past tense: 'Cheguei há duas horas'. Haver is not used for possession in modern speech, so 'Hei um carro' is not an option. Watch the plural of ter: ele tem but eles têm, with a circumflex that English has no equivalent for.\n\nter in the present tense and the impersonal forms of haver:\n- eu → tenho → not used\n- tu → tens → not used\n- ele/ela/você → tem → há (there is)\n- nós → temos → not used\n- eles/elas/vocês → têm → not used\n- age → Tenho vinte e cinco anos. → not used\n- there is → not used → Há um problema.\n- ago → not used → Cheguei há duas horas."
+      },
+      "contrast": {
+        "en": "English says 'I am 25'; Portuguese uses ter for age and há for there is / ago."
+      },
+      "examples": [
+        {
+          "l1": "I have a car.",
+          "l2": "Tenho um carro.",
+          "hint": {
+            "en": "ter for possession"
+          }
+        },
+        {
+          "l1": "I am twenty-five years old.",
+          "l2": "Tenho vinte e cinco anos.",
+          "hint": {
+            "en": "age with ter"
+          }
+        },
+        {
+          "l1": "There is a problem.",
+          "l2": "Há um problema.",
+          "hint": {
+            "en": "há means there is"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Sou vinte e cinco anos.",
+        "correct": "Tenho vinte e cinco anos.",
+        "why": {
+          "en": "Expressing age with ser as English does, 'Sou vinte e cinco anos' is wrong; Portuguese says 'Tenho vinte e cinco anos'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which verb do you need to say how old you are?"
+        },
+        "solution": "ter (tenho)",
+        "accepted": [
+          "ter"
+        ]
+      },
+      "tags": [
+        "ser_estar",
+        "ter_haver",
+        "having_age"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_vrb_004",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 20,
+      "title": {
+        "en": "ir and fazer: two irregular everyday verbs"
+      },
+      "summary": {
+        "en": "ir and fazer are irregular in almost every person and must be learnt as whole forms."
+      },
+      "explanation": {
+        "en": "English go and do only change in the third person (he goes, he does). Portuguese ir and fazer change almost everywhere: vou, vais, vai, vamos, vão and faço, fazes, faz, fazemos, fazem. The eu form still ends in -o, but the stem is unrecognisable, so you cannot build it from the infinitive. Fazer also covers weather where English uses be: 'Faz calor' means it is hot. Note the related verb vir: ele vem (he comes) but eles vêm (they come), the same circumflex pattern as tem and têm.\n\nPresent tense of ir (to go) and fazer (to do, to make):\n- eu → vou → faço\n- tu → vais → fazes\n- ele/ela/você → vai → faz\n- nós → vamos → fazemos\n- eles/elas/vocês → vão → fazem"
+      },
+      "contrast": {
+        "en": "English go and do are irregular too, but Portuguese ir and fazer change in almost every person."
+      },
+      "examples": [
+        {
+          "l1": "I go to work by bus.",
+          "l2": "Vou para o trabalho de autocarro.",
+          "hint": {
+            "en": "ir: eu vou"
+          }
+        },
+        {
+          "l1": "What are you doing tonight?",
+          "l2": "O que é que fazes hoje à noite?",
+          "hint": {
+            "en": "fazer: tu fazes"
+          }
+        },
+        {
+          "l1": "We make breakfast at seven.",
+          "l2": "Fazemos o pequeno-almoço às sete.",
+          "hint": {
+            "en": "fazer: nós fazemos"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "eu io",
+        "correct": "eu vou",
+        "why": {
+          "en": "Regularising the stems, 'eu io' and 'eu fazo' do not exist; the forms are 'eu vou' and 'eu faço'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say they go, using ir?"
+        },
+        "solution": "eles vão",
+        "accepted": [
+          "vão"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "fazer_two",
+        "irregular_everyday"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_vrb_005",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 10,
+      "title": {
+        "en": "Subject pronouns are usually dropped"
+      },
+      "summary": {
+        "en": "Because the verb ending shows the person, Portuguese normally leaves the subject pronoun out."
+      },
+      "explanation": {
+        "en": "English sentences need a subject: I speak, you speak, and even a dummy it in it rains. Portuguese verb endings already show the person, so 'Falo português' is complete and 'Eu falo português' adds emphasis, rather like I do speak Portuguese. Keep the pronoun when the form is ambiguous, because fala can be ele, ela or você, or when you contrast people: 'Eu trabalho e tu estudas'. Weather verbs take no subject at all: 'Chove muito'. Copying English pronoun by pronoun is grammatical but sounds heavy and insistent.\n\nThe same sentence with and without the subject pronoun:\n- Eu falo português. → Falo português. → I speak Portuguese.\n- Tu comes pão. → Comes pão. → You eat bread.\n- Nós vamos ao Porto. → Vamos ao Porto. → We go to Porto.\n- Eles têm fome. → Têm fome. → They are hungry.\n- Ela está em casa. → Está em casa. → She is at home."
+      },
+      "contrast": {
+        "en": "English always names the subject; Portuguese drops the pronoun and marks the person on the verb."
+      },
+      "examples": [
+        {
+          "l1": "I live in Lisbon.",
+          "l2": "Vivo em Lisboa.",
+          "hint": {
+            "en": "no pronoun needed"
+          }
+        },
+        {
+          "l1": "I work and you study.",
+          "l2": "Eu trabalho e tu estudas.",
+          "hint": {
+            "en": "pronouns mark a contrast"
+          }
+        },
+        {
+          "l1": "It rains a lot in winter.",
+          "l2": "Chove muito no inverno.",
+          "hint": {
+            "en": "no dummy subject it"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Eu falo, eu como, eu vou. (neutral)",
+        "correct": "Falo, como, vou. (neutral)",
+        "why": {
+          "en": "Repeating the pronoun in every sentence as English does, 'Eu falo, eu como, eu vou' sounds insistent rather than neutral."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "When would you keep the pronoun eu in a sentence?"
+        },
+        "solution": "Para ênfase: 'Eu falo, tu não.'",
+        "accepted": [
+          "para ênfase"
+        ]
+      },
+      "tags": [
+        "pronouns",
+        "subject_pronouns",
+        "usually_dropped"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_vrb_006",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 20,
+      "title": {
+        "en": "Addressing people: tu, você, o senhor"
+      },
+      "summary": {
+        "en": "English has one you, while Portuguese chooses between tu, você and o senhor with different verb forms."
+      },
+      "explanation": {
+        "en": "English you works for a child, a friend and a judge. Portuguese chooses a register: tu is informal and takes the second person singular (tu falas), você is polite and neutral but takes the third person singular (você fala), and o senhor or a senhora is more formal and also uses the third person (o senhor fala). The plural vocês takes the third person plural (vocês falam). In Portugal você is often avoided by using the third person verb alone: 'Quer um café?'. The old plural vós is archaic and is not used in everyday speech. Switching between tu and você with one person sounds inconsistent.\n\nForms of address, register and the verb form they require:\n- tu → informal → 2nd person singular → Tu falas inglês.\n- você → polite, neutral → 3rd person singular → Você fala inglês.\n- o senhor / a senhora → formal → 3rd person singular → O senhor fala inglês.\n- vocês → plural, all registers → 3rd person plural → Vocês falam inglês."
+      },
+      "contrast": {
+        "en": "English has one you; Portuguese chooses tu, você or o senhor, each with its own verb form."
+      },
+      "examples": [
+        {
+          "l1": "Do you want a coffee, Ana?",
+          "l2": "Queres um café, Ana?",
+          "hint": {
+            "en": "informal tu, second person"
+          }
+        },
+        {
+          "l1": "Would you like a coffee, sir?",
+          "l2": "O senhor quer um café?",
+          "hint": {
+            "en": "o senhor takes third person"
+          }
+        },
+        {
+          "l1": "Do you all speak English?",
+          "l2": "Vocês falam inglês?",
+          "hint": {
+            "en": "vocês takes third person plural"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "você falas",
+        "correct": "você fala",
+        "why": {
+          "en": "Giving você a second person verb, 'você falas' is wrong; it must be 'você fala'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which form of address would you choose for a doctor you do not know?"
+        },
+        "solution": "o senhor / a senhora",
+        "accepted": [
+          "o senhor"
+        ]
+      },
+      "tags": [
+        "pronouns",
+        "addressing_people",
+        "você_senhor"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_vrb_007",
+      "level": "A1",
+      "category": "modal_verbs",
+      "order": 10,
+      "title": {
+        "en": "Modal verbs plus a bare infinitive"
+      },
+      "summary": {
+        "en": "After poder, dever, querer, saber and ter de, Portuguese uses the infinitive without any extra word."
+      },
+      "explanation": {
+        "en": "English inserts to in some patterns (I want to go, I have to go) but not after can or must. Portuguese never adds a preposition after these modals: 'Quero ir', 'Posso entrar', 'Devo estudar', 'Sei nadar', 'Tenho de trabalhar'. Only ter needs de, and that de belongs to the modal itself. Saber means to know how to, so 'Sei nadar' is having the skill, while 'Posso nadar' is permission or possibility. The modal carries the person ending and the second verb stays in the infinitive for every person, unlike English, which has no endings at all.\n\nCommon modal verbs in the present tense:\n- eu → posso → devo → quero → sei → tenho de\n- tu → podes → deves → queres → sabes → tens de\n- ele/ela/você → pode → deve → quer → sabe → tem de\n- nós → podemos → devemos → queremos → sabemos → temos de\n- eles/elas/vocês → podem → devem → querem → sabem → têm de"
+      },
+      "contrast": {
+        "en": "English 'want to go' uses to; Portuguese modal verbs take the infinitive with no preposition."
+      },
+      "examples": [
+        {
+          "l1": "I want to learn Portuguese.",
+          "l2": "Quero aprender português.",
+          "hint": {
+            "en": "querer plus bare infinitive"
+          }
+        },
+        {
+          "l1": "Can you help me?",
+          "l2": "Podes ajudar-me?",
+          "hint": {
+            "en": "pronoun attached to infinitive"
+          }
+        },
+        {
+          "l1": "We have to leave now.",
+          "l2": "Temos de partir agora.",
+          "hint": {
+            "en": "ter de, not ter que"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "quero de ir",
+        "correct": "quero ir",
+        "why": {
+          "en": "Copying English to, 'quero de ir' and 'quero para ir' are wrong; the pattern is 'quero ir'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say I know how to swim with saber?"
+        },
+        "solution": "Sei nadar.",
+        "accepted": []
+      },
+      "tags": [
+        "modal_verbs",
+        "plus_bare"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_vrb_008",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 30,
+      "title": {
+        "en": "gostar de: saying what you like"
+      },
+      "summary": {
+        "en": "Portuguese says gostar de plus a noun or infinitive, and the person who likes stays the subject."
+      },
+      "explanation": {
+        "en": "English I like coffee keeps the person as subject and needs no preposition. Portuguese also keeps the person as subject, so there is no inversion of the Spanish gustar type, but de is compulsory: 'Gosto de café', 'Gosto de ler'. When a definite article follows, de contracts with it: de plus o gives do, so 'Gosto do livro' means I like the book. Before an infinitive de stays as well: 'Gostas de cozinhar'. The verb is regular: gosto, gostas, gosta, gostamos, gostam, and English very much becomes muito after the verb: 'Gosto muito'.\n\ngostar in the present tense, always followed by de:\n- eu → gosto → Gosto de café.\n- tu → gostas → Gostas de chá.\n- ele/ela/você → gosta → Gosta de ler.\n- nós → gostamos → Gostamos do filme.\n- eles/elas/vocês → gostam → Gostam de nadar."
+      },
+      "contrast": {
+        "en": "English 'I like coffee' has no preposition; Portuguese needs gostar de."
+      },
+      "examples": [
+        {
+          "l1": "I like Portuguese food.",
+          "l2": "Gosto de comida portuguesa.",
+          "hint": {
+            "en": "de is compulsory"
+          }
+        },
+        {
+          "l1": "Do you like cooking?",
+          "l2": "Gostas de cozinhar?",
+          "hint": {
+            "en": "de before an infinitive"
+          }
+        },
+        {
+          "l1": "We like the film.",
+          "l2": "Gostamos do filme.",
+          "hint": {
+            "en": "de plus o becomes do"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Gosto café.",
+        "correct": "Gosto de café.",
+        "why": {
+          "en": "Dropping de as in English, 'Gosto café' is wrong, and 'Gosto o filme' must be 'Gosto do filme'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which small word must follow gostar before a noun?"
+        },
+        "solution": "de",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "gostar_you",
+        "like"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_vrb_009",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 40,
+      "title": {
+        "en": "Near future: ir plus an infinitive"
+      },
+      "summary": {
+        "en": "Portuguese expresses plans with ir in the present plus an infinitive, like English going to."
+      },
+      "explanation": {
+        "en": "English has will and going to; everyday Portuguese prefers the going to pattern, ir plus an infinitive: 'Vou falar com ela', 'Vamos partir às oito'. No preposition comes between ir and the infinitive, unlike English to. A simple future exists (falarei), but it sounds formal or literary, so at A1 use ir. Only ir changes: vou, vais, vai, vamos, vão, while the second verb stays in the infinitive for every person. English will you help me becomes 'Vais ajudar-me?', with the pronoun attached to the infinitive.\n\nir plus infinitive for plans and intentions:\n- eu → vou → Vou estudar hoje.\n- tu → vais → Vais estudar hoje.\n- ele/ela/você → vai → Vai estudar hoje.\n- nós → vamos → Vamos estudar hoje.\n- eles/elas/vocês → vão → Vão estudar hoje."
+      },
+      "contrast": {
+        "en": "English 'going to' uses be; Portuguese uses ir in the present plus the infinitive, with no preposition."
+      },
+      "examples": [
+        {
+          "l1": "I am going to phone my mother tonight.",
+          "l2": "Vou telefonar à minha mãe hoje à noite.",
+          "hint": {
+            "en": "ir plus infinitive"
+          }
+        },
+        {
+          "l1": "We are going to take the train.",
+          "l2": "Vamos apanhar o comboio.",
+          "hint": {
+            "en": "vamos plus infinitive"
+          }
+        },
+        {
+          "l1": "Are they going to visit Porto?",
+          "l2": "Vão visitar o Porto?",
+          "hint": {
+            "en": "vão for they"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "vou a falar",
+        "correct": "vou falar",
+        "why": {
+          "en": "Adding a preposition after ir, 'vou a falar' and 'vou para falar' are wrong; say 'vou falar'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How would you say we are going to eat, using ir?"
+        },
+        "solution": "Vamos comer.",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "near_future",
+        "plus_infinitive"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_vrb_010",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 50,
+      "title": {
+        "en": "Progressive: estar a plus an infinitive"
+      },
+      "summary": {
+        "en": "European Portuguese forms the progressive with estar a plus an infinitive, not with a gerund."
+      },
+      "explanation": {
+        "en": "English forms the progressive with be plus an -ing form: I am speaking. European Portuguese uses estar plus a plus the infinitive: 'Estou a falar', literally I am to speak. Brazilian Portuguese prefers a gerund in -ndo, which is not the European norm, so keep a plus infinitive in Portugal. The pattern also works in the past: 'Estava a comer quando telefonaste' means I was eating when you phoned. Only estar changes for person: estou, estás, está, estamos, estão; a and the infinitive never change, whereas English keeps -ing fixed as well.\n\nestar a plus infinitive in European Portuguese, without a gerund:\n- estou → a → falar → Estou a falar.\n- estás → a → comer → Estás a comer.\n- está → a → trabalhar → Está a trabalhar.\n- estamos → a → estudar → Estamos a estudar.\n- estão → a → dormir → Estão a dormir."
+      },
+      "contrast": {
+        "en": "English progressive is be + -ing; European Portuguese is estar a + infinitive, with no gerund."
+      },
+      "examples": [
+        {
+          "l1": "I am having breakfast.",
+          "l2": "Estou a tomar o pequeno-almoço.",
+          "hint": {
+            "en": "estar a plus infinitive"
+          }
+        },
+        {
+          "l1": "She is waiting for the bus.",
+          "l2": "Ela está a esperar o autocarro.",
+          "hint": {
+            "en": "no gerund in Portugal"
+          }
+        },
+        {
+          "l1": "We were watching television.",
+          "l2": "Estávamos a ver televisão.",
+          "hint": {
+            "en": "past progressive with estava"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "estou falar",
+        "correct": "estou a falar",
+        "why": {
+          "en": "Dropping a or using a gerund, 'estou falar' is wrong in Portugal; the form is 'estou a falar'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which little word comes between estar and the infinitive?"
+        },
+        "solution": "a",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "progressive_estar",
+        "plus_infinitive"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_vrb_011",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 60,
+      "title": {
+        "en": "Pretérito perfeito: the regular spoken past"
+      },
+      "summary": {
+        "en": "The pretérito perfeito is the main spoken past and covers both English simple past and present perfect."
+      },
+      "explanation": {
+        "en": "English separates I spoke from I have spoken; Portuguese uses one form, falei, for both. Remove the infinitive ending and add the past endings: falar gives falei, falaste, falou, falámos, falaram; comer gives comi, comeste, comeu, comemos, comeram; partir gives parti, partiste, partiu, partimos, partiram. In European Portuguese the nós form of -ar verbs carries an acute accent in the past: falámos and trabalhámos, against the present falamos and trabalhamos. Brazilian spelling has no accent there, so the accent is a useful European marker. English did questions need no auxiliary here: 'Falaste?' is enough.\n\nPretérito perfeito of falar, comer and partir, with the accent in the nós form of -ar verbs:\n- eu → falei → comi → parti\n- tu → falaste → comeste → partiste\n- ele/ela/você → falou → comeu → partiu\n- nós → falámos → comemos → partimos\n- eles/elas/vocês → falaram → comeram → partiram"
+      },
+      "contrast": {
+        "en": "English simple past and present perfect are different forms; Portuguese pretérito perfeito covers both, and the nós form carries an accent."
+      },
+      "examples": [
+        {
+          "l1": "I spoke to Maria yesterday.",
+          "l2": "Falei com a Maria ontem.",
+          "hint": {
+            "en": "article before a name"
+          }
+        },
+        {
+          "l1": "Have you had lunch already?",
+          "l2": "Já almoçaste?",
+          "hint": {
+            "en": "one past for present perfect"
+          }
+        },
+        {
+          "l1": "We worked all morning.",
+          "l2": "Trabalhámos toda a manhã.",
+          "hint": {
+            "en": "acute accent marks the past"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "nós falamos. (meaning: we spoke)",
+        "correct": "nós falámos. (meaning: we spoke)",
+        "why": {
+          "en": "Writing the nós past without the accent, 'nós falamos' reads as the present in Portugal; the past is 'nós falámos'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which accent separates falámos from falamos?"
+        },
+        "solution": "o acento agudo (á)",
+        "accepted": [
+          "agudo"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "pretérito_perfeito",
+        "regular_spoken"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_vrb_012",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 70,
+      "title": {
+        "en": "Pretérito perfeito: the common irregular verbs"
+      },
+      "summary": {
+        "en": "ser and ir share one past paradigm, and ter, fazer and estar have their own irregular forms."
+      },
+      "explanation": {
+        "en": "English keeps went and was clearly apart, but Portuguese ser and ir share one past paradigm: fui, foste, foi, fomos, foram. Context decides the reading: 'Fui ao Porto' means I went to Porto, while 'Fui professor' means I was a teacher. Other frequent verbs are irregular too: ter gives tive, tiveste, teve, tivemos, tiveram; fazer gives fiz, fizeste, fez, fizemos, fizeram; estar gives estive, estiveste, esteve, estivemos, estiveram. Notice that these eu forms end in -i or -e, never in the -o you expect from the present. They must be learnt as whole blocks.\n\nIrregular pretérito perfeito of ser and ir, ter, fazer and estar:\n- eu → fui → tive → fiz → estive\n- tu → foste → tiveste → fizeste → estiveste\n- ele/ela/você → foi → teve → fez → esteve\n- nós → fomos → tivemos → fizemos → estivemos\n- eles/elas/vocês → foram → tiveram → fizeram → estiveram"
+      },
+      "contrast": {
+        "en": "English has many irregular pasts; in Portuguese ser and ir even share one past paradigm (fui)."
+      },
+      "examples": [
+        {
+          "l1": "I went to the beach on Sunday.",
+          "l2": "Fui à praia no domingo.",
+          "hint": {
+            "en": "ir: eu fui"
+          }
+        },
+        {
+          "l1": "We had a lot of work.",
+          "l2": "Tivemos muito trabalho.",
+          "hint": {
+            "en": "ter: nós tivemos"
+          }
+        },
+        {
+          "l1": "She was ill last week.",
+          "l2": "Ela esteve doente na semana passada.",
+          "hint": {
+            "en": "estar: ela esteve"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "eu fazi",
+        "correct": "eu fiz",
+        "why": {
+          "en": "Inventing regular pasts, 'eu fazi' and 'eu ti' are wrong; say 'eu fiz' and 'eu tive'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say I did, using fazer?"
+        },
+        "solution": "fiz",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "pretérito_perfeito",
+        "irregular_verbs"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_vrb_013",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 80,
+      "title": {
+        "en": "Imperfeito versus perfeito in the past"
+      },
+      "summary": {
+        "en": "The imperfeito describes background and habits, while the perfeito reports single completed events."
+      },
+      "explanation": {
+        "en": "English marks past habits with used to and background with was plus -ing. Portuguese uses the imperfeito for both: 'Falava muito' means I used to talk a lot, and 'Chovia' means it was raining. The perfeito reports a single finished event: 'Ontem falei com ele'. The endings are regular, -ava for -ar verbs and -ia for -er and -ir verbs, with an accent in the nós form: falávamos, comíamos, partíamos. A few verbs are irregular: era, estava, tinha, ia. Both tenses often meet in one sentence: 'Chovia quando saí', it was raining when I went out.\n\nImperfeito endings and the contrast with the perfeito:\n- eu → falava → comia → partia\n- tu → falavas → comias → partias\n- ele/ela/você → falava → comia → partia\n- nós → falávamos → comíamos → partíamos\n- eles/elas/vocês → falavam → comiam → partiam\n- habit or background (imperfeito) → Falava muito. → Comia pão. → Partia cedo.\n- single event (perfeito) → Falei ontem. → Comi ontem. → Parti ontem."
+      },
+      "contrast": {
+        "en": "English 'was raining' is a continuous past; Portuguese uses the imperfeito for background and habits."
+      },
+      "examples": [
+        {
+          "l1": "When I was a child, I used to play in the street.",
+          "l2": "Quando era criança, brincava na rua.",
+          "hint": {
+            "en": "imperfeito for past habits"
+          }
+        },
+        {
+          "l1": "It was raining when we left.",
+          "l2": "Chovia quando saímos.",
+          "hint": {
+            "en": "background imperfeito, event perfeito"
+          }
+        },
+        {
+          "l1": "Yesterday I visited my grandmother.",
+          "l2": "Ontem visitei a minha avó.",
+          "hint": {
+            "en": "perfeito for one event"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Choveu quando saí. (meaning: it was raining)",
+        "correct": "Chovia quando saí. (meaning: it was raining)",
+        "why": {
+          "en": "Using the perfeito for background, 'Choveu quando saí' changes the picture; it was raining needs 'Chovia quando saí'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which past tense would you choose for a childhood habit?"
+        },
+        "solution": "o imperfeito",
+        "accepted": [
+          "imperfeito"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "imperfeito_perfeito",
+        "past"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_vrb_014",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 90,
+      "title": {
+        "en": "Reflexive verbs and hyphenated pronouns"
+      },
+      "summary": {
+        "en": "Portuguese attaches reflexive pronouns to the verb with a hyphen, as in chamo-me."
+      },
+      "explanation": {
+        "en": "English says my name is or I get up with no reflexive word. Portuguese uses chamar-se and levantar-se and adds a pronoun matching the subject: chamo-me, chamas-te, chama-se, chamamo-nos, chamam-se. In European Portuguese the pronoun normally follows the verb, joined by a hyphen: 'Levanto-me às sete'. After não, a question word or an adverb it moves in front: 'Não me levanto cedo', 'Como te chamas?'. Note that the nós form drops the final -s of the verb before -nos: chamamo-nos, not chamamos-nos.\n\nReflexive pronouns attached to chamar-se and levantar-se:\n- eu → me → chamo-me → levanto-me\n- tu → te → chamas-te → levantas-te\n- ele/ela/você → se → chama-se → levanta-se\n- nós → nos → chamamo-nos → levantamo-nos\n- eles/elas/vocês → se → chamam-se → levantam-se"
+      },
+      "contrast": {
+        "en": "English 'my name is' has no reflexive; Portuguese attaches the pronoun with a hyphen (chamo-me)."
+      },
+      "examples": [
+        {
+          "l1": "My name is Ana.",
+          "l2": "Chamo-me Ana.",
+          "hint": {
+            "en": "hyphen, pronoun after verb"
+          }
+        },
+        {
+          "l1": "I get up at half past six.",
+          "l2": "Levanto-me às seis e meia.",
+          "hint": {
+            "en": "levantar-se: eu levanto-me"
+          }
+        },
+        {
+          "l1": "What is your name?",
+          "l2": "Como te chamas?",
+          "hint": {
+            "en": "question word pulls pronoun forward"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "chamo me",
+        "correct": "chamo-me",
+        "why": {
+          "en": "Losing the hyphen or the nos rule, 'chamo me' and 'chamamos-nos' are wrong; write 'chamo-me' and 'chamamo-nos'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Where does the pronoun go in a plain statement with chamar-se?"
+        },
+        "solution": "Depois do verbo, com hífen: 'chamo-me'",
+        "accepted": [
+          "depois do verbo"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "reflexive_verbs",
+        "hyphenated_pronouns"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_vrb_015",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 100,
+      "title": {
+        "en": "Commands and polite requests"
+      },
+      "summary": {
+        "en": "Portuguese has separate tu and você imperatives and softens requests with queria, gostaria or podia."
+      },
+      "explanation": {
+        "en": "English uses one imperative, speak or please speak, for everybody. Portuguese forms the tu command from the third person present: fala, come, parte, and the você command from the subjunctive: fale, coma, parta. Negative commands use the subjunctive for both: 'Não fales', 'Não fale'. Politeness works differently from English would: 'Queria um café' means I would like a coffee, 'Gostaria de falar consigo' is formal, and 'Podia ajudar-me?' is softer than 'Pode ajudar-me?'. English please becomes 'por favor', and object pronouns stay attached to the verb: 'Dá-me o livro'.\n\nTu and você commands with a model sentence:\n- falar → fala → fale → Fala mais devagar.\n- comer → come → coma → Come a sopa.\n- partir → parte → parta → Parte às oito.\n- esperar → espera → espere → Espera um momento.\n- dar → dá → dê → Dá-me o livro."
+      },
+      "contrast": {
+        "en": "English 'eat!' has one form; Portuguese separates the tu imperative from the você form (come / coma)."
+      },
+      "examples": [
+        {
+          "l1": "Speak more slowly, please.",
+          "l2": "Fala mais devagar, por favor.",
+          "hint": {
+            "en": "tu command from third person"
+          }
+        },
+        {
+          "l1": "I would like a coffee, please.",
+          "l2": "Queria um café, por favor.",
+          "hint": {
+            "en": "queria softens the request"
+          }
+        },
+        {
+          "l1": "Could you help me?",
+          "l2": "Podia ajudar-me?",
+          "hint": {
+            "en": "podia is softer than pode"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Fala, o senhor.",
+        "correct": "Fale, o senhor.",
+        "why": {
+          "en": "Using the tu form with a formal listener, 'Fala, o senhor' is wrong; say 'Fale, o senhor'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the você command of comer?"
+        },
+        "solution": "coma",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "commands_polite",
+        "requests"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_dec_001",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 10,
+      "title": {
+        "en": "Two genders and no neuter"
+      },
+      "summary": {
+        "en": "Every Portuguese noun is masculine or feminine, and the article shows which one it is."
+      },
+      "explanation": {
+        "en": "English the is the same for every noun and it can refer to things; Portuguese has o for masculine and a for feminine, um and uma for a or an, and no neuter at all. Every noun, even an abstract one, belongs to a gender: o livro, a mesa. Endings help: words in -ção, -dade and -agem are usually feminine (a ação, a cidade, a viagem), while -mento and -eiro are usually masculine (o momento, o dinheiro). Nouns in -o are mostly masculine and nouns in -a mostly feminine, but o dia and a mão show that endings are only a guide.\n\nGender, articles and typical noun endings:\n- masculine singular → o → um → o livro (the book)\n- feminine singular → a → uma → a casa (the house)\n- masculine plural → os → uns → os livros (the books)\n- feminine plural → as → umas → as casas (the houses)\n- typical feminine endings → a → uma → a ação, a cidade, a viagem\n- typical masculine endings → o → um → o momento, o dinheiro"
+      },
+      "contrast": {
+        "en": "English nouns have no gender; Portuguese nouns are masculine or feminine and the article shows which."
+      },
+      "examples": [
+        {
+          "l1": "The book is on the table.",
+          "l2": "O livro está na mesa.",
+          "hint": {
+            "en": "o livro, a mesa"
+          }
+        },
+        {
+          "l1": "I have a sister and a brother.",
+          "l2": "Tenho uma irmã e um irmão.",
+          "hint": {
+            "en": "uma and um agree"
+          }
+        },
+        {
+          "l1": "The city is very old.",
+          "l2": "A cidade é muito antiga.",
+          "hint": {
+            "en": "cidade is feminine"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "o casa",
+        "correct": "a casa",
+        "why": {
+          "en": "Treating things as neuter like English it, 'o casa' and 'a livro' are wrong; say 'a casa' and 'o livro'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which article goes with cidade?"
+        },
+        "solution": "a",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "two_genders",
+        "neuter"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_dec_002",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 20,
+      "title": {
+        "en": "Plural nouns: more than just -s"
+      },
+      "summary": {
+        "en": "Portuguese usually adds -s, but nouns ending in -ão, -l and -m change their shape."
+      },
+      "explanation": {
+        "en": "English normally adds -s and has only a few irregular plurals like man and men. Portuguese adds -s after a vowel (livro, livros; casa, casas), but consonant endings need more work: -l becomes -is (animal, animais; papel, papéis) and -m becomes -ns (homem, homens). Nouns in -ão have three possible plurals, -ões, -ães or -ãos, and the choice must be learnt with the word: lição, lições; cão, cães; mão, mãos. The article and any adjective change too, so o livro becomes os livros and a lição becomes as lições, where English only touches the noun.\n\nSingular, plural and the pattern behind the change:\n- o livro → os livros → add -s\n- a casa → as casas → add -s\n- a lição → as lições → -ão to -ões\n- o cão → os cães → -ão to -ães\n- a mão → as mãos → -ão to -ãos\n- o animal → os animais → -l to -is\n- o homem → os homens → -m to -ns"
+      },
+      "contrast": {
+        "en": "English adds -s or -es; Portuguese nouns in -ão, -l and -m change shape in the plural."
+      },
+      "examples": [
+        {
+          "l1": "I have two dogs.",
+          "l2": "Tenho dois cães.",
+          "hint": {
+            "en": "cão becomes cães"
+          }
+        },
+        {
+          "l1": "The lessons start in September.",
+          "l2": "As lições começam em setembro.",
+          "hint": {
+            "en": "lição becomes lições"
+          }
+        },
+        {
+          "l1": "The men are at home.",
+          "l2": "Os homens estão em casa.",
+          "hint": {
+            "en": "homem becomes homens"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "cãos",
+        "correct": "cães",
+        "why": {
+          "en": "Adding a plain -s everywhere, 'cãos', 'liçãos' and 'homems' are wrong; say 'cães', 'lições' and 'homens'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the plural of animal?"
+        },
+        "solution": "animais",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "plural_nouns",
+        "more_than"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_dec_003",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 30,
+      "title": {
+        "en": "Definite articles and their contractions"
+      },
+      "summary": {
+        "en": "Portuguese merges de, em, a and por with the definite article into single words like do, na, ao and pelo."
+      },
+      "explanation": {
+        "en": "English keeps of the, in the and to the as separate words. Portuguese fuses them into one: de plus o gives do, de plus a gives da, em plus o gives no, em plus a gives na, a plus o gives ao, a plus a gives à, por plus o gives pelo, por plus a gives pela. The plurals follow the same pattern: dos, das, nos, nas, aos, às, pelos, pelas. These forms are obligatory, not a stylistic option: 'Gosto do café', 'Estou na cozinha', 'Vou ao médico'. Portuguese also keeps the article in general statements where English drops it: 'O café é caro' means coffee is expensive.\n\nPreposition plus definite article and the fused result:\n- de + o → do → Gosto do café.\n- de + a → da → A casa da Maria.\n- em + o → no → Estou no Porto.\n- em + a → na → Estou na cozinha.\n- a + o → ao → Vou ao médico.\n- a + a → à → Vou à praia.\n- por + o → pelo → Passo pelo parque.\n- por + a → pela → Passo pela estação."
+      },
+      "contrast": {
+        "en": "English keeps preposition and article apart; Portuguese fuses de, em, a and por into do, no, ao, pelo."
+      },
+      "examples": [
+        {
+          "l1": "I am going to the beach.",
+          "l2": "Vou à praia.",
+          "hint": {
+            "en": "a plus a becomes à"
+          }
+        },
+        {
+          "l1": "The keys are in the drawer.",
+          "l2": "As chaves estão na gaveta.",
+          "hint": {
+            "en": "em plus a becomes na"
+          }
+        },
+        {
+          "l1": "This is Maria's book.",
+          "l2": "Este é o livro da Maria.",
+          "hint": {
+            "en": "possession with de plus article"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "de o café",
+        "correct": "do café",
+        "why": {
+          "en": "Leaving the words apart as in English, 'de o café' and 'em a cozinha' are wrong; write 'do café' and 'na cozinha'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which single word replaces em plus o?"
+        },
+        "solution": "no",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "definite_articles",
+        "their_contractions"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_dec_004",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 40,
+      "title": {
+        "en": "Indefinite articles and the missing partitive"
+      },
+      "summary": {
+        "en": "Portuguese has um, uma, uns and umas, but no partitive article for English some."
+      },
+      "explanation": {
+        "en": "English uses a or an for one countable item and some, or no article, for an unspecified quantity. Portuguese has um, uma, uns and umas, but there is no partitive article of the French type: some coffee is simply 'café', while 'um café' means one coffee, usually one cup. Uns and umas mean a few with countable nouns: 'Comprei uns livros'. Bare nouns are normal after verbs of buying, drinking and wanting: 'Bebo água', 'Quero pão', where English often adds some. Learning to leave the article out here matters as much as learning to put it in elsewhere.\n\nIndefinite forms and the bare noun for unspecified quantities:\n- um → masculine singular, one item → um café (a coffee)\n- uma → feminine singular, one item → uma casa (a house)\n- uns → masculine plural, a few → uns livros (a few books)\n- umas → feminine plural, a few → umas maçãs (a few apples)\n- no article → unspecified quantity → Bebo café. (I drink coffee.)"
+      },
+      "contrast": {
+        "en": "English 'some' marks an unspecified amount; Portuguese has no partitive article and says Quero água."
+      },
+      "examples": [
+        {
+          "l1": "I would like a coffee.",
+          "l2": "Queria um café.",
+          "hint": {
+            "en": "um for one cup"
+          }
+        },
+        {
+          "l1": "Do you want water?",
+          "l2": "Queres água?",
+          "hint": {
+            "en": "no article for some"
+          }
+        },
+        {
+          "l1": "I bought a few apples.",
+          "l2": "Comprei umas maçãs.",
+          "hint": {
+            "en": "umas means a few"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Quero de água.",
+        "correct": "Quero água.",
+        "why": {
+          "en": "Inventing a partitive, 'Quero de água' is wrong; for an unspecified amount say 'Quero água'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say I drink coffee in general?"
+        },
+        "solution": "Bebo café.",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "indefinite_articles",
+        "missing_partitive"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_dec_005",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 50,
+      "title": {
+        "en": "The article before possessives and names"
+      },
+      "summary": {
+        "en": "Portuguese normally puts a definite article before a possessive and before a first name."
+      },
+      "explanation": {
+        "en": "English says my book and Maria, never the my book or the Maria. Portuguese does exactly that: 'o meu livro', 'a minha casa', 'a Maria', 'o João'. The article agrees with the noun, not with the owner, so a woman still says 'o meu carro' because carro is masculine. With first names the article is everyday and friendly: 'A Maria está em casa'. In very formal writing it can be dropped, but at A1 keep it. After a preposition it still contracts: 'Falo com a Maria', 'Gosto do meu trabalho'.\n\nWhere European Portuguese adds an article that English never uses:\n- possessive plus noun → o meu → o meu livro → my book\n- possessive plus noun → a minha → a minha casa → my house\n- first name, feminine → a → A Maria chegou. → Maria has arrived.\n- first name, masculine → o → O João trabalha aqui. → João works here.\n- after de → do / da → Gosto do meu trabalho. → I like my work."
+      },
+      "contrast": {
+        "en": "English drops the article before possessives and names; Portuguese usually keeps it (o meu livro, A Maria)."
+      },
+      "examples": [
+        {
+          "l1": "My house is small.",
+          "l2": "A minha casa é pequena.",
+          "hint": {
+            "en": "article before the possessive"
+          }
+        },
+        {
+          "l1": "Maria lives in Porto.",
+          "l2": "A Maria mora no Porto.",
+          "hint": {
+            "en": "article before a first name"
+          }
+        },
+        {
+          "l1": "I am going out with João.",
+          "l2": "Vou sair com o João.",
+          "hint": {
+            "en": "keep the article after com"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "meu livro. (neutral speech)",
+        "correct": "o meu livro. (neutral speech)",
+        "why": {
+          "en": "Copying English and dropping the article, 'meu livro' and 'Maria chegou' sound incomplete in neutral speech; say 'o meu livro' and 'A Maria chegou'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which article comes before minha casa?"
+        },
+        "solution": "a",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "article_before",
+        "possessives_names"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_dec_006",
+      "level": "A1",
+      "category": "adjectives_adverbs",
+      "order": 10,
+      "title": {
+        "en": "Adjective agreement in gender and number"
+      },
+      "summary": {
+        "en": "Portuguese adjectives change their ending to match the noun in gender and number."
+      },
+      "explanation": {
+        "en": "English tall never changes: a tall man, a tall woman, tall people. Portuguese adjectives agree with the noun: alto, alta, altos, altas. Adjectives in -o have four forms, while those in -e or a consonant often have two: grande, grandes; fácil, fáceis. Bom and mau are irregular: bom, boa, bons, boas and mau, má, maus, más. Obrigado is really an adjective, so a man says obrigado and a woman says obrigada, whatever the gender of the person thanked. The adjective usually follows the noun: 'um carro vermelho', not the English order.\n\nThe four agreement forms of common adjectives:\n- alto → alta → altos → altas\n- vermelho → vermelha → vermelhos → vermelhas\n- bom → boa → bons → boas\n- mau → má → maus → más\n- grande → grande → grandes → grandes\n- fácil → fácil → fáceis → fáceis"
+      },
+      "contrast": {
+        "en": "English adjectives never change; Portuguese adjectives agree in gender and number."
+      },
+      "examples": [
+        {
+          "l1": "I have a red car.",
+          "l2": "Tenho um carro vermelho.",
+          "hint": {
+            "en": "vermelho matches carro"
+          }
+        },
+        {
+          "l1": "The houses are white.",
+          "l2": "As casas são brancas.",
+          "hint": {
+            "en": "feminine plural ending -as"
+          }
+        },
+        {
+          "l1": "Thank you very much.",
+          "l2": "Muito obrigada.",
+          "hint": {
+            "en": "a woman says obrigada"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "as casas branco",
+        "correct": "as casas brancas",
+        "why": {
+          "en": "Leaving the adjective unchanged as in English, 'as casas branco' is wrong; it must be 'as casas brancas'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How does a woman say thank you?"
+        },
+        "solution": "obrigada",
+        "accepted": []
+      },
+      "tags": [
+        "adjectives_adverbs",
+        "adjective_agreement",
+        "gender_number"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_dec_007",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 30,
+      "title": {
+        "en": "Possessives: meu, teu, seu and dele"
+      },
+      "summary": {
+        "en": "Portuguese possessives agree with the thing owned and often need dele or dela to avoid ambiguity."
+      },
+      "explanation": {
+        "en": "English my, your, his and her point clearly to the owner. Portuguese meu, minha, teu, tua, nosso and nossa agree with the thing owned: o meu livro, a minha casa, os meus livros. The problem is seu and sua, which can mean his, her, your or their, so European Portuguese prefers dele, dela, deles and delas after the noun: 'o carro dele' means his car, 'a casa dela' means her house. These forms never change for gender or number, unlike the possessives themselves, and the noun still keeps its article.\n\nPossessive forms by owner, with the unambiguous alternatives:\n- eu → meu → minha → meus / minhas\n- tu → teu → tua → teus / tuas\n- ele / ela / você → seu (or dele / dela) → sua (or dele / dela) → seus / suas\n- nós → nosso → nossa → nossos / nossas\n- second person plural (archaic) → vosso → vossa → vossos / vossas\n- eles / elas / vocês → deles / delas → deles / delas → deles / delas"
+      },
+      "contrast": {
+        "en": "English his and her are clear from the owner; Portuguese seu is ambiguous and often needs dele or dela."
+      },
+      "examples": [
+        {
+          "l1": "This is my brother.",
+          "l2": "Este é o meu irmão.",
+          "hint": {
+            "en": "article plus meu"
+          }
+        },
+        {
+          "l1": "His car is new.",
+          "l2": "O carro dele é novo.",
+          "hint": {
+            "en": "dele avoids ambiguity"
+          }
+        },
+        {
+          "l1": "Our friends are here.",
+          "l2": "Os nossos amigos estão aqui.",
+          "hint": {
+            "en": "nosso agrees with amigos"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "o seu carro. (meaning: his car)",
+        "correct": "o carro dele. (meaning: his car)",
+        "why": {
+          "en": "Using seu without context, 'o seu carro' can also mean your car; for his car say 'o carro dele'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say her house unambiguously?"
+        },
+        "solution": "a casa dela",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "possessives_meu",
+        "teu_seu"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_dec_008",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 40,
+      "title": {
+        "en": "Demonstratives: este, esse and aquele"
+      },
+      "summary": {
+        "en": "Portuguese has three distances: este near the speaker, esse near the listener and aquele far from both."
+      },
+      "explanation": {
+        "en": "English contrasts only this and that; Portuguese has three distances. Este, esta and isto point to what is near me, esse, essa and isso to what is near you, and aquele, aquela and aquilo to what is far from both of us. Isto, isso and aquilo never change and stand alone, without a noun: 'O que é isto?'. With de and em the forms contract: deste, desse, daquele, neste, nesse, naquele. Este and esse also work in time expressions: 'esta semana' is this week. Like adjectives, the forms agree with the noun: 'este livro', 'estas casas'.\n\nDemonstrative forms, nearness and contractions:\n- este / esta / isto → near the speaker → Este livro é meu.\n- esse / essa / isso → near the listener → Esse livro é teu.\n- aquele / aquela / aquilo → far from both → Aquela casa é antiga.\n- contraction with em → neste / nesse / naquele → Neste momento estou ocupado.\n- contraction with de → deste / desse / daquele → Gosto daquele filme."
+      },
+      "contrast": {
+        "en": "English this and that mark two distances; Portuguese marks three (este, esse, aquele)."
+      },
+      "examples": [
+        {
+          "l1": "This book is very good.",
+          "l2": "Este livro é muito bom.",
+          "hint": {
+            "en": "este near the speaker"
+          }
+        },
+        {
+          "l1": "What is that in your hand?",
+          "l2": "O que é isso na tua mão?",
+          "hint": {
+            "en": "isso near the listener"
+          }
+        },
+        {
+          "l1": "That house over there is old.",
+          "l2": "Aquela casa ali é antiga.",
+          "hint": {
+            "en": "aquele for distance"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "este livro. (book with the listener)",
+        "correct": "esse livro. (book with the listener)",
+        "why": {
+          "en": "Using este for everything as English this, 'este livro' is odd when the book is with your listener; there you need 'esse livro'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which demonstrative points to something far from both people?"
+        },
+        "solution": "aquele",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "demonstratives_este",
+        "esse_aquele"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_dec_009",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 50,
+      "title": {
+        "en": "Pronouns after prepositions"
+      },
+      "summary": {
+        "en": "After a preposition Portuguese uses mim and ti, and com merges into comigo, contigo, connosco and consigo."
+      },
+      "explanation": {
+        "en": "English uses me and you after prepositions and keeps with as a separate word. Portuguese uses mim and ti, never eu or tu: 'para mim', 'para ti', 'sem mim'. With com the pronoun fuses into one word: comigo, contigo, connosco, consigo, and note the double n of the European spelling connosco. Third persons keep ele, ela, eles and elas after prepositions, or si in formal use: 'Falo consigo'. Ele and ela contract with de and em: dele, dela, nele, nela. English between you and me becomes 'entre ti e mim', with both forms in the prepositional shape.\n\nSubject pronouns, prepositional forms and the fused forms with com:\n- eu → mim → comigo → Vens comigo?\n- tu → ti → contigo → Isto é para ti.\n- ele / ela / você → ele / ela / si → consigo → Falo consigo amanhã.\n- nós → nós → connosco → Ele janta connosco.\n- eles / elas / vocês → eles / elas / si → consigo → Vou com eles."
+      },
+      "contrast": {
+        "en": "English 'with me' is two words; Portuguese merges com into comigo, contigo and connosco."
+      },
+      "examples": [
+        {
+          "l1": "This present is for you.",
+          "l2": "Este presente é para ti.",
+          "hint": {
+            "en": "ti, not tu"
+          }
+        },
+        {
+          "l1": "Do you want to come with me?",
+          "l2": "Queres vir comigo?",
+          "hint": {
+            "en": "com plus mim becomes comigo"
+          }
+        },
+        {
+          "l1": "She is having dinner with us.",
+          "l2": "Ela janta connosco.",
+          "hint": {
+            "en": "European spelling connosco"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "com mim",
+        "correct": "comigo",
+        "why": {
+          "en": "Saying 'para eu' or 'com mim' is wrong; use 'para mim' and 'comigo', and keep the double n in 'connosco'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which form follows para when you mean me?"
+        },
+        "solution": "para mim",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "pronouns_after",
+        "prepositions"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_dec_010",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 60,
+      "title": {
+        "en": "Object pronouns: direct and indirect forms"
+      },
+      "summary": {
+        "en": "Portuguese distinguishes o, a, os, as for direct objects from lhe, lhes for indirect ones."
+      },
+      "explanation": {
+        "en": "English him, her, them and to him are largely the same words in different slots. Portuguese has two sets: direct me, te, o, a, nos, vos, os, as, and indirect me, te, lhe, nos, vos, lhes. So 'Vejo-o' means I see him, while 'Dou-lhe o livro' means I give him or her the book. Lhe does not show gender, so context or a phrase like a ele clears it up. After an infinitive ending in -r, -s or -z, o and a become lo and la and the verb loses its final consonant: fazer plus o gives 'fazê-lo'; recognise it, no drill needed.\n\nDirect and indirect object pronoun forms:\n- eu → me → me\n- tu → te → te\n- ele / ela / você → o / a → lhe\n- nós → nos → nos\n- eles / elas / vocês → os / as → lhes"
+      },
+      "contrast": {
+        "en": "English 'him/her' covers both cases; Portuguese separates o/a (direct) from lhe (indirect)."
+      },
+      "examples": [
+        {
+          "l1": "I can see him.",
+          "l2": "Vejo-o.",
+          "hint": {
+            "en": "direct object o, hyphen"
+          }
+        },
+        {
+          "l1": "I give her the book.",
+          "l2": "Dou-lhe o livro.",
+          "hint": {
+            "en": "indirect lhe for to her"
+          }
+        },
+        {
+          "l1": "She knows us.",
+          "l2": "Ela conhece-nos.",
+          "hint": {
+            "en": "nos after the verb"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Vejo-lhe. (meaning: I see him)",
+        "correct": "Vejo-o. (meaning: I see him)",
+        "why": {
+          "en": "Mixing the two sets, 'Vejo-lhe' for I see him is wrong; a direct object needs 'Vejo-o'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which pronoun replaces the person you give something to?"
+        },
+        "solution": "lhe",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "object_pronouns",
+        "direct_indirect"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_prp_001",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 10,
+      "title": {
+        "en": "em, a and para with places"
+      },
+      "summary": {
+        "en": "Portuguese uses em for location, a for a short visit and para for a longer or permanent move."
+      },
+      "explanation": {
+        "en": "English in, at and to cover these ideas loosely; Portuguese splits them. Estar em is location: 'Estou em casa', 'Estou no Porto'. Ir a suggests a short stay with a return: 'Vou a Lisboa'. Ir para suggests a longer or permanent move: 'Vou para Lisboa' can mean I am moving there. Countries take an article when the name normally has one: em Portugal but no Brasil and na Suíça. Most cities have no article, so em Lisboa, but o Porto keeps it: no Porto. English to the doctor becomes 'ao médico', a plus o.\n\nPlace types and the preposition they need:\n- location → em → Estou em casa.\n- room in a house → em plus article → Estou na casa de banho.\n- short visit → a → Vou a Lisboa.\n- longer or permanent move → para → Vou para Lisboa.\n- country without article → em → Moro em Portugal.\n- country with masculine article → em plus article → Moro no Brasil.\n- country with feminine article → em plus article → Moro na Suíça.\n- city with article → em plus article → Moro no Porto."
+      },
+      "contrast": {
+        "en": "English 'to' is one word; Portuguese separates a (short visit) from para (longer or permanent stay)."
+      },
+      "examples": [
+        {
+          "l1": "I live in Portugal.",
+          "l2": "Moro em Portugal.",
+          "hint": {
+            "en": "no article with Portugal"
+          }
+        },
+        {
+          "l1": "We are going to Brazil next year.",
+          "l2": "Vamos para o Brasil no próximo ano.",
+          "hint": {
+            "en": "para for a longer stay"
+          }
+        },
+        {
+          "l1": "She is in Switzerland.",
+          "l2": "Ela está na Suíça.",
+          "hint": {
+            "en": "em plus a becomes na"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Vou para o cinema. (short outing)",
+        "correct": "Vou ao cinema. (short outing)",
+        "why": {
+          "en": "Using para for every English to, 'Vou para o cinema' suggests a move; a short outing needs 'Vou ao cinema'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which preposition suggests you are moving somewhere for good?"
+        },
+        "solution": "para",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions",
+        "para_places"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_prp_002",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 20,
+      "title": {
+        "en": "de: origin, possession and verb patterns"
+      },
+      "summary": {
+        "en": "de covers English from and of, and several common verbs and expressions require it."
+      },
+      "explanation": {
+        "en": "English uses from for origin and of or a possessive 's for ownership; Portuguese uses de for both and contracts it with the article: 'Sou de Lisboa', 'o livro da Maria'. Many verbs require de where English has none or a different preposition: gostar de (to like), precisar de (to need), acabar de (to have just done), lembrar-se de (to remember). De also stays before an infinitive: 'antes de sair' means before leaving, and 'Acabei de comer' means I have just eaten. English I need help therefore becomes 'Preciso de ajuda', with a preposition English does not use.\n\nCommon patterns with de and their meaning:\n- ser de → origin → Sou de Coimbra.\n- de plus article → possession → o carro do João\n- gostar de → to like → Gosto de música.\n- precisar de → to need → Preciso de ajuda.\n- acabar de plus infinitive → to have just done → Acabei de chegar.\n- antes de plus infinitive → before doing → antes de sair"
+      },
+      "contrast": {
+        "en": "English 'I need help' takes no preposition; Portuguese precisar de does."
+      },
+      "examples": [
+        {
+          "l1": "I am from Coimbra.",
+          "l2": "Sou de Coimbra.",
+          "hint": {
+            "en": "de for origin"
+          }
+        },
+        {
+          "l1": "I need your help.",
+          "l2": "Preciso da tua ajuda.",
+          "hint": {
+            "en": "precisar de plus article"
+          }
+        },
+        {
+          "l1": "We have just arrived.",
+          "l2": "Acabámos de chegar.",
+          "hint": {
+            "en": "acabar de, acute accent"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Preciso ajuda.",
+        "correct": "Preciso de ajuda.",
+        "why": {
+          "en": "Dropping de after verbs that need it, 'Preciso ajuda' and 'Gosto música' are wrong; say 'Preciso de ajuda' and 'Gosto de música'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which preposition follows precisar?"
+        },
+        "solution": "de",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions",
+        "origin_possession",
+        "verb_patterns"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_prp_003",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 30,
+      "title": {
+        "en": "por versus para: two words for for"
+      },
+      "summary": {
+        "en": "English for splits into para for goals and recipients and por for cause, route, means and exchange."
+      },
+      "explanation": {
+        "en": "English for covers everything; Portuguese forces a choice. Para looks forward to a destination, purpose, recipient or deadline: 'Vou para casa', 'Estudo para aprender', 'Este livro é para a Maria', 'O trabalho é para sexta-feira'. Por looks at cause, means, route, exchange or duration: 'Obrigado por tudo', 'Falo por telemóvel', 'Passo pelo parque', 'Paguei vinte euros por este livro', 'Estive lá por duas horas'. Por contracts with the article into pelo and pela, while para plus o stays written out. English I am here for two days becomes 'Estou aqui por dois dias'.\n\nWhich function belongs to por and which to para:\n- destination → para → Vou para o Algarve.\n- purpose → para → Estudo para aprender.\n- recipient → para → Este livro é para a Maria.\n- deadline → para → O trabalho é para sexta-feira.\n- cause or reason → por → Obrigado por tudo.\n- means → por → Falo por telemóvel.\n- route → por → Passo pelo parque.\n- exchange → por → Paguei vinte euros por este livro.\n- duration → por → Estive lá por duas horas."
+      },
+      "contrast": {
+        "en": "English 'for' is one word; Portuguese splits para (goal, recipient) from por (cause, means, exchange)."
+      },
+      "examples": [
+        {
+          "l1": "I study to learn Portuguese.",
+          "l2": "Estudo para aprender português.",
+          "hint": {
+            "en": "para for purpose"
+          }
+        },
+        {
+          "l1": "Thank you for your help.",
+          "l2": "Obrigado pela tua ajuda.",
+          "hint": {
+            "en": "por for reason, pela"
+          }
+        },
+        {
+          "l1": "I paid ten euros for the ticket.",
+          "l2": "Paguei dez euros pelo bilhete.",
+          "hint": {
+            "en": "por for exchange, pelo"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Obrigado para tudo.",
+        "correct": "Obrigado por tudo.",
+        "why": {
+          "en": "Translating every English for with para, 'Obrigado para tudo' is wrong; a reason needs 'Obrigado por tudo'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which preposition do you use for a deadline?"
+        },
+        "solution": "para",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions",
+        "por_para",
+        "two_words"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_prp_004",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 40,
+      "title": {
+        "en": "Time expressions and the tense they need"
+      },
+      "summary": {
+        "en": "há plus the present covers English have been doing, desde marks a starting point and durante a finished stretch."
+      },
+      "explanation": {
+        "en": "English says I have been living here for two years, with a perfect tense; Portuguese uses the present with há: 'Moro aqui há dois anos'. Há also means ago with a past: 'Cheguei há duas horas'. Desde points to the starting point: 'Moro aqui desde 2020', while durante covers a finished stretch: 'Estudei durante duas horas'. For in two hours from now Portuguese uses em or daqui a: 'Chego em duas horas'. Clock times take às: 'Saio às oito', and ranges use de ... a: 'de segunda a sexta'. English at the weekend becomes 'ao fim de semana'.\n\nTime expressions, their meaning and the tense that follows:\n- há plus period → for, up to now → present → Moro aqui há dois anos.\n- há plus period → ago → past → Cheguei há duas horas.\n- desde → since a starting point → present → Moro aqui desde 2020.\n- durante → for a finished stretch → past → Estudei durante duas horas.\n- em or daqui a → in, counted from now → future or ir → Chego em duas horas.\n- às → at a clock time → any tense → Saio às oito.\n- de ... a → from ... to → any tense → de segunda a sexta"
+      },
+      "contrast": {
+        "en": "English 'I have lived here for two years' uses the perfect; Portuguese uses the present with há."
+      },
+      "examples": [
+        {
+          "l1": "I have been living here for two years.",
+          "l2": "Moro aqui há dois anos.",
+          "hint": {
+            "en": "present tense with há"
+          }
+        },
+        {
+          "l1": "I arrived two hours ago.",
+          "l2": "Cheguei há duas horas.",
+          "hint": {
+            "en": "há means ago"
+          }
+        },
+        {
+          "l1": "The shop opens at nine.",
+          "l2": "A loja abre às nove.",
+          "hint": {
+            "en": "às for clock times"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Tenho morado aqui por dois anos.",
+        "correct": "Moro aqui há dois anos.",
+        "why": {
+          "en": "Copying the English perfect, 'Tenho morado aqui por dois anos' is not the European pattern; say 'Moro aqui há dois anos'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which tense follows há when the action still continues?"
+        },
+        "solution": "o presente",
+        "accepted": [
+          "presente"
+        ]
+      },
+      "tags": [
+        "prepositions",
+        "time_expressions",
+        "tense_they"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_syn_001",
+      "level": "A1",
+      "category": "sentence_structure",
+      "order": 10,
+      "title": {
+        "en": "Basic word order: subject, verb, object"
+      },
+      "summary": {
+        "en": "Portuguese keeps subject, verb and object in that order and does not invert after a fronted adverb."
+      },
+      "explanation": {
+        "en": "English inverts in questions (are you ready?) and needs do with other verbs; Portuguese keeps the plain order of subject, verb and object. 'Hoje vou ao Porto' stays in that order even with hoje first, so there is no inversion after a fronted adverb and no verb-second rule. Because the ending shows the person, the subject is often missing altogether: 'Comprei pão' means I bought bread. Objects follow the verb, and object pronouns attach to it with a hyphen: 'Comprei-o'. Adjectives usually follow the noun, so a red car is 'um carro vermelho', the opposite order to English.\n\nSentence positions in a neutral Portuguese statement:\n- 1 → optional subject or adverb → Hoje\n- 2 → verb → vou\n- 3 → complement or object → ao Porto\n- whole sentence → no inversion → Hoje vou ao Porto.\n- pronoun object → attached to the verb → Comprei-o ontem."
+      },
+      "contrast": {
+        "en": "English can invert after a fronted adverb; Portuguese keeps subject, verb, object."
+      },
+      "examples": [
+        {
+          "l1": "Today I am going to Porto.",
+          "l2": "Hoje vou ao Porto.",
+          "hint": {
+            "en": "no inversion after hoje"
+          }
+        },
+        {
+          "l1": "I bought bread this morning.",
+          "l2": "Comprei pão esta manhã.",
+          "hint": {
+            "en": "subject usually dropped"
+          }
+        },
+        {
+          "l1": "She has a new car.",
+          "l2": "Ela tem um carro novo.",
+          "hint": {
+            "en": "adjective after the noun"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Hoje vou eu ao cinema. (neutral)",
+        "correct": "Hoje eu vou ao cinema. (neutral)",
+        "why": {
+          "en": "Copying English adjective order, 'um vermelho carro' is wrong; say 'um carro vermelho'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Does the verb move when you start a sentence with hoje?"
+        },
+        "solution": "Não. O verbo fica na posição normal: 'Hoje vou ao cinema.'",
+        "accepted": [
+          "não"
+        ]
+      },
+      "tags": [
+        "sentence_structure",
+        "word_order",
+        "subject_verb"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_syn_002",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 10,
+      "title": {
+        "en": "Negation: não and double negation"
+      },
+      "summary": {
+        "en": "não comes before the verb and Portuguese adds nada, ninguém or nunca after it without cancelling the negation."
+      },
+      "explanation": {
+        "en": "English allows only one negative word: I did not see anything, never I did not see nothing. Portuguese stacks them: 'Não vi nada', 'Não conheço ninguém', 'Não vou lá nunca'. Não stands immediately before the verb and pulls any pronoun in front of it: 'Não me chamo Ana'. Nem means nor or not even: 'Nem eu sei'. English no longer becomes não with mais: 'Não como mais carne' means I do not eat meat anymore. A negative word can also open the sentence: 'Nunca lá vou' means I never go there.\n\nNegative patterns and where each part stands:\n- não plus verb → before the verb → Não falo francês.\n- não ... nada → before and after the verb → Não vi nada.\n- não ... ninguém → before and after the verb → Não conheço ninguém.\n- não ... nunca → before and after the verb → Não vou lá nunca.\n- não ... mais → before and after the verb → Não como mais carne.\n- nem → before the word it negates → Nem eu sei.\n- não with a pronoun → pronoun moves in front → Não me chamo Ana."
+      },
+      "contrast": {
+        "en": "English uses one negative word; Portuguese keeps não and adds nada, ninguém or nunca."
+      },
+      "examples": [
+        {
+          "l1": "I do not speak French.",
+          "l2": "Não falo francês.",
+          "hint": {
+            "en": "não directly before verb"
+          }
+        },
+        {
+          "l1": "I did not see anything.",
+          "l2": "Não vi nada.",
+          "hint": {
+            "en": "double negation is normal"
+          }
+        },
+        {
+          "l1": "I do not know anybody here.",
+          "l2": "Não conheço ninguém aqui.",
+          "hint": {
+            "en": "não plus ninguém"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Não vi. (meaning: I did not see anything)",
+        "correct": "Não vi nada. (meaning: I did not see anything)",
+        "why": {
+          "en": "Removing the second negative as English grammar demands, 'Não vi' alone does not say I did not see anything; say 'Não vi nada'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Where does não stand in relation to the verb?"
+        },
+        "solution": "Antes do verbo: 'Não vi nada.'",
+        "accepted": [
+          "antes do verbo"
+        ]
+      },
+      "tags": [
+        "questions_negation",
+        "negation_não",
+        "double_negation"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_syn_003",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 20,
+      "title": {
+        "en": "Questions without an auxiliary do"
+      },
+      "summary": {
+        "en": "Portuguese makes questions with intonation or a question word and often adds é que."
+      },
+      "explanation": {
+        "en": "English needs do, does or did (do you speak?) or inverts the verb (are you ready?). Portuguese changes nothing: 'Falas português?' is a question by intonation alone, marked only by the question mark in writing. With a question word the order stays the same: 'Onde moras?'. European Portuguese very often inserts é que, which has no English equivalent and simply marks the question: 'Onde é que moras?', 'O que é que queres?'. The common words are onde, quando, como, porque, quanto, o que and quem. English why is written porque in questions, as one word.\n\nQuestion patterns and their register:\n- intonation only → neutral, spoken → Falas português?\n- question word → neutral → Onde moras?\n- question word plus é que → typical European Portuguese → Onde é que moras?\n- o que é que → neutral → O que é que queres?\n- quem → neutral → Quem é aquele senhor?\n- quanto → neutral → Quanto custa?"
+      },
+      "contrast": {
+        "en": "English adds do for questions; Portuguese uses intonation, a question word or é que."
+      },
+      "examples": [
+        {
+          "l1": "Where do you live?",
+          "l2": "Onde é que moras?",
+          "hint": {
+            "en": "é que marks the question"
+          }
+        },
+        {
+          "l1": "Do you speak English?",
+          "l2": "Falas inglês?",
+          "hint": {
+            "en": "no auxiliary do"
+          }
+        },
+        {
+          "l1": "How much does it cost?",
+          "l2": "Quanto custa?",
+          "hint": {
+            "en": "question word, normal order"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Fazes falas inglês?",
+        "correct": "Falas inglês?",
+        "why": {
+          "en": "Adding an auxiliary as in 'Fazes falas inglês?' is wrong; simply say 'Falas inglês?'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What does é que add to a question?"
+        },
+        "solution": "Ênfase: 'O que é que fazes?'",
+        "accepted": [
+          "enfase"
+        ]
+      },
+      "tags": [
+        "questions_negation",
+        "questions_without",
+        "auxiliary"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_syn_004",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 70,
+      "title": {
+        "en": "Where object pronouns go"
+      },
+      "summary": {
+        "en": "European Portuguese attaches object pronouns after the verb by default and moves them before it after certain triggers."
+      },
+      "explanation": {
+        "en": "English keeps the object after the verb in every sentence: I see him, I do not see him. European Portuguese joins the pronoun to the verb with a hyphen by default: 'Vejo-o', 'Dá-me o livro', 'Dou-lhe o livro'. Certain words pull it in front, a pattern called proclisis: negatives such as não ('Não me chamo Ana'), question words ('Onde te chamas?'), adverbs such as já ('Já te disse') and conjunctions such as porque ('Saí porque me ligaste'). A sentence never opens with the pronoun in Portugal, so the hyphen after the verb is the safe default at A1.\n\nTriggers for pronoun placement in European Portuguese:\n- no trigger, plain statement → after the verb, hyphen → Vejo-o todos os dias.\n- não → before the verb → Não me chamo Ana.\n- question word → before the verb → Onde te chamas?\n- adverb such as já → before the verb → Já te disse.\n- conjunction such as porque → before the verb → Saí porque me ligaste."
+      },
+      "contrast": {
+        "en": "English keeps the pronoun after the verb; European Portuguese attaches it after by default and moves it before after não."
+      },
+      "examples": [
+        {
+          "l1": "Give me the book, please.",
+          "l2": "Dá-me o livro, por favor.",
+          "hint": {
+            "en": "enclisis is the default"
+          }
+        },
+        {
+          "l1": "I do not see him.",
+          "l2": "Não o vejo.",
+          "hint": {
+            "en": "não pulls pronoun forward"
+          }
+        },
+        {
+          "l1": "I have already told you.",
+          "l2": "Já te disse.",
+          "hint": {
+            "en": "adverb triggers proclisis"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Não chamo-me Ana.",
+        "correct": "Não me chamo Ana.",
+        "why": {
+          "en": "Keeping the pronoun after the verb despite a trigger, 'Não chamo-me Ana' is wrong; não forces 'Não me chamo Ana'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which position does the pronoun take after não?"
+        },
+        "solution": "Antes do verbo: 'Não me chamo Ana.'",
+        "accepted": [
+          "antes do verbo"
+        ]
+      },
+      "tags": [
+        "pronouns",
+        "object_pronouns"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_syn_005",
+      "level": "A1",
+      "category": "adjectives_adverbs",
+      "order": 20,
+      "title": {
+        "en": "Adjective position and changes of meaning"
+      },
+      "summary": {
+        "en": "Most Portuguese adjectives follow the noun, while a small common group usually comes first."
+      },
+      "explanation": {
+        "en": "English puts adjectives before the noun: a red car, a good idea. Portuguese normally puts them after: 'um carro vermelho', 'uma igreja antiga'. A small, frequent group usually comes first: bom, mau, grande, pequeno, novo, velho and belo, as in 'uma boa ideia' or 'uma boa equipa'. Position can change the meaning: 'um homem grande' is a physically big man, while 'um grande homem' is a great man. Adjectives of colour, shape, nationality and material always follow the noun: 'uma camisa branca', 'comida portuguesa'. Both orders still agree in gender and number.\n\nAdjective groups, default position and meaning shifts:\n- usual position: after the noun → vermelho, antigo, português → um carro vermelho\n- common group: before the noun → bom, mau, grande, pequeno → uma boa equipa\n- also before the noun → novo, velho, belo → um novo emprego\n- meaning change → grande before the noun → um grande homem (a great man)\n- meaning change → grande after the noun → um homem grande (a big man)"
+      },
+      "contrast": {
+        "en": "English always puts the adjective first; Portuguese usually puts it after, and a few change meaning before it."
+      },
+      "examples": [
+        {
+          "l1": "We visited an old church.",
+          "l2": "Visitámos uma igreja antiga.",
+          "hint": {
+            "en": "antigo follows the noun"
+          }
+        },
+        {
+          "l1": "It was a good idea.",
+          "l2": "Foi uma boa ideia.",
+          "hint": {
+            "en": "bom usually comes first"
+          }
+        },
+        {
+          "l1": "He is a great man.",
+          "l2": "Ele é um grande homem.",
+          "hint": {
+            "en": "grande before means great"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "uma branca camisa",
+        "correct": "uma camisa branca",
+        "why": {
+          "en": "Putting every adjective first as in English, 'uma branca camisa' is wrong; say 'uma camisa branca'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What does grande mean when it comes before the noun?"
+        },
+        "solution": "'Grande' before the noun means great, not big.",
+        "accepted": []
+      },
+      "tags": [
+        "adjectives_adverbs",
+        "adjective_position",
+        "changes_meaning"
+      ]
+    },
+    {
+      "id": "gr_a1_pt_syn_006",
+      "level": "A1",
+      "category": "adjectives_adverbs",
+      "order": 30,
+      "title": {
+        "en": "Adverb position in the sentence"
+      },
+      "summary": {
+        "en": "já, ainda, sempre and também stand before the verb, while bem and mal follow it."
+      },
+      "explanation": {
+        "en": "English places frequency adverbs before the verb (I often speak) and manner adverbs after it. Portuguese puts já, ainda, sempre and também before the verb or at the start of the sentence: 'Já comi', 'Ainda não sei', 'Também quero'. Bem and mal follow the verb: 'Falo bem português', 'Dorme mal'. Muito stands before an adjective ('muito bom') but after a verb ('Trabalho muito'). English I often speak has no single-word equivalent in that slot, so it becomes 'Falo muitas vezes'. These adverbs also pull object pronouns forward: 'Já te disse'.\n\nAdverb types and their normal position:\n- já, ainda, sempre, também → before the verb or first → Já comi.\n- ainda with não → ainda não before the verb → Ainda não sei.\n- bem, mal → after the verb → Falo bem português.\n- muito with an adjective → before the adjective → muito bom\n- muito with a verb → after the verb → Trabalho muito.\n- muitas vezes → after the verb → Falo muitas vezes com ela."
+      },
+      "contrast": {
+        "en": "English puts always before the verb; Portuguese puts já, ainda, sempre, também before it and bem, mal after."
+      },
+      "examples": [
+        {
+          "l1": "I have already eaten.",
+          "l2": "Já comi.",
+          "hint": {
+            "en": "já before the verb"
+          }
+        },
+        {
+          "l1": "She speaks Portuguese well.",
+          "l2": "Ela fala bem português.",
+          "hint": {
+            "en": "bem after the verb"
+          }
+        },
+        {
+          "l1": "I often speak to my neighbour.",
+          "l2": "Falo muitas vezes com o meu vizinho.",
+          "hint": {
+            "en": "muitas vezes after verb"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Eu bem falo português.",
+        "correct": "Falo bem português.",
+        "why": {
+          "en": "Placing bem before the verb, 'Eu bem falo português' is wrong; say 'Falo bem português'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Where does bem go in relation to the verb?"
+        },
+        "solution": "Depois do verbo: 'Falo bem português.'",
+        "accepted": [
+          "depois do verbo"
+        ]
+      },
+      "tags": [
+        "adjectives_adverbs",
+        "adverb_position",
+        "sentence"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2219 @@
+{
+  "schema_version": "2.0.0",
+  "content_version": "0.1.0",
+  "generated": "2026-12-18",
+  "framework": "CEFR",
+  "direction": {
+    "l1": "en",
+    "l2": "es"
+  },
+  "ui_languages": [
+    "en"
+  ],
+  "l1_variant": "en-GB",
+  "l2_variant": "es-ES",
+  "content_status": "draft",
+  "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "sources": [
+      "CEFR A1 descriptors",
+      "DELE A1",
+      "telc Español A1"
+    ]
+  },
+  "field_docs": {
+    "id": "stable, unique, never reuse. Recommendation: L2 prefix, e.g. gr_a1_de_vrb_001 (progress key)",
+    "level": "CEFR level, e.g. A1",
+    "category": "ID of a category from categories",
+    "order": "sort order within the category, in steps of 10",
+    "title": "UI title, keyed by ui_languages",
+    "summary": "one sentence for the list view, keyed by ui_languages",
+    "explanation": "detailed explanation, keyed by ui_languages",
+    "contrast": "core difference L1 - L2, keyed by ui_languages",
+    "examples": "list of {l1, l2, hint?}; hint keyed by ui_languages",
+    "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+    "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+    "prerequisites": "optional, IDs of blocks that should be read first",
+    "exam_focus": "optional, exam hint, keyed by ui_languages",
+    "tags": "free keywords for filter/search"
+  },
+  "levels": [
+    "A1"
+  ],
+  "levels_info": [
+    {
+      "level": "A1",
+      "title": {
+        "en": "Beginner"
+      },
+      "can_do": {
+        "en": "Understand and build simple sentences about yourself and everyday life."
+      },
+      "exams": [
+        "DELE A1",
+        "telc Español A1"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "sentence_structure",
+      "order": 1,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Sentence structure and word order"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "questions_negation",
+      "order": 2,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Questions and negation"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "verbs_tenses",
+      "order": 3,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Verbs and tenses"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "nouns_articles",
+      "order": 4,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Nouns and articles"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "pronouns",
+      "order": 5,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Pronouns"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "adjectives_adverbs",
+      "order": 6,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Adjectives, adverbs, comparison"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "prepositions",
+      "order": 7,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Prepositions"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "ser_estar_hay",
+      "order": 8,
+      "scope": "es",
+      "parent": "verbs_tenses",
+      "title": {
+        "en": "ser, estar, hay"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "gustar_verbs",
+      "order": 9,
+      "scope": "es",
+      "parent": "verbs_tenses",
+      "title": {
+        "en": "gustar and similar verbs"
+      },
+      "levels": [
+        "A1"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "gr_a1_es_vrb_001",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 10,
+      "title": {
+        "en": "Present tense: regular -ar verbs"
+      },
+      "summary": {
+        "en": "How regular -ar verbs conjugate in the present tense."
+      },
+      "explanation": {
+        "en": "Spanish verbs are grouped by infinitive ending: -ar, -er, -ir. For regular -ar verbs (hablar, trabajar, estudiar), remove -ar to get the stem and add the endings: -o, -as, -a, -amos, -áis, -an. Spanish normally drops the subject pronoun because the ending shows the person: 'Hablo' = 'I speak'.\n\nPresent tense of hablar (to speak):\n- yo (I) → hablo\n- tú (you, informal) → hablas\n- él/ella/usted (he/she/you formal) → habla\n- nosotros/as (we) → hablamos\n- vosotros/as (you all, Spain) → habláis\n- ellos/ellas/ustedes (they/you all formal) → hablan"
+      },
+      "contrast": {
+        "en": "English keeps the subject pronoun; Spanish drops it and marks the person on the verb ending."
+      },
+      "examples": [
+        {
+          "l1": "I speak a little Spanish.",
+          "l2": "Hablo un poco de español.",
+          "hint": {
+            "en": "no pronoun needed: hablo = I speak"
+          }
+        },
+        {
+          "l1": "Where do you work?",
+          "l2": "¿Dónde trabajas?",
+          "hint": {
+            "en": "trabajar: 2sg trabajas"
+          }
+        },
+        {
+          "l1": "We study at the university.",
+          "l2": "Estudiamos en la universidad.",
+          "hint": {
+            "en": "estudiar: 1pl estudiamos"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Yo hablo español. (neutral)",
+        "correct": "Hablo español. (neutral)",
+        "why": {
+          "en": "Adding an English-style subject pronoun to every sentence. Spanish normally omits it: 'Hablo español', not 'Yo hablo español', unless you want emphasis."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the 'we' form of 'trabajar'?"
+        },
+        "solution": "trabajamos",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "present_tense",
+        "regular_verbs"
+      ]
+    },
+    {
+      "id": "gr_a1_es_vrb_002",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 20,
+      "title": {
+        "en": "Present tense: regular -er verbs"
+      },
+      "summary": {
+        "en": "How regular -er verbs conjugate in the present tense."
+      },
+      "explanation": {
+        "en": "Regular -er verbs (comer, beber, aprender) take the endings: -o, -es, -e, -emos, -éis, -en. The pattern is very close to -ar verbs; the key difference is the vowel -e- instead of -a- in the endings.\n\nPresent tense of comer (to eat):\n- yo → como\n- tú → comes\n- él/ella/usted → come\n- nosotros/as → comemos\n- vosotros/as → coméis\n- ellos/ellas/ustedes → comen"
+      },
+      "contrast": {
+        "en": "English verbs do not change by class; Spanish -er verbs take -e- endings, not -a-."
+      },
+      "examples": [
+        {
+          "l1": "I eat breakfast at eight.",
+          "l2": "Como el desayuno a las ocho.",
+          "hint": {
+            "en": "comer: 1sg como"
+          }
+        },
+        {
+          "l1": "Do you drink coffee?",
+          "l2": "¿Bebes café?",
+          "hint": {
+            "en": "beber: 2sg bebes"
+          }
+        },
+        {
+          "l1": "We learn Spanish.",
+          "l2": "Aprendemos español.",
+          "hint": {
+            "en": "aprender: 1pl aprendemos"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "yo beba",
+        "correct": "yo bebo",
+        "why": {
+          "en": "Mixing -er and -ar endings: 'yo bebo' (correct) vs. 'yo beba' (wrong — this is subjunctive). Check the vowel: -er verbs have -e- in the endings."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the 'you (informal)' form of 'beber'?"
+        },
+        "solution": "bebes",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "present_tense",
+        "regular_verbs"
+      ]
+    },
+    {
+      "id": "gr_a1_es_vrb_003",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 30,
+      "title": {
+        "en": "Present tense: regular -ir verbs"
+      },
+      "summary": {
+        "en": "How regular -ir verbs conjugate in the present tense."
+      },
+      "explanation": {
+        "en": "Regular -ir verbs (vivir, escribir, abrir) take the endings: -o, -es, -e, -imos, -ís, -en. They are almost identical to -er verbs, except in the 1st and 2nd person plural (-imos, -ís instead of -emos, -éis).\n\nPresent tense of vivir (to live):\n- yo → vivo\n- tú → vives\n- él/ella/usted → vive\n- nosotros/as → vivimos\n- vosotros/as → vivís\n- ellos/ellas/ustedes → viven"
+      },
+      "contrast": {
+        "en": "Spanish -ir verbs take -imos in the nosotros form, unlike -er verbs."
+      },
+      "examples": [
+        {
+          "l1": "I live in Madrid.",
+          "l2": "Vivo en Madrid.",
+          "hint": {
+            "en": "vivir: 1sg vivo"
+          }
+        },
+        {
+          "l1": "She writes a letter.",
+          "l2": "Escribe una carta.",
+          "hint": {
+            "en": "escribir: 3sg escribe"
+          }
+        },
+        {
+          "l1": "We open the window.",
+          "l2": "Abrimos la ventana.",
+          "hint": {
+            "en": "abrir: 1pl abrimos"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "nosotros vivemos",
+        "correct": "nosotros vivimos",
+        "why": {
+          "en": "Using -er endings for -ir verbs in the plural: 'nosotros vivemos' is wrong; it must be 'nosotros vivimos'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the 'we' form of 'escribir'?"
+        },
+        "solution": "escribimos",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "present_tense",
+        "regular_verbs"
+      ]
+    },
+    {
+      "id": "gr_a1_es_vrb_004",
+      "level": "A1",
+      "category": "ser_estar_hay",
+      "order": 10,
+      "title": {
+        "en": "Present tense: ser (to be — identity, origin, permanent traits)"
+      },
+      "summary": {
+        "en": "Ser is one of two Spanish verbs meaning 'to be'."
+      },
+      "explanation": {
+        "en": "Spanish has two verbs for 'to be': ser and estar. Ser is used for identity, origin, nationality, profession, time, and permanent or defining characteristics. Its present tense is completely irregular and must be memorised: soy, eres, es, somos, sois, son.\n\nPresent tense of ser (to be):\n- yo → soy\n- tú → eres\n- él/ella/usted → es\n- nosotros/as → somos\n- vosotros/as → sois\n- ellos/ellas/ustedes → son"
+      },
+      "contrast": {
+        "en": "English has one 'to be'; Spanish splits it into ser (identity, origin) and estar (state, place)."
+      },
+      "examples": [
+        {
+          "l1": "I am a student.",
+          "l2": "Soy estudiante.",
+          "hint": {
+            "en": "profession: ser → soy"
+          }
+        },
+        {
+          "l1": "Are you from Spain?",
+          "l2": "¿Eres de España?",
+          "hint": {
+            "en": "origin: ser → eres"
+          }
+        },
+        {
+          "l1": "We are friends.",
+          "l2": "Somos amigos.",
+          "hint": {
+            "en": "identity/relationship: ser → somos"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Estoy de España.",
+        "correct": "Soy de España.",
+        "why": {
+          "en": "Using estar for identity or origin. 'Estoy de España' is wrong; 'Soy de España' is correct. Ser for identity/origin, estar for states/location."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Ella ___ profesora.' (ser)"
+        },
+        "solution": "es",
+        "accepted": []
+      },
+      "tags": [
+        "ser_estar_hay",
+        "present_tense",
+        "ser_identity"
+      ]
+    },
+    {
+      "id": "gr_a1_es_vrb_005",
+      "level": "A1",
+      "category": "ser_estar_hay",
+      "order": 20,
+      "title": {
+        "en": "Present tense: estar (to be — location, temporary state)"
+      },
+      "summary": {
+        "en": "Estar is the second Spanish verb meaning 'to be'."
+      },
+      "explanation": {
+        "en": "Estar is used for location, temporary states (tired, ill, happy), ongoing actions with the gerund, and some fixed expressions. Its present tense is irregular, especially in the yo form (estoy): estoy, estás, está, estamos, estáis, están.\n\nPresent tense of estar (to be):\n- yo → estoy\n- tú → estás\n- él/ella/usted → está\n- nosotros/as → estamos\n- vosotros/as → estáis\n- ellos/ellas/ustedes → están"
+      },
+      "contrast": {
+        "en": "English 'is' also covers location; Spanish uses estar for place."
+      },
+      "examples": [
+        {
+          "l1": "I am at home.",
+          "l2": "Estoy en casa.",
+          "hint": {
+            "en": "location: estar → estoy"
+          }
+        },
+        {
+          "l1": "Are you tired?",
+          "l2": "¿Estás cansado?",
+          "hint": {
+            "en": "temporary state: estar → estás"
+          }
+        },
+        {
+          "l1": "The book is on the table.",
+          "l2": "El libro está en la mesa.",
+          "hint": {
+            "en": "location of an object: estar → está"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "El libro es en la mesa.",
+        "correct": "El libro está en la mesa.",
+        "why": {
+          "en": "Using ser for location. 'El libro es en la mesa' is wrong; location always uses estar: 'El libro está en la mesa'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Nosotros ___ en la clase.' (estar)"
+        },
+        "solution": "estamos",
+        "accepted": []
+      },
+      "tags": [
+        "ser_estar_hay",
+        "present_tense",
+        "estar_location"
+      ]
+    },
+    {
+      "id": "gr_a1_es_vrb_006",
+      "level": "A1",
+      "category": "ser_estar_hay",
+      "order": 30,
+      "title": {
+        "en": "Ser vs estar: how to choose"
+      },
+      "summary": {
+        "en": "Ser is for identity and essence; estar is for states and location."
+      },
+      "explanation": {
+        "en": "English has only one 'to be', so this is a major contrast. Ser describes what something is (identity, origin, profession, inherent characteristics). Estar describes how or where something is (location, temporary state, ongoing action). Some adjectives change meaning with ser vs estar: 'ser aburrido' = to be boring (a boring person), 'estar aburrido' = to be bored (right now).\n\nSer vs estar: choosing the right verb:\n- Identity / profession → Soy profesor. → —\n- Origin / nationality → Es de México. → —\n- Inherent characteristic → La casa es grande. → —\n- Location → — → Estoy en casa.\n- Temporary state → — → Estoy cansado.\n- Ongoing action → — → Estoy leyendo.\n- Meaning-changing adjectives → Es aburrido (boring). → Está aburrido (bored)."
+      },
+      "contrast": {
+        "en": "English 'to be' is one verb; Spanish chooses ser for essence and estar for state."
+      },
+      "examples": [
+        {
+          "l1": "I am a teacher.",
+          "l2": "Soy maestro.",
+          "hint": {
+            "en": "identity → ser"
+          }
+        },
+        {
+          "l1": "I am in the classroom.",
+          "l2": "Estoy en la clase.",
+          "hint": {
+            "en": "location → estar"
+          }
+        },
+        {
+          "l1": "She is happy (by nature).",
+          "l2": "Ella es feliz.",
+          "hint": {
+            "en": "characteristic → ser"
+          }
+        },
+        {
+          "l1": "She is happy (right now).",
+          "l2": "Ella está feliz.",
+          "hint": {
+            "en": "temporary state → estar"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "El café es caliente. (right now)",
+        "correct": "El café está caliente. (right now)",
+        "why": {
+          "en": "Translating English 'to be' with a single Spanish verb. Always ask: is it identity/origin/essence (ser) or state/location (estar)?"
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which verb: 'The coffee is hot.' (right now)"
+        },
+        "solution": "estar (está)",
+        "accepted": [
+          "está"
+        ]
+      },
+      "tags": [
+        "ser_estar_hay",
+        "ser_estar",
+        "choose"
+      ]
+    },
+    {
+      "id": "gr_a1_es_vrb_007",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 40,
+      "title": {
+        "en": "Present tense: tener (to have)"
+      },
+      "summary": {
+        "en": "Tener is irregular in the yo form and in the 2nd/3rd persons."
+      },
+      "explanation": {
+        "en": "tener (to have) is irregular: the yo form is tengo (not 'teno'), and the other forms have an -ie- diphthong (tienes, tiene, tienen). Use tener for possession, age (tener + number + años), and many fixed expressions (tener hambre, tener frío, tener razón).\n\nPresent tense of tener (to have):\n- yo → tengo\n- tú → tienes\n- él/ella/usted → tiene\n- nosotros/as → tenemos\n- vosotros/as → tenéis\n- ellos/ellas/ustedes → tienen"
+      },
+      "contrast": {
+        "en": "English says 'I am 25'; Spanish uses tener for age."
+      },
+      "examples": [
+        {
+          "l1": "I have a question.",
+          "l2": "Tengo una pregunta.",
+          "hint": {
+            "en": "tener: 1sg tengo"
+          }
+        },
+        {
+          "l1": "Do you have time?",
+          "l2": "¿Tienes tiempo?",
+          "hint": {
+            "en": "tener: 2sg tienes"
+          }
+        },
+        {
+          "l1": "He is 25 years old.",
+          "l2": "Tiene 25 años.",
+          "hint": {
+            "en": "age uses tener + años, not ser"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Él es 25 años.",
+        "correct": "Él tiene 25 años.",
+        "why": {
+          "en": "Using ser for age. 'Él es 25 años' is wrong; Spanish uses tener: 'Él tiene 25 años'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say 'We have a dog'?"
+        },
+        "solution": "Tenemos un perro.",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "present_tense",
+        "tener_have"
+      ]
+    },
+    {
+      "id": "gr_a1_es_vrb_008",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 50,
+      "title": {
+        "en": "Ir (to go) and the near future: ir a + infinitive"
+      },
+      "summary": {
+        "en": "Use ir a + infinitive to say what is going to happen."
+      },
+      "explanation": {
+        "en": "ir (to go) is irregular: voy, vas, va, vamos, vais, van. It is also the key to the near future: ir a + infinitive means 'going to do something'. English has the same construction ('I am going to eat'), so this is easy to map. There is also a simple future (comeré) but for A1 the near future is the main way to talk about future plans.\n\nPresent tense of ir (to go) and near future:\n- yo → voy → voy a comer\n- tú → vas → vas a comer\n- él/ella/usted → va → va a comer\n- nosotros/as → vamos → vamos a comer\n- vosotros/as → vais → vais a comer\n- ellos/ellas/ustedes → van → van a comer"
+      },
+      "contrast": {
+        "en": "English 'going to' matches Spanish ir a + infinitive better than the future tense."
+      },
+      "examples": [
+        {
+          "l1": "I am going to eat.",
+          "l2": "Voy a comer.",
+          "hint": {
+            "en": "ir a + infinitive: voy a + comer"
+          }
+        },
+        {
+          "l1": "We are going to travel.",
+          "l2": "Vamos a viajar.",
+          "hint": {
+            "en": "vamos a + viajar"
+          }
+        },
+        {
+          "l1": "Are you going to study?",
+          "l2": "¿Vas a estudiar?",
+          "hint": {
+            "en": "vas a + estudiar"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Comeré. (everyday plan)",
+        "correct": "Voy a comer. (everyday plan)",
+        "why": {
+          "en": "Using the simple future (comeré) for everyday plans. In spoken Spanish, 'ir a + infinitive' is far more common: 'Voy a comer', not 'Comeré'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Translate: 'She is going to read.'"
+        },
+        "solution": "Ella va a leer.",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "near_future",
+        "infinitive"
+      ]
+    },
+    {
+      "id": "gr_a1_es_vrb_009",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 60,
+      "title": {
+        "en": "Present tense: hacer (to do/make)"
+      },
+      "summary": {
+        "en": "Hacer is irregular in the yo form and in the 2nd/3rd persons."
+      },
+      "explanation": {
+        "en": "hacer (to do/make) is irregular: the yo form is hago (not 'haco'), and the stem changes from hac- to ha- before -es/-e: haces, hace. The plural forms are regular: hacemos, hacéis, hacen.\n\nPresent tense of hacer (to do/make):\n- yo → hago\n- tú → haces\n- él/ella/usted → hace\n- nosotros/as → hacemos\n- vosotros/as → hacéis\n- ellos/ellas/ustedes → hacen"
+      },
+      "contrast": {
+        "en": "English 'do/make' is regular; Spanish hacer is irregular in the yo form (hago)."
+      },
+      "examples": [
+        {
+          "l1": "What are you doing?",
+          "l2": "¿Qué haces?",
+          "hint": {
+            "en": "hacer: 2sg haces"
+          }
+        },
+        {
+          "l1": "I do my homework.",
+          "l2": "Hago mi tarea.",
+          "hint": {
+            "en": "hacer: 1sg hago"
+          }
+        },
+        {
+          "l1": "We make dinner.",
+          "l2": "Hacemos la cena.",
+          "hint": {
+            "en": "hacer: 1pl hacemos"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "yo haco",
+        "correct": "yo hago",
+        "why": {
+          "en": "Writing 'haco' or 'haco' for the yo form. The correct form is 'hago' (g, not c)."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the 'yo' form of 'hacer'?"
+        },
+        "solution": "hago",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "present_tense",
+        "hacer_make"
+      ]
+    },
+    {
+      "id": "gr_a1_es_vrb_010",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 70,
+      "title": {
+        "en": "Stem-changing verbs (e→ie, o→ue)"
+      },
+      "summary": {
+        "en": "Many common Spanish verbs change the vowel in their stem when stressed."
+      },
+      "explanation": {
+        "en": "Many Spanish verbs change their stem vowel in the stressed forms (all persons except nosotros and vosotros): e→ie (querer → quiero, pensar → pienso) and o→ue (poder → puedo, dormir → duermo). A few verbs change e→i (pedir → pido). The ending itself is regular; only the vowel in the stem changes.\n\nStem-changing verbs: pensar (e→ie) and poder (o→ue):\n- yo → pienso → puedo\n- tú → piensas → puedes\n- él/ella/usted → piensa → puede\n- nosotros/as → pensamos → podemos\n- vosotros/as → pensáis → podéis\n- ellos/ellas/ustedes → piensan → pueden"
+      },
+      "contrast": {
+        "en": "English stems never change; Spanish diphthongises the stressed stem (e→ie, o→ue)."
+      },
+      "examples": [
+        {
+          "l1": "I think it is a good idea.",
+          "l2": "Pienso que es una buena idea.",
+          "hint": {
+            "en": "pensar e→ie: pienso"
+          }
+        },
+        {
+          "l1": "Can you help me?",
+          "l2": "¿Puedes ayudarme?",
+          "hint": {
+            "en": "poder o→ue: puedes"
+          }
+        },
+        {
+          "l1": "We eat lunch at two.",
+          "l2": "Almorzamos a las dos.",
+          "hint": {
+            "en": "almorzar o→ue: nosotros almorzamos (no change)"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "nosotros piensamos",
+        "correct": "nosotros pensamos",
+        "why": {
+          "en": "Changing the stem in nosotros/vosotros. The diphthong only appears in the stressed forms: 'nosotros pensamos', not 'nosotros piensamos'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the 'yo' form of 'poder'?"
+        },
+        "solution": "puedo",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "stem_changing",
+        "verbs"
+      ]
+    },
+    {
+      "id": "gr_a1_es_vrb_011",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 80,
+      "title": {
+        "en": "Reflexive verbs"
+      },
+      "summary": {
+        "en": "Reflexive verbs take a reflexive pronoun and describe actions done to oneself."
+      },
+      "explanation": {
+        "en": "Reflexive verbs are listed with -se (llamarse, levantarse, ducharse). The reflexive pronoun (me, te, se, nos, os, se) goes before the conjugated verb: 'me llamo' (I call myself = my name is). Many daily-routine verbs are reflexive in Spanish but not in English, so they need to be learned as a pair.\n\nReflexive verbs: llamarse (to be called) and levantarse (to get up):\n- yo → me llamo → me levanto\n- tú → te llamas → te levantas\n- él/ella/usted → se llama → se levanta\n- nosotros/as → nos llamamos → nos levantamos\n- vosotros/as → os llamáis → os levantáis\n- ellos/ellas/ustedes → se llaman → se levantan"
+      },
+      "contrast": {
+        "en": "English 'my name is' needs no pronoun; Spanish says 'me llamo' (I call myself)."
+      },
+      "examples": [
+        {
+          "l1": "My name is Ana.",
+          "l2": "Me llamo Ana.",
+          "hint": {
+            "en": "llamarse: me llamo"
+          }
+        },
+        {
+          "l1": "I get up at seven.",
+          "l2": "Me levanto a las siete.",
+          "hint": {
+            "en": "levantarse: me levanto"
+          }
+        },
+        {
+          "l1": "Do you shower in the morning?",
+          "l2": "¿Te duchas por la mañana?",
+          "hint": {
+            "en": "ducharse: te duchas"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Llamo Ana.",
+        "correct": "Me llamo Ana.",
+        "why": {
+          "en": "Omitting the reflexive pronoun. 'Llamo Ana' means 'I call Ana', not 'My name is Ana'. The pronoun is required: 'Me llamo Ana'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say 'I wake up at eight'?"
+        },
+        "solution": "Me levanto a las ocho.",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "reflexive_verbs"
+      ]
+    },
+    {
+      "id": "gr_a1_es_vrb_012",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 90,
+      "title": {
+        "en": "Preterite: regular verbs (simple past)"
+      },
+      "summary": {
+        "en": "The preterite is the Spanish simple past for completed actions."
+      },
+      "explanation": {
+        "en": "The preterite (pretérito indefinido) expresses a completed action in the past. Regular -ar verbs take -é, -aste, -ó, -amos, -asteis, -aron; regular -er/-ir verbs take -í, -iste, -ió, -imos, -isteis, -ieron. Note the accents on the stressed endings: hablé, comí, vivió.\n\nPreterite of hablar (to speak), comer (to eat), vivir (to live):\n- yo → hablé → comí → viví\n- tú → hablaste → comiste → viviste\n- él/ella/usted → habló → comió → vivió\n- nosotros/as → hablamos → comimos → vivimos\n- vosotros/as → hablasteis → comisteis → vivisteis\n- ellos/ellas/ustedes → hablaron → comieron → vivieron"
+      },
+      "contrast": {
+        "en": "English past adds -ed; Spanish preterite endings carry written accents that mark the tense."
+      },
+      "examples": [
+        {
+          "l1": "I spoke with Maria yesterday.",
+          "l2": "Ayer hablé con María.",
+          "hint": {
+            "en": "hablar: 1sg preterite hablé"
+          }
+        },
+        {
+          "l1": "We ate at a restaurant.",
+          "l2": "Comimos en un restaurante.",
+          "hint": {
+            "en": "comer: 1pl preterite comimos"
+          }
+        },
+        {
+          "l1": "She lived in Paris.",
+          "l2": "Vivió en París.",
+          "hint": {
+            "en": "vivir: 3sg preterite vivió"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "hablo (meaning: I spoke)",
+        "correct": "hablé (meaning: I spoke)",
+        "why": {
+          "en": "Forgetting the written accents on the 1sg and 3sg forms: 'hablé' vs. 'hablo' (present), 'habló' vs. 'habla' (present). The accent changes the tense."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the 1sg preterite of 'comer'?"
+        },
+        "solution": "comí",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "preterite_regular",
+        "verbs_simple"
+      ]
+    },
+    {
+      "id": "gr_a1_es_vrb_013",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 100,
+      "title": {
+        "en": "Imperfect: regular verbs"
+      },
+      "summary": {
+        "en": "The imperfect describes ongoing, habitual, or background past actions."
+      },
+      "explanation": {
+        "en": "The imperfect (pretérito imperfecto) describes past actions that were ongoing, habitual, or repeated ('I was reading', 'I used to live'). Regular -ar verbs take -aba, -abas, -aba, -ábamos, -abais, -aban; regular -er/-ir verbs take -ía, -ías, -ía, -íamos, -íais, -ían. Compare: preterite = completed event; imperfect = ongoing/background event.\n\nImperfect of hablar (to speak) and comer (to eat):\n- yo → hablaba → comía\n- tú → hablabas → comías\n- él/ella/usted → hablaba → comía\n- nosotros/as → hablábamos → comíamos\n- vosotros/as → hablabais → comíais\n- ellos/ellas/ustedes → hablaban → comían"
+      },
+      "contrast": {
+        "en": "English 'was doing' is a continuous form; Spanish uses the imperfect -aba / -ía."
+      },
+      "examples": [
+        {
+          "l1": "I was reading when you called.",
+          "l2": "Leía cuando llamaste.",
+          "hint": {
+            "en": "imperfect: ongoing background action"
+          }
+        },
+        {
+          "l1": "We used to live in Madrid.",
+          "l2": "Vivíamos en Madrid.",
+          "hint": {
+            "en": "imperfect: habitual past"
+          }
+        },
+        {
+          "l1": "It was raining.",
+          "l2": "Llovía.",
+          "hint": {
+            "en": "imperfect: weather description"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Leí cuando llamaste. (meaning: I was reading)",
+        "correct": "Leía cuando llamaste. (meaning: I was reading)",
+        "why": {
+          "en": "Using the preterite for descriptions or ongoing actions. 'Leí cuando llamaste' means 'I read when you called' (completed); 'Leía cuando llamaste' means 'I was reading when you called' (ongoing)."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which form means 'I was speaking': 'hablé' or 'hablaba'?"
+        },
+        "solution": "hablaba",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "imperfect_regular",
+        "verbs"
+      ]
+    },
+    {
+      "id": "gr_a1_es_vrb_014",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 110,
+      "title": {
+        "en": "Preterite vs imperfect: choosing the past tense"
+      },
+      "summary": {
+        "en": "Preterite for completed events; imperfect for background, habits, and descriptions."
+      },
+      "explanation": {
+        "en": "English has several past forms ('I did', 'I was doing', 'I used to do'), but Spanish uses two tenses with different functions. Preterite = a completed event with a clear end (I ate, I went, I wrote a letter). Imperfect = ongoing, habitual, or descriptive background (I was eating, I used to go, the sky was blue).\n\nPreterite vs imperfect: function:\n- Completed event → Ayer comí pizza. → —\n- Ongoing action → — → Estaba comiendo.\n- Habitual past → — → Iba al colegio.\n- Background description → — → Hacía frío.\n- Interrupted action → Llegué (interruption). → Leía (background)."
+      },
+      "contrast": {
+        "en": "English marks aspect with 'used to' or 'was -ing'; Spanish chooses preterite or imperfect."
+      },
+      "examples": [
+        {
+          "l1": "Yesterday I ate pizza.",
+          "l2": "Ayer comí pizza.",
+          "hint": {
+            "en": "completed event → preterite"
+          }
+        },
+        {
+          "l1": "I used to go to school by bus.",
+          "l2": "Iba al colegio en autobús.",
+          "hint": {
+            "en": "habitual past → imperfect"
+          }
+        },
+        {
+          "l1": "I was reading when you arrived.",
+          "l2": "Leía cuando llegaste.",
+          "hint": {
+            "en": "background (imperfect) + interruption (preterite)"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Fui al colegio. (every day)",
+        "correct": "Iba al colegio. (every day)",
+        "why": {
+          "en": "Using the preterite for habits or descriptions: 'Iba al colegio' (used to go) is imperfect, not 'Fui al colegio' (I went once)."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which tense: 'When I was a child, I played football every day'?"
+        },
+        "solution": "imperfecto (jugaba)",
+        "accepted": [
+          "jugaba"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "preterite_imperfect",
+        "choosing_past"
+      ]
+    },
+    {
+      "id": "gr_a1_es_vrb_015",
+      "level": "A1",
+      "category": "sentence_structure",
+      "order": 10,
+      "title": {
+        "en": "Imperative (commands)"
+      },
+      "summary": {
+        "en": "How to give commands in Spanish, and the tú/usted distinction."
+      },
+      "explanation": {
+        "en": "Spanish has different imperative forms for tú (informal), usted (formal), vosotros (plural informal, Spain), and ustedes (plural/formal). The tú imperative is usually the same as the 3sg present: hablar → habla, comer → come, vivir → vive. The usted form uses the subjunctive: hable, coma, viva. Negative commands always use the subjunctive: no hables, no hable.\n\nImperative of hablar, comer, vivir:\n- tú (informal) → habla → come → vive\n- usted (formal) → hable → coma → viva\n- vosotros (Spain) → hablad → comed → vivid\n- ustedes (plural/formal) → hablen → coman → vivan\n- tú negative → no hables → no comas → no vivas"
+      },
+      "contrast": {
+        "en": "English 'eat!' has one form; Spanish picks tú or usted by politeness."
+      },
+      "examples": [
+        {
+          "l1": "Speak more slowly, please.",
+          "l2": "Habla más despacio, por favor.",
+          "hint": {
+            "en": "tú imperative: habla"
+          }
+        },
+        {
+          "l1": "Please come in.",
+          "l2": "Pase, por favor.",
+          "hint": {
+            "en": "usted imperative: pase (formal)"
+          }
+        },
+        {
+          "l1": "Do not eat that!",
+          "l2": "¡No comas eso!",
+          "hint": {
+            "en": "negative tú imperative uses subjunctive: no comas"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Pasa. (to a stranger)",
+        "correct": "Pase. (to a stranger)",
+        "why": {
+          "en": "Using the tú imperative with strangers or in formal contexts. In shops, offices, and with older people, use the usted form: 'Pase', not 'Pasa'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Give the command 'Eat!' (tú) using 'comer'."
+        },
+        "solution": "¡Come!",
+        "accepted": [
+          "Come"
+        ]
+      },
+      "tags": [
+        "sentence_structure",
+        "imperative_commands"
+      ]
+    },
+    {
+      "id": "gr_a1_es_dec_001",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 10,
+      "title": {
+        "en": "Gender of nouns"
+      },
+      "summary": {
+        "en": "Spanish nouns are masculine or feminine, and the gender must be learned."
+      },
+      "explanation": {
+        "en": "Every Spanish noun has a grammatical gender: masculine (el) or feminine (la). The gender is usually not predictable from the meaning, but many nouns ending in -o are masculine (el libro) and many ending in -a are feminine (la mesa). There are exceptions (el problema is masculine, la mano is feminine), so learn each noun with its article.\n\nGender patterns and common exceptions:\n- -o → masculine → el libro (book) → la mano (hand)\n- -a → feminine → la mesa (table) → el problema (problem)\n- -ción / -sión → feminine → la canción (song) → —\n- -dad / -tad → feminine → la ciudad (city) → —\n- -ma (Greek origin) → masculine → el tema (topic) → —"
+      },
+      "contrast": {
+        "en": "English nouns have no gender; Spanish nouns are masculine or feminine and take matching articles."
+      },
+      "examples": [
+        {
+          "l1": "The book is interesting.",
+          "l2": "El libro es interesante.",
+          "hint": {
+            "en": "libro: masculine → el"
+          }
+        },
+        {
+          "l1": "The table is big.",
+          "l2": "La mesa es grande.",
+          "hint": {
+            "en": "mesa: feminine → la"
+          }
+        },
+        {
+          "l1": "The problem is difficult.",
+          "l2": "El problema es difícil.",
+          "hint": {
+            "en": "problema: masculine despite -a"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "el persona",
+        "correct": "la persona",
+        "why": {
+          "en": "Assuming gender follows the natural sex. 'La persona' (person) is feminine even when referring to a man, and 'el problema' is masculine despite ending in -a."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the article for 'ciudad' (city)?"
+        },
+        "solution": "la",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "gender_nouns"
+      ]
+    },
+    {
+      "id": "gr_a1_es_dec_002",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 20,
+      "title": {
+        "en": "Definite articles: el, la, los, las"
+      },
+      "summary": {
+        "en": "The definite article agrees with the noun in gender and number."
+      },
+      "explanation": {
+        "en": "The Spanish definite article ('the') has four forms: el (masculine singular), la (feminine singular), los (masculine plural), las (feminine plural). Unlike English, the article must agree with the noun, and it is used in many places where English omits it (e.g. with general nouns: 'Me gusta el café' = 'I like coffee').\n\nDefinite articles:\n- Masculine → el → los\n- Feminine → la → las"
+      },
+      "contrast": {
+        "en": "English has one 'the'; Spanish agrees in gender and number (el, la, los, las)."
+      },
+      "examples": [
+        {
+          "l1": "The man is tall.",
+          "l2": "El hombre es alto.",
+          "hint": {
+            "en": "masculine singular: el"
+          }
+        },
+        {
+          "l1": "The women are here.",
+          "l2": "Las mujeres están aquí.",
+          "hint": {
+            "en": "feminine plural: las"
+          }
+        },
+        {
+          "l1": "I like coffee.",
+          "l2": "Me gusta el café.",
+          "hint": {
+            "en": "Spanish uses the article for general nouns"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Me gusta café.",
+        "correct": "Me gusta el café.",
+        "why": {
+          "en": "Omitting the article with general nouns. 'Me gusta café' is wrong; it must be 'Me gusta el café'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: '___ libros son interesantes.' (the books)"
+        },
+        "solution": "Los",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "definite_articles",
+        "los_las"
+      ]
+    },
+    {
+      "id": "gr_a1_es_dec_003",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 30,
+      "title": {
+        "en": "Indefinite articles: un, una, unos, unas"
+      },
+      "summary": {
+        "en": "The indefinite article ('a/an', 'some') agrees in gender and number."
+      },
+      "explanation": {
+        "en": "The indefinite article has four forms: un (masculine singular), una (feminine singular), unos (masculine plural, 'some'), unas (feminine plural, 'some'). Unlike English, Spanish has a plural indefinite article: 'unos libros' = 'some books'.\n\nIndefinite articles:\n- Masculine → un → unos\n- Feminine → una → unas"
+      },
+      "contrast": {
+        "en": "English 'a/an' has no gender; Spanish uses un/una and unos/unas."
+      },
+      "examples": [
+        {
+          "l1": "That is a man.",
+          "l2": "Ese es un hombre.",
+          "hint": {
+            "en": "masculine singular: un"
+          }
+        },
+        {
+          "l1": "I have a question.",
+          "l2": "Tengo una pregunta.",
+          "hint": {
+            "en": "feminine singular: una"
+          }
+        },
+        {
+          "l1": "I bought some books.",
+          "l2": "Compré unos libros.",
+          "hint": {
+            "en": "masculine plural: unos"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "un pregunta",
+        "correct": "una pregunta",
+        "why": {
+          "en": "Using 'un' with feminine nouns. 'Un pregunta' is wrong; it must be 'una pregunta'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which indefinite article goes with 'mesa' (table, fem.)?"
+        },
+        "solution": "una",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "indefinite_articles",
+        "una_unos"
+      ]
+    },
+    {
+      "id": "gr_a1_es_dec_004",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 40,
+      "title": {
+        "en": "Plural formation"
+      },
+      "summary": {
+        "en": "How Spanish nouns and adjectives form the plural."
+      },
+      "explanation": {
+        "en": "Nouns and adjectives ending in a vowel add -s (libro → libros, mesa → mesas). Those ending in a consonant add -es (ciudad → ciudades, profesor → profesores). Nouns ending in -z change z to c before -es (lápiz → lápices). Words ending in -ión lose the accent in the plural (canción → canciones).\n\nPlural formation patterns:\n- Vowel (-a, -o, -e) → add -s → libro → libros\n- Consonant → add -es → ciudad → ciudades\n- -z → z → c + -es → lápiz → lápices\n- -ión → drop accent + -es → canción → canciones"
+      },
+      "contrast": {
+        "en": "English adds -s or -es; Spanish adds -s after a vowel and -es after a consonant."
+      },
+      "examples": [
+        {
+          "l1": "The books are new.",
+          "l2": "Los libros son nuevos.",
+          "hint": {
+            "en": "libro → libros (+s)"
+          }
+        },
+        {
+          "l1": "The cities are big.",
+          "l2": "Las ciudades son grandes.",
+          "hint": {
+            "en": "ciudad → ciudades (+es)"
+          }
+        },
+        {
+          "l1": "The songs are beautiful.",
+          "l2": "Las canciones son bonitas.",
+          "hint": {
+            "en": "canción → canciones (no accent)"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "ciudads",
+        "correct": "ciudades",
+        "why": {
+          "en": "Adding -s to consonant-ending nouns: 'ciudads' is wrong; it must be 'ciudades'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the plural of 'profesor'?"
+        },
+        "solution": "profesores",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "plural_formation"
+      ]
+    },
+    {
+      "id": "gr_a1_es_dec_005",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 10,
+      "title": {
+        "en": "Personal 'a'"
+      },
+      "summary": {
+        "en": "Spanish uses 'a' before a specific person as direct object."
+      },
+      "explanation": {
+        "en": "This is a major contrast with English. When the direct object of a verb is a specific person (or a pet), Spanish requires the preposition 'a' before it: 'Veo a Juan' (I see Juan), 'Veo al hombre' (I see the man). The 'a' has no English equivalent — it is a grammatical marker, not a preposition of direction. With things, no 'a' is used: 'Veo el libro' (I see the book).\n\nPersonal 'a' with people vs. no 'a' with things:\n- Specific person → Veo a Juan. → I see Juan.\n- Specific person (with article) → Veo al hombre. → I see the man.\n- Pet → Veo a mi perro. → I see my dog.\n- Thing → Veo el libro. → I see the book.\n- Indefinite person → Busco a un médico. → I am looking for a doctor."
+      },
+      "contrast": {
+        "en": "English has no marker before a person object; Spanish adds the personal a."
+      },
+      "examples": [
+        {
+          "l1": "I see Juan.",
+          "l2": "Veo a Juan.",
+          "hint": {
+            "en": "personal a before a person"
+          }
+        },
+        {
+          "l1": "I see the man.",
+          "l2": "Veo al hombre.",
+          "hint": {
+            "en": "a + el → al"
+          }
+        },
+        {
+          "l1": "I see the book.",
+          "l2": "Veo el libro.",
+          "hint": {
+            "en": "no personal a with things"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Veo Juan.",
+        "correct": "Veo a Juan.",
+        "why": {
+          "en": "Omitting the personal a: 'Veo Juan' is wrong; it must be 'Veo a Juan'. This is one of the most common English-speaker errors."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Busco ___ María.' (I am looking for Maria)"
+        },
+        "solution": "a",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions",
+        "personal"
+      ]
+    },
+    {
+      "id": "gr_a1_es_dec_006",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 10,
+      "title": {
+        "en": "Subject pronouns: tú vs usted, and dropping pronouns"
+      },
+      "summary": {
+        "en": "Spanish has formal and informal 'you', and normally drops subject pronouns."
+      },
+      "explanation": {
+        "en": "Spanish has two 'you' forms: tú (informal, friends/family) and usted (formal, strangers/respect). In Spain, vosotros is the informal plural 'you all', and ustedes is the formal/plural. Because verb endings show the person, subject pronouns are normally omitted: 'Hablo' = 'I speak'. They are used for emphasis or contrast: 'Yo hablo, tú escuchas'.\n\nSubject pronouns:\n- 1st → yo (I) → nosotros/as (we)\n- 2nd informal → tú (you) → vosotros/as (you all, Spain)\n- 2nd formal → usted (you) → ustedes (you all)\n- 3rd → él/ella (he/she) → ellos/ellas (they)"
+      },
+      "contrast": {
+        "en": "English always names the subject; Spanish drops it and separates tú (informal) from usted (formal)."
+      },
+      "examples": [
+        {
+          "l1": "I am a student.",
+          "l2": "Soy estudiante.",
+          "hint": {
+            "en": "no pronoun: soy = I am"
+          }
+        },
+        {
+          "l1": "Are you (formal) ready?",
+          "l2": "¿Está usted listo?",
+          "hint": {
+            "en": "usted takes 3sg verb"
+          }
+        },
+        {
+          "l1": "I speak, you listen.",
+          "l2": "Yo hablo, tú escuchas.",
+          "hint": {
+            "en": "pronouns added for contrast"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "¿Tú estás cansado? (to a stranger)",
+        "correct": "¿Usted está cansado? (to a stranger)",
+        "why": {
+          "en": "Using 'tú' with strangers or older people. Use 'usted' in formal contexts. Also, do not add 'yo' to every sentence — it sounds unnatural."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you formally ask 'Are you (formal) tired?'"
+        },
+        "solution": "¿Está usted cansado?",
+        "accepted": [
+          "¿Usted está cansado?"
+        ]
+      },
+      "tags": [
+        "pronouns",
+        "subject_pronouns",
+        "usted_dropping"
+      ]
+    },
+    {
+      "id": "gr_a1_es_dec_007",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 20,
+      "title": {
+        "en": "Direct object pronouns"
+      },
+      "summary": {
+        "en": "Short pronouns (lo, la, los, las, me, te, nos) replace direct objects."
+      },
+      "explanation": {
+        "en": "Direct object pronouns replace the direct object (the thing or person receiving the action): me (me), te (you), lo/la (him/her/it), nos (us), os (you all), los/las (them). They go before the conjugated verb: 'Lo veo' (I see him). In a verb + infinitive construction, they can attach to the infinitive: 'Quiero verlo' or 'Lo quiero ver'.\n\nDirect object pronouns:\n- 1st → me → nos\n- 2nd informal → te → os\n- 3rd masculine → lo → los\n- 3rd feminine → la → las\n- 2nd formal → lo/la (usted) → los/las (ustedes)"
+      },
+      "contrast": {
+        "en": "English object pronouns follow the verb; Spanish lo, la, me, te stand before it."
+      },
+      "examples": [
+        {
+          "l1": "I see him.",
+          "l2": "Lo veo.",
+          "hint": {
+            "en": "lo = him, before the verb"
+          }
+        },
+        {
+          "l1": "I see her.",
+          "l2": "La veo.",
+          "hint": {
+            "en": "la = her"
+          }
+        },
+        {
+          "l1": "I want to see it.",
+          "l2": "Quiero verlo.",
+          "hint": {
+            "en": "attached to the infinitive: ver + lo"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Veo lo.",
+        "correct": "Lo veo.",
+        "why": {
+          "en": "Putting the pronoun after the conjugated verb as in English: 'Veo lo' is wrong; it must be 'Lo veo'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Translate: 'I see them (fem.).'"
+        },
+        "solution": "Las veo.",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "direct_object"
+      ]
+    },
+    {
+      "id": "gr_a1_es_dec_008",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 30,
+      "title": {
+        "en": "Indirect object pronouns"
+      },
+      "summary": {
+        "en": "Short pronouns (me, te, le, nos, os, les) replace indirect objects."
+      },
+      "explanation": {
+        "en": "Indirect object pronouns replace the indirect object (the person receiving something): me (to me), te (to you), le (to him/her/you formal), nos (to us), os (to you all), les (to them/you all formal). They go before the conjugated verb: 'Le doy el libro' (I give him the book). Note that 'le' can mean 'to him', 'to her', or 'to you (formal)' — context decides.\n\nIndirect object pronouns:\n- 1st → me → nos\n- 2nd informal → te → os\n- 3rd → le → les\n- 2nd formal → le (usted) → les (ustedes)"
+      },
+      "contrast": {
+        "en": "English 'him/her' covers both cases; Spanish separates le (indirect) from lo/la (direct)."
+      },
+      "examples": [
+        {
+          "l1": "I give him the book.",
+          "l2": "Le doy el libro.",
+          "hint": {
+            "en": "le = to him, before the verb"
+          }
+        },
+        {
+          "l1": "Can you help me?",
+          "l2": "¿Puedes ayudarme?",
+          "hint": {
+            "en": "me = to me, attached to infinitive"
+          }
+        },
+        {
+          "l1": "The teacher gives us homework.",
+          "l2": "El profesor nos da tarea.",
+          "hint": {
+            "en": "nos = to us"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Le veo. (meaning: I see him)",
+        "correct": "Lo veo. (meaning: I see him)",
+        "why": {
+          "en": "Confusing 'le' (indirect, to him/her) with 'lo/la' (direct, him/her). 'Le veo' is wrong for 'I see him'; use 'Lo veo'. 'Le doy' is correct for 'I give him'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Translate: 'I give her the book.'"
+        },
+        "solution": "Le doy el libro.",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "indirect_object"
+      ]
+    },
+    {
+      "id": "gr_a1_es_dec_009",
+      "level": "A1",
+      "category": "gustar_verbs",
+      "order": 10,
+      "title": {
+        "en": "Gustar and similar verbs"
+      },
+      "summary": {
+        "en": "Spanish expresses 'I like X' as 'X pleases me'."
+      },
+      "explanation": {
+        "en": "This is a major contrast with English. Spanish does not say 'I like coffee'; it says 'Coffee pleases me': 'Me gusta el café'. The thing liked is the grammatical subject, and the person is an indirect object pronoun (me, te, le, nos, os, les). If the thing liked is plural, the verb is plural: 'Me gustan los libros'. The same pattern applies to encantar (to love), interesar (to interest), molestar (to bother).\n\nGustar: indirect object + gusta/gustan:\n- me (I) → Me gusta el café. → Me gustan los libros.\n- te (you) → Te gusta el café. → Te gustan los libros.\n- le (he/she/you formal) → Le gusta el café. → Le gustan los libros.\n- nos (we) → Nos gusta el café. → Nos gustan los libros.\n- os (you all) → Os gusta el café. → Os gustan los libros.\n- les (they/you all formal) → Les gusta el café. → Les gustan los libros."
+      },
+      "contrast": {
+        "en": "English says 'I like X'; Spanish says 'X pleases me' and the verb agrees with X."
+      },
+      "examples": [
+        {
+          "l1": "I like coffee.",
+          "l2": "Me gusta el café.",
+          "hint": {
+            "en": "singular thing → gusta"
+          }
+        },
+        {
+          "l1": "I like books.",
+          "l2": "Me gustan los libros.",
+          "hint": {
+            "en": "plural thing → gustan"
+          }
+        },
+        {
+          "l1": "I like to read.",
+          "l2": "Me gusta leer.",
+          "hint": {
+            "en": "infinitive → gusta (singular)"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Me gusta los libros.",
+        "correct": "Me gustan los libros.",
+        "why": {
+          "en": "Saying 'Yo gusto café' or 'Me gusta los libros'. The correct patterns are 'Me gusta el café' (singular) and 'Me gustan los libros' (plural)."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Me ___ los perros.' (I like dogs)"
+        },
+        "solution": "gustan",
+        "accepted": []
+      },
+      "tags": [
+        "gustar_verbs",
+        "gustar_similar",
+        "verbs"
+      ]
+    },
+    {
+      "id": "gr_a1_es_dec_010",
+      "level": "A1",
+      "category": "adjectives_adverbs",
+      "order": 10,
+      "title": {
+        "en": "Adjective agreement and position"
+      },
+      "summary": {
+        "en": "Spanish adjectives agree with the noun in gender and number, and usually follow it."
+      },
+      "explanation": {
+        "en": "Spanish adjectives change their ending to match the noun in gender and number: alto → alta → altos → altas. Most adjectives end in -o (masculine) / -a (feminine), and add -s for plural. Adjectives usually come after the noun: 'un libro interesante' (an interesting book). A few common adjectives (bueno, malo, grande, pequeño) can come before the noun with a slightly different meaning.\n\nAdjective agreement: alto (tall):\n- Masculine → alto → altos\n- Feminine → alta → altas"
+      },
+      "contrast": {
+        "en": "English adjectives never change and come first; Spanish agrees with the noun and usually follows it."
+      },
+      "examples": [
+        {
+          "l1": "The tall man.",
+          "l2": "El hombre alto.",
+          "hint": {
+            "en": "masculine singular: alto"
+          }
+        },
+        {
+          "l1": "The tall woman.",
+          "l2": "La mujer alta.",
+          "hint": {
+            "en": "feminine singular: alta"
+          }
+        },
+        {
+          "l1": "The tall women.",
+          "l2": "Las mujeres altas.",
+          "hint": {
+            "en": "feminine plural: altas"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "la mujer alto",
+        "correct": "la mujer alta",
+        "why": {
+          "en": "Using the masculine adjective with a feminine noun: 'la mujer alto' is wrong; it must be 'la mujer alta'. Also, do not put adjectives before the noun by default — Spanish normally places them after."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What form of 'alto' goes with 'las casas'?"
+        },
+        "solution": "altas",
+        "accepted": []
+      },
+      "tags": [
+        "adjectives_adverbs",
+        "adjective_agreement",
+        "position"
+      ]
+    },
+    {
+      "id": "gr_a1_es_prp_001",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 20,
+      "title": {
+        "en": "Common prepositions: a, de, en, con, sin"
+      },
+      "summary": {
+        "en": "Five high-frequency Spanish prepositions and their basic uses."
+      },
+      "explanation": {
+        "en": "The most common Spanish prepositions are: a (to), de (from/of), en (in/on/at), con (with), sin (without). Unlike German, Spanish prepositions do not govern different cases — nouns after prepositions simply keep their normal form. The main challenge is choosing the right preposition, not the case.\n\nCommon prepositions:\n- a → to → Voy a la escuela.\n- de → from / of → Soy de España.\n- en → in / on / at → Estoy en casa.\n- con → with → Voy con mi amigo.\n- sin → without → Café sin azúcar."
+      },
+      "contrast": {
+        "en": "English 'to' marks direction; Spanish separates a (to) from en (in)."
+      },
+      "examples": [
+        {
+          "l1": "I go to school.",
+          "l2": "Voy a la escuela.",
+          "hint": {
+            "en": "a = to"
+          }
+        },
+        {
+          "l1": "I am from Spain.",
+          "l2": "Soy de España.",
+          "hint": {
+            "en": "de = from"
+          }
+        },
+        {
+          "l1": "The book is on the table.",
+          "l2": "El libro está en la mesa.",
+          "hint": {
+            "en": "en = on/in/at"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Voy en la escuela. (meaning: I go to school)",
+        "correct": "Voy a la escuela. (meaning: I go to school)",
+        "why": {
+          "en": "Using 'en' for 'to' (direction). 'Voy en la escuela' means 'I go in the school' (inside); 'Voy a la escuela' means 'I go to school'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Vengo ___ Madrid.' (from)"
+        },
+        "solution": "de",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions",
+        "prepositions_con",
+        "sin"
+      ]
+    },
+    {
+      "id": "gr_a1_es_prp_002",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 30,
+      "title": {
+        "en": "Por vs para"
+      },
+      "summary": {
+        "en": "Two Spanish prepositions that both translate as 'for', with different meanings."
+      },
+      "explanation": {
+        "en": "English 'for' maps to two different Spanish prepositions. Para is used for purpose, destination, recipient, and deadline ('for the exam', 'for you', 'for tomorrow'). Por is used for cause, reason, exchange, duration, and movement through ('because of', 'for two hours', 'through the park'). This is a major contrast with English.\n\nPor vs para:\n- Purpose / goal → — → Estudio para aprender.\n- Recipient → — → Este regalo es para ti.\n- Deadline → — → Es para mañana.\n- Cause / reason → Gracias por tu ayuda. → —\n- Exchange / price → Pagué 10 euros por el libro. → —\n- Duration → Estudié por dos horas. → —\n- Movement through → Pasé por el parque. → —"
+      },
+      "contrast": {
+        "en": "English 'for' is one word; Spanish splits it into por (cause) and para (purpose, recipient)."
+      },
+      "examples": [
+        {
+          "l1": "This gift is for you.",
+          "l2": "Este regalo es para ti.",
+          "hint": {
+            "en": "recipient → para"
+          }
+        },
+        {
+          "l1": "I study for the exam.",
+          "l2": "Estudio para el examen.",
+          "hint": {
+            "en": "purpose → para"
+          }
+        },
+        {
+          "l1": "Thank you for your help.",
+          "l2": "Gracias por tu ayuda.",
+          "hint": {
+            "en": "cause → por"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Este regalo es para ti. (meaning: because of you)",
+        "correct": "Este regalo es por ti. (meaning: because of you)",
+        "why": {
+          "en": "Using 'por' for recipients or purposes. 'Este regalo es por ti' means 'This gift is because of you' (cause), not 'for you'. Use 'para ti' for the recipient."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Estudio ___ ser médico.' (purpose)"
+        },
+        "solution": "para",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions",
+        "por_para"
+      ]
+    },
+    {
+      "id": "gr_a1_es_prp_003",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 40,
+      "title": {
+        "en": "Contractions: al and del"
+      },
+      "summary": {
+        "en": "Spanish obligatorily contracts a + el → al and de + el → del."
+      },
+      "explanation": {
+        "en": "When the prepositions a (to) or de (from/of) are followed by the masculine singular definite article el, they must contract: a + el = al, de + el = del. This is obligatory in all registers. No contraction occurs with la, los, las, or with the pronoun él (he): a él (to him) stays separate.\n\nContractions al and del:\n- a + el → al → Voy al mercado.\n- de + el → del → Soy del norte.\n- a + la → a la (no contraction) → Voy a la escuela.\n- a + él (pronoun) → a él (no contraction) → Voy a él."
+      },
+      "contrast": {
+        "en": "English keeps 'to the' as two words; Spanish obligatorily fuses a + el → al and de + el → del."
+      },
+      "examples": [
+        {
+          "l1": "I go to the market.",
+          "l2": "Voy al mercado.",
+          "hint": {
+            "en": "a + el → al"
+          }
+        },
+        {
+          "l1": "I am from the north.",
+          "l2": "Soy del norte.",
+          "hint": {
+            "en": "de + el → del"
+          }
+        },
+        {
+          "l1": "I go to the school.",
+          "l2": "Voy a la escuela.",
+          "hint": {
+            "en": "a + la: no contraction"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Voy a el mercado.",
+        "correct": "Voy al mercado.",
+        "why": {
+          "en": "Writing 'a el' or 'de el'. The contraction is obligatory: 'Voy al mercado', not 'Voy a el mercado'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Contract: 'Vengo de el trabajo' → ?"
+        },
+        "solution": "Vengo del trabajo.",
+        "accepted": [
+          "del trabajo"
+        ]
+      },
+      "tags": [
+        "prepositions",
+        "contractions_del"
+      ]
+    },
+    {
+      "id": "gr_a1_es_syn_001",
+      "level": "A1",
+      "category": "sentence_structure",
+      "order": 20,
+      "title": {
+        "en": "Basic word order: SVO and subject dropping"
+      },
+      "summary": {
+        "en": "Spanish is an SVO language, but subject pronouns are usually omitted."
+      },
+      "explanation": {
+        "en": "The neutral Spanish word order is Subject–Verb–Object (SVO), like English. However, because verb endings show the person, subject pronouns are normally dropped. Word order is also more flexible than English for emphasis and topic: an object can be fronted, often with a redundant pronoun. For A1, use SVO and drop the subject pronoun unless you need emphasis.\n\nNeutral SVO vs. emphatic order:\n- SVO (neutral) → María lee el libro. → neutral statement\n- Dropped subject → Leo el libro. → I read the book\n- Emphatic subject → Yo leo el libro. → I read the book (not you)\n- Fronted object → El libro lo leo yo. → The book, I read it"
+      },
+      "contrast": {
+        "en": "English repeats the subject pronoun; Spanish drops it in neutral statements."
+      },
+      "examples": [
+        {
+          "l1": "I read the book.",
+          "l2": "Leo el libro.",
+          "hint": {
+            "en": "no pronoun: leo = I read"
+          }
+        },
+        {
+          "l1": "Maria reads the book.",
+          "l2": "María lee el libro.",
+          "hint": {
+            "en": "SVO with explicit subject"
+          }
+        },
+        {
+          "l1": "I read the book (not you).",
+          "l2": "Yo leo el libro.",
+          "hint": {
+            "en": "pronoun added for emphasis"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Yo leo, yo como, yo hablo.",
+        "correct": "Leo, como, hablo.",
+        "why": {
+          "en": "Adding 'yo' to every sentence. Spanish sounds unnatural with repeated subject pronouns: 'Yo leo, yo como, yo hablo' should be 'Leo, como, hablo'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Make 'Yo hablo español' sound neutral."
+        },
+        "solution": "Hablo español.",
+        "accepted": []
+      },
+      "tags": [
+        "sentence_structure",
+        "word_order",
+        "svo_subject"
+      ]
+    },
+    {
+      "id": "gr_a1_es_syn_002",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 10,
+      "title": {
+        "en": "Yes/no questions: no inversion, rising intonation"
+      },
+      "summary": {
+        "en": "Spanish forms yes/no questions by intonation alone, without inversion or 'do'."
+      },
+      "explanation": {
+        "en": "To form a yes/no question in Spanish, keep the statement word order and raise your intonation at the end. In writing, use inverted question marks: ¿...? There is no auxiliary 'do' and no subject-verb inversion as in English. This is a major contrast: 'You speak Spanish' and 'Do you speak Spanish?' have the same word order in Spanish.\n\nStatement vs. yes/no question:\n- Statement → Hablas español. → You speak Spanish.\n- Question → ¿Hablas español? → Do you speak Spanish?\n- Statement → Tienes tiempo. → You have time.\n- Question → ¿Tienes tiempo? → Do you have time?"
+      },
+      "contrast": {
+        "en": "English needs do-support or inversion; Spanish only changes the intonation and adds ¿...?."
+      },
+      "examples": [
+        {
+          "l1": "Do you speak Spanish?",
+          "l2": "¿Hablas español?",
+          "hint": {
+            "en": "same word order, rising intonation"
+          }
+        },
+        {
+          "l1": "Do you have time?",
+          "l2": "¿Tienes tiempo?",
+          "hint": {
+            "en": "no 'do' auxiliary"
+          }
+        },
+        {
+          "l1": "Are you tired?",
+          "l2": "¿Estás cansado?",
+          "hint": {
+            "en": "no inversion"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "¿Do hablas español?",
+        "correct": "¿Hablas español?",
+        "why": {
+          "en": "Adding a 'do' auxiliary or inverting subject and verb. Spanish does neither: '¿Hablas español?' is enough."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Turn 'Tienes un perro.' into a yes/no question."
+        },
+        "solution": "¿Tienes un perro?",
+        "accepted": []
+      },
+      "tags": [
+        "questions_negation",
+        "yes_questions",
+        "inversion_rising"
+      ]
+    },
+    {
+      "id": "gr_a1_es_syn_003",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 20,
+      "title": {
+        "en": "Wh-questions"
+      },
+      "summary": {
+        "en": "Spanish question words come first, followed by the verb."
+      },
+      "explanation": {
+        "en": "Wh-questions begin with a question word: qué (what), quién (who), dónde (where), cuándo (when), cómo (how), por qué (why), cuánto (how much). The question word comes first, then the verb, with the subject usually omitted or at the end. All question words carry a written accent: qué, quién, dónde, cuándo, cómo, por qué, cuánto.\n\nCommon question words:\n- qué → what → ¿Qué haces?\n- quién → who → ¿Quién es?\n- dónde → where → ¿Dónde vives?\n- cuándo → when → ¿Cuándo empieza?\n- cómo → how → ¿Cómo estás?\n- por qué → why → ¿Por qué lloras?\n- cuánto → how much → ¿Cuánto cuesta?"
+      },
+      "contrast": {
+        "en": "English W-words carry no accent; Spanish question words are written with an accent (qué, cómo, dónde)."
+      },
+      "examples": [
+        {
+          "l1": "What are you doing?",
+          "l2": "¿Qué haces?",
+          "hint": {
+            "en": "qué + verb + (dropped subject)"
+          }
+        },
+        {
+          "l1": "Where do you live?",
+          "l2": "¿Dónde vives?",
+          "hint": {
+            "en": "dónde + verb"
+          }
+        },
+        {
+          "l1": "When does the film start?",
+          "l2": "¿Cuándo empieza la película?",
+          "hint": {
+            "en": "cuándo + verb + subject"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Que haces?",
+        "correct": "¿Qué haces?",
+        "why": {
+          "en": "Omitting the written accent on question words. 'Que haces?' is a statement or relative clause; '¿Qué haces?' is the question. The accent marks the question."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Ask 'Why are you here?' in Spanish."
+        },
+        "solution": "¿Por qué estás aquí?",
+        "accepted": []
+      },
+      "tags": [
+        "questions_negation",
+        "questions"
+      ]
+    },
+    {
+      "id": "gr_a1_es_syn_004",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 30,
+      "title": {
+        "en": "Negation: no, nada, nadie, nunca"
+      },
+      "summary": {
+        "en": "Negate with 'no' before the verb; other negative words follow the verb."
+      },
+      "explanation": {
+        "en": "To negate a Spanish sentence, put 'no' directly before the verb: 'No hablo español'. Other negative words — nada (nothing), nadie (nobody), nunca (never), tampoco (neither) — can follow the verb, and 'no' is still required before the verb: 'No veo nada' (I see nothing). Unlike English, Spanish uses double negation: 'No veo a nadie' = 'I don't see anybody'.\n\nNegation patterns:\n- no + verb → No hablo español. → I don't speak Spanish.\n- no + verb + nada → No veo nada. → I see nothing.\n- no + verb + nadie → No veo a nadie. → I don't see anybody.\n- no + verb + nunca → No voy nunca. → I never go.\n- nunca + verb → Nunca voy. → I never go."
+      },
+      "contrast": {
+        "en": "English uses one negative word; Spanish keeps no before the verb and adds nada, nadie, nunca."
+      },
+      "examples": [
+        {
+          "l1": "I do not understand.",
+          "l2": "No entiendo.",
+          "hint": {
+            "en": "no + verb"
+          }
+        },
+        {
+          "l1": "I do not have time.",
+          "l2": "No tengo tiempo.",
+          "hint": {
+            "en": "no + tengo"
+          }
+        },
+        {
+          "l1": "I see nothing.",
+          "l2": "No veo nada.",
+          "hint": {
+            "en": "double negation: no + nada"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Veo nada.",
+        "correct": "No veo nada.",
+        "why": {
+          "en": "Using only one negative word as in English. 'Veo nada' is wrong; Spanish requires 'No veo nada' (double negation)."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Negate: 'Tengo tiempo.'"
+        },
+        "solution": "No tengo tiempo.",
+        "accepted": []
+      },
+      "tags": [
+        "questions_negation",
+        "negation_nada",
+        "nadie_nunca"
+      ]
+    },
+    {
+      "id": "gr_a1_es_syn_005",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 120,
+      "title": {
+        "en": "Subjunctive with que: wishes and emotions"
+      },
+      "summary": {
+        "en": "Use the subjunctive after 'que' when expressing wishes, hopes, or emotions."
+      },
+      "explanation": {
+        "en": "Spanish has a subjunctive mood, used in subordinate clauses after expressions of wish, hope, emotion, doubt, or necessity. The pattern is: main verb + que + subjunctive. For A1, the key triggers are querer que (to want someone to), esperar que (to hope that), and es importante que (it is important that). The subjunctive form of -ar verbs is -e (hables), and of -er/-ir verbs is -a (comas, vivas).\n\nPresent subjunctive: hablar, comer, vivir:\n- yo → hable → coma → viva\n- tú → hables → comas → vivas\n- él/ella/usted → hable → coma → viva\n- nosotros/as → hablemos → comamos → vivamos\n- vosotros/as → habléis → comáis → viváis\n- ellos/ellas/ustedes → hablen → coman → vivan"
+      },
+      "contrast": {
+        "en": "English uses the indicative after 'that'; Spanish switches to the subjunctive after wishes and emotions."
+      },
+      "examples": [
+        {
+          "l1": "I want you to come.",
+          "l2": "Quiero que vengas.",
+          "hint": {
+            "en": "querer que + subjunctive: vengas"
+          }
+        },
+        {
+          "l1": "I hope you are well.",
+          "l2": "Espero que estés bien.",
+          "hint": {
+            "en": "esperar que + subjunctive: estés"
+          }
+        },
+        {
+          "l1": "It is important that you study.",
+          "l2": "Es importante que estudies.",
+          "hint": {
+            "en": "es importante que + subjunctive: estudies"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Quiero que vienes.",
+        "correct": "Quiero que vengas.",
+        "why": {
+          "en": "Using the indicative after 'que' with wishes: 'Quiero que vienes' is wrong; it must be 'Quiero que vengas' (subjunctive)."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Quiero que ___ (tú, venir).'"
+        },
+        "solution": "vengas",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "subjunctive_que",
+        "wishes_emotions"
+      ]
+    },
+    {
+      "id": "gr_a1_es_syn_006",
+      "level": "A1",
+      "category": "ser_estar_hay",
+      "order": 40,
+      "title": {
+        "en": "Hay (there is/are) and tener que + infinitive"
+      },
+      "summary": {
+        "en": "Two high-frequency A1 structures: hay for existence, tener que for obligation."
+      },
+      "explanation": {
+        "en": "hay is the invariable form of haber meaning 'there is / there are' (both singular and plural). It does not change for number: 'Hay un libro' (there is a book), 'Hay tres libros' (there are three books). For obligation, Spanish uses tener que + infinitive: 'Tengo que estudiar' (I have to study). This is the main A1 way to express 'must'.\n\nHay and tener que + infinitive:\n- hay + singular → Hay un libro en la mesa. → There is a book on the table.\n- hay + plural → Hay tres libros en la mesa. → There are three books on the table.\n- hay + question → ¿Hay un baño aquí? → Is there a bathroom here?\n- tengo que + inf. → Tengo que estudiar. → I have to study.\n- tienes que + inf. → Tienes que comer. → You have to eat."
+      },
+      "contrast": {
+        "en": "English 'there is/are' agrees in number; Spanish hay is invariable."
+      },
+      "examples": [
+        {
+          "l1": "There is a book on the table.",
+          "l2": "Hay un libro en la mesa.",
+          "hint": {
+            "en": "hay = there is/are"
+          }
+        },
+        {
+          "l1": "There are many people here.",
+          "l2": "Hay mucha gente aquí.",
+          "hint": {
+            "en": "hay does not change for plural"
+          }
+        },
+        {
+          "l1": "I have to study.",
+          "l2": "Tengo que estudiar.",
+          "hint": {
+            "en": "tener que + infinitive"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Hayn libros.",
+        "correct": "Hay libros.",
+        "why": {
+          "en": "Using 'hay' with a plural verb form. 'Hayn libros' does not exist; 'hay' is invariable: 'Hay libros'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Translate: 'There are two cats in the house.'"
+        },
+        "solution": "Hay dos gatos en la casa.",
+        "accepted": []
+      },
+      "tags": [
+        "ser_estar_hay",
+        "hay_there",
+        "tener_que"
+      ]
+    }
+  ]
+}

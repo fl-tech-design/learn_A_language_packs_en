@@ -1,0 +1,2240 @@
+{
+  "schema_version": "2.0.0",
+  "content_version": "0.1.0",
+  "generated": "2026-12-18",
+  "framework": "CEFR",
+  "direction": {
+    "l1": "en",
+    "l2": "fr"
+  },
+  "ui_languages": [
+    "en"
+  ],
+  "l1_variant": "en-GB",
+  "l2_variant": "fr-FR",
+  "content_status": "draft",
+  "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "sources": [
+      "CEFR A1 descriptors",
+      "DELF A1",
+      "telc Français A1"
+    ]
+  },
+  "field_docs": {
+    "id": "stable, unique, never reuse. Recommendation: L2 prefix, e.g. gr_a1_de_vrb_001 (progress key)",
+    "level": "CEFR level, e.g. A1",
+    "category": "ID of a category from categories",
+    "order": "sort order within the category, in steps of 10",
+    "title": "UI title, keyed by ui_languages",
+    "summary": "one sentence for the list view, keyed by ui_languages",
+    "explanation": "detailed explanation, keyed by ui_languages",
+    "contrast": "core difference L1 - L2, keyed by ui_languages",
+    "examples": "list of {l1, l2, hint?}; hint keyed by ui_languages",
+    "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+    "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+    "prerequisites": "optional, IDs of blocks that should be read first",
+    "exam_focus": "optional, exam hint, keyed by ui_languages",
+    "tags": "free keywords for filter/search"
+  },
+  "levels": [
+    "A1"
+  ],
+  "levels_info": [
+    {
+      "level": "A1",
+      "title": {
+        "en": "Beginner"
+      },
+      "can_do": {
+        "en": "Understand and build simple sentences about yourself and everyday life."
+      },
+      "exams": [
+        "DELF A1",
+        "telc Français A1"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "sentence_structure",
+      "order": 1,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Sentence structure and word order"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "questions_negation",
+      "order": 2,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Questions and negation"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "verbs_tenses",
+      "order": 3,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Verbs and tenses"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "nouns_articles",
+      "order": 4,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Nouns and articles"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "determiners_quantifiers",
+      "order": 5,
+      "scope": "shared",
+      "parent": "nouns_articles",
+      "title": {
+        "en": "Determiners and quantifiers"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "pronouns",
+      "order": 6,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Pronouns"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "adjectives_adverbs",
+      "order": 7,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Adjectives, adverbs, comparison"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "prepositions",
+      "order": 8,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Prepositions"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "etre_avoir",
+      "order": 9,
+      "scope": "fr",
+      "parent": "verbs_tenses",
+      "title": {
+        "en": "être, avoir, aller, il y a"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "modal_verbs",
+      "order": 10,
+      "scope": "fr",
+      "parent": "verbs_tenses",
+      "title": {
+        "en": "pouvoir, vouloir, devoir (modal verbs)"
+      },
+      "levels": [
+        "A1"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "gr_a1_fr_vrb_001",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 10,
+      "title": {
+        "en": "Subject pronouns are obligatory"
+      },
+      "summary": {
+        "en": "French never drops the subject pronoun, and uses an empty il where English uses it or there."
+      },
+      "explanation": {
+        "en": "English already needs a subject in most sentences, but casual English can say 'Raining again'. French cannot: because most verb endings sound identical, only the pronoun tells you who acts. French also uses il as an empty subject: il pleut (it is raining), il y a (there is / there are), il faut (it is necessary). Learn il y a and il faut as fixed chunks; their il does not refer to anything.\n\nSubject pronouns:\n- 1st → je (I) → nous (we)\n- 2nd informal → tu (you) → vous (you)\n- 3rd → il / elle / on (he / she / one, we) → ils / elles (they)\n- 2nd polite → vous (you) → vous (you)"
+      },
+      "contrast": {
+        "en": "English drops the subject in 'it is raining'; French always needs a subject pronoun (il pleut)."
+      },
+      "examples": [
+        {
+          "l1": "It is raining today.",
+          "l2": "Il pleut aujourd'hui.",
+          "hint": {
+            "en": "empty subject il"
+          }
+        },
+        {
+          "l1": "There is a problem.",
+          "l2": "Il y a un problème.",
+          "hint": {
+            "en": "il y a = there is / there are"
+          }
+        },
+        {
+          "l1": "We must leave.",
+          "l2": "Il faut partir.",
+          "hint": {
+            "en": "il faut + infinitive"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Pleut.",
+        "correct": "Il pleut.",
+        "why": {
+          "en": "Dropping the subject because it feels empty: 'Pleut' or 'Y a un problème' is not written French."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say 'There are two cafés here'?"
+        },
+        "solution": "Il y a deux cafés ici.",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "subject_pronouns",
+        "obligatory"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_vrb_002",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 20,
+      "title": {
+        "en": "tu or vous: two words for you"
+      },
+      "summary": {
+        "en": "English you splits into tu (one person, informal) and vous (plural, or one person politely)."
+      },
+      "explanation": {
+        "en": "Use tu with friends, family and children; use vous with strangers, officials and customers, and always when speaking to more than one person, even close friends. With adults you do not know, vous is the safe default. For we, spoken French normally uses on with a third-person singular verb (on va), while nous allons sounds formal or written.\n\ntu, vous, on, nous:\n- tu → one person, informal → Tu parles français.\n- vous → polite singular, or any plural → Vous parlez français.\n- on → we in speech, 3rd singular verb → On parle français.\n- nous → we in formal or written style → Nous parlons français."
+      },
+      "contrast": {
+        "en": "English you is one word; French splits it into tu (informal singular) and vous (plural or polite)."
+      },
+      "examples": [
+        {
+          "l1": "You speak English, don't you? (to a friend)",
+          "l2": "Tu parles anglais ?",
+          "hint": {
+            "en": "tu + -es"
+          }
+        },
+        {
+          "l1": "Do you speak English, madam?",
+          "l2": "Vous parlez anglais, madame ?",
+          "hint": {
+            "en": "polite vous + -ez"
+          }
+        },
+        {
+          "l1": "We are going to the cinema.",
+          "l2": "On va au cinéma.",
+          "hint": {
+            "en": "on va, not on allons"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "tu (to a shop assistant)",
+        "correct": "vous (to a shop assistant)",
+        "why": {
+          "en": "Using tu with a shop assistant or a police officer because English has only one you, or writing 'on allons'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which form do you use when speaking to two friends?"
+        },
+        "solution": "vous",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "vous_two",
+        "words_you"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_vrb_003",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 10,
+      "title": {
+        "en": "Present tense: regular -er verbs"
+      },
+      "summary": {
+        "en": "Remove -er from the infinitive and add -e, -es, -e, -ons, -ez, -ent."
+      },
+      "explanation": {
+        "en": "English keeps almost the same form (I speak, you speak, we speak) and only adds -s for he speaks. French writes six endings, but in the -er group parle, parles, parle and parlent all sound identical; only parlons and parlez sound different. One French present tense covers both English forms: je parle means I speak and I am speaking.\n\nPresent tense of parler (to speak):\n- je → parle\n- tu → parles\n- il/elle/on → parle\n- nous → parlons\n- vous → parlez\n- ils/elles → parlent"
+      },
+      "contrast": {
+        "en": "English has a continuous -ing form; French -er verbs only take -e, -es, -e, -ons, -ez, -ent."
+      },
+      "examples": [
+        {
+          "l1": "I speak French a little.",
+          "l2": "Je parle un peu français.",
+          "hint": {
+            "en": "parler: je parle"
+          }
+        },
+        {
+          "l1": "They work in Geneva.",
+          "l2": "Ils travaillent à Genève.",
+          "hint": {
+            "en": "-ent is silent"
+          }
+        },
+        {
+          "l1": "We are looking for a hotel.",
+          "l2": "Nous cherchons un hôtel.",
+          "hint": {
+            "en": "chercher includes for"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "je suis parlant",
+        "correct": "je parle",
+        "why": {
+          "en": "Building a continuous form: I am speaking is je parle, never 'je suis parlant'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the nous form of chercher?"
+        },
+        "solution": "nous cherchons",
+        "accepted": [
+          "cherchons"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "present_tense",
+        "regular_verbs"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_vrb_004",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 20,
+      "title": {
+        "en": "Present tense: -ir and -re verbs"
+      },
+      "summary": {
+        "en": "finir-type verbs add -is, -is, -it, -issons, -issez, -issent; vendre-type verbs add -s, -s, nothing, -ons, -ez, -ent."
+      },
+      "explanation": {
+        "en": "The regular -ir group is recognisable by the -iss- in the plural: nous finissons. Not every -ir verb belongs to it: partir, sortir and dormir give je pars, nous partons. The -re group (vendre, attendre, répondre, perdre) leaves the stem bare in the third person singular: il vend, il attend. Learn each new verb with its nous form, because that form shows the pattern.\n\nPresent tense of finir (to finish) and vendre (to sell):\n- je → finis → vends\n- tu → finis → vends\n- il/elle/on → finit → vend\n- nous → finissons → vendons\n- vous → finissez → vendez\n- ils/elles → finissent → vendent"
+      },
+      "contrast": {
+        "en": "English verbs have no -iss- infix; French finir-type verbs add -iss- in the plural (nous finissons)."
+      },
+      "examples": [
+        {
+          "l1": "I am finishing my coffee.",
+          "l2": "Je finis mon café.",
+          "hint": {
+            "en": "finir: je finis"
+          }
+        },
+        {
+          "l1": "We finish at six o'clock.",
+          "l2": "Nous finissons à six heures.",
+          "hint": {
+            "en": "-iss- marks regular -ir"
+          }
+        },
+        {
+          "l1": "She is waiting for the bus.",
+          "l2": "Elle attend le bus.",
+          "hint": {
+            "en": "attendre includes for"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "attendre pour le bus",
+        "correct": "attendre le bus",
+        "why": {
+          "en": "Adding for after attendre: 'attendre pour le bus' is wrong, the verb already contains it."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the il form of vendre?"
+        },
+        "solution": "il vend",
+        "accepted": [
+          "vend"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "present_tense",
+        "verbs"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_vrb_005",
+      "level": "A1",
+      "category": "etre_avoir",
+      "order": 10,
+      "title": {
+        "en": "Present tense: être and avoir"
+      },
+      "summary": {
+        "en": "The two irregular auxiliaries, and the reason age uses avoir rather than être."
+      },
+      "explanation": {
+        "en": "être (to be) and avoir (to have) are irregular, extremely frequent and also the auxiliaries of the past tense, so learn them first. Two contrasts with English matter: age uses avoir (j'ai vingt ans, literally I have twenty years), and states such as faim, soif, chaud, froid and peur also use avoir where English uses be plus adjective. Note the elision: je plus ai becomes j'ai.\n\nPresent tense of être (to be) and avoir (to have):\n- je → suis → ai (j'ai)\n- tu → es → as\n- il/elle/on → est → a\n- nous → sommes → avons\n- vous → êtes → avez\n- ils/elles → sont → ont"
+      },
+      "contrast": {
+        "en": "English says 'I am hungry'; French uses avoir (j'ai faim) and avoir for age too."
+      },
+      "examples": [
+        {
+          "l1": "I am twenty-five.",
+          "l2": "J'ai vingt-cinq ans.",
+          "hint": {
+            "en": "age with avoir"
+          }
+        },
+        {
+          "l1": "She is hungry.",
+          "l2": "Elle a faim.",
+          "hint": {
+            "en": "avoir faim"
+          }
+        },
+        {
+          "l1": "We are tired.",
+          "l2": "Nous sommes fatigués.",
+          "hint": {
+            "en": "être + agreeing adjective"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "je suis faim",
+        "correct": "j'ai faim",
+        "why": {
+          "en": "Translating I am hungry word for word as 'je suis faim', or writing 'je ai' instead of j'ai."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say 'He is thirty'?"
+        },
+        "solution": "Il a trente ans.",
+        "accepted": []
+      },
+      "tags": [
+        "etre_avoir",
+        "present_tense",
+        "être_avoir"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_vrb_006",
+      "level": "A1",
+      "category": "etre_avoir",
+      "order": 20,
+      "title": {
+        "en": "Present tense: aller and faire"
+      },
+      "summary": {
+        "en": "Two irregular high-frequency verbs, used for the near future and for weather."
+      },
+      "explanation": {
+        "en": "aller (to go) also builds the near future (je vais partir), and faire (to do, to make) appears in weather and daily-life expressions (il fait froid, faire les courses). Two forms trap English speakers: vous faites, not 'vous faisez', and ils vont, not 'ils allons'. aller is followed by à, which contracts with le and les: au cinéma, aux toilettes.\n\nPresent tense of aller (to go) and faire (to do/make):\n- je → vais → fais\n- tu → vas → fais\n- il/elle/on → va → fait\n- nous → allons → faisons\n- vous → allez → faites\n- ils/elles → vont → font"
+      },
+      "contrast": {
+        "en": "English 'it is cold' uses be; French says il fait froid with faire."
+      },
+      "examples": [
+        {
+          "l1": "I am going to the cinema.",
+          "l2": "Je vais au cinéma.",
+          "hint": {
+            "en": "à + le = au"
+          }
+        },
+        {
+          "l1": "What are you doing? (polite)",
+          "l2": "Qu'est-ce que vous faites ?",
+          "hint": {
+            "en": "vous faites is irregular"
+          }
+        },
+        {
+          "l1": "It is cold today.",
+          "l2": "Il fait froid aujourd'hui.",
+          "hint": {
+            "en": "weather with faire"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "il est froid",
+        "correct": "il fait froid",
+        "why": {
+          "en": "Saying 'il est froid' for it is cold; French uses il fait froid."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the vous form of faire?"
+        },
+        "solution": "vous faites",
+        "accepted": [
+          "faites"
+        ]
+      },
+      "tags": [
+        "etre_avoir",
+        "present_tense",
+        "aller_faire"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_vrb_007",
+      "level": "A1",
+      "category": "modal_verbs",
+      "order": 10,
+      "title": {
+        "en": "Modal verbs plus a bare infinitive"
+      },
+      "summary": {
+        "en": "vouloir, pouvoir, devoir and savoir are followed directly by an infinitive, with no preposition."
+      },
+      "explanation": {
+        "en": "Unlike Greek, French does have an infinitive, so the pattern is close to English can go or must work. The difference is that English to disappears: French inserts no preposition after these verbs. savoir means to know a fact or how to do something, while connaître means to be acquainted with a person or place; pouvoir covers both can and may.\n\nModal verbs in the present tense:\n- je → veux → peux → dois → sais\n- tu → veux → peux → dois → sais\n- il/elle/on → veut → peut → doit → sait\n- nous → voulons → pouvons → devons → savons\n- vous → voulez → pouvez → devez → savez\n- ils/elles → veulent → peuvent → doivent → savent"
+      },
+      "contrast": {
+        "en": "English 'want to leave' uses to; French modal verbs take the infinitive with no preposition."
+      },
+      "examples": [
+        {
+          "l1": "I must go now.",
+          "l2": "Je dois partir maintenant.",
+          "hint": {
+            "en": "devoir + infinitive"
+          }
+        },
+        {
+          "l1": "Can you help me?",
+          "l2": "Tu peux m'aider ?",
+          "hint": {
+            "en": "pronoun before the infinitive"
+          }
+        },
+        {
+          "l1": "I know how to swim.",
+          "l2": "Je sais nager.",
+          "hint": {
+            "en": "savoir + infinitive"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "je dois à partir",
+        "correct": "je dois partir",
+        "why": {
+          "en": "Inserting a preposition: 'je dois à partir' and 'je peux de partir' are both wrong."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say 'She wants to leave'?"
+        },
+        "solution": "Elle veut partir.",
+        "accepted": []
+      },
+      "tags": [
+        "modal_verbs",
+        "plus_bare"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_vrb_008",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 30,
+      "title": {
+        "en": "Near future: aller plus infinitive"
+      },
+      "summary": {
+        "en": "Conjugate aller in the present and add an infinitive to express a plan or intention."
+      },
+      "explanation": {
+        "en": "English has two futures, will and going to. French has a simple future tense (je mangerai) and this spoken-friendly aller future, which is the natural A1 choice for plans. In the negative, ne and pas surround aller: je ne vais pas sortir.\n\nNear future with aller:\n- je → vais → Je vais manger.\n- tu → vas → Tu vas partir.\n- il/elle/on → va → Elle va téléphoner.\n- nous → allons → Nous allons visiter Lyon.\n- vous → allez → Vous allez attendre.\n- ils/elles → vont → Ils vont partir."
+      },
+      "contrast": {
+        "en": "English forms the future with will; French uses the near future aller + infinitive."
+      },
+      "examples": [
+        {
+          "l1": "We are going to visit Lyon tomorrow.",
+          "l2": "Nous allons visiter Lyon demain.",
+          "hint": {
+            "en": "allons + infinitive"
+          }
+        },
+        {
+          "l1": "I am not going to buy it.",
+          "l2": "Je ne vais pas l'acheter.",
+          "hint": {
+            "en": "ne ... pas around vais"
+          }
+        },
+        {
+          "l1": "She is going to phone tonight.",
+          "l2": "Elle va téléphoner ce soir.",
+          "hint": {
+            "en": "va + infinitive"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "je veux manger. (meaning: I will eat)",
+        "correct": "je vais manger. (meaning: I will eat)",
+        "why": {
+          "en": "Using vouloir for the future: je veux manger means I want to eat, not I will eat."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say 'They are going to leave at noon'?"
+        },
+        "solution": "Ils vont partir à midi.",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "near_future",
+        "aller_plus"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_vrb_009",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 40,
+      "title": {
+        "en": "Passé composé with avoir"
+      },
+      "summary": {
+        "en": "The main past tense: present tense of avoir plus a past participle."
+      },
+      "explanation": {
+        "en": "English distinguishes I ate, I have eaten and I did eat; French uses one form for all completed past events. Regular participles are -er to -é (parlé), -ir to -i (fini), -re to -u (vendu); frequent irregular ones are fait, pris, vu, bu, eu, été. With avoir the participle does not agree with the subject: elle a mangé, ils ont mangé.\n\nPassé composé with avoir:\n- je → ai → J'ai mangé.\n- tu → as → Tu as fini.\n- il/elle/on → a → Il a vendu sa voiture.\n- nous → avons → Nous avons pris le train.\n- vous → avez → Vous avez vu le film.\n- ils/elles → ont → Elles ont bu un café."
+      },
+      "contrast": {
+        "en": "English past is one word; French passé composé is avoir + past participle."
+      },
+      "examples": [
+        {
+          "l1": "I ate a sandwich.",
+          "l2": "J'ai mangé un sandwich.",
+          "hint": {
+            "en": "regular participle: mangé"
+          }
+        },
+        {
+          "l1": "Did you see the film?",
+          "l2": "Tu as vu le film ?",
+          "hint": {
+            "en": "irregular participle: vu"
+          }
+        },
+        {
+          "l1": "She has finished her work.",
+          "l2": "Elle a fini son travail.",
+          "hint": {
+            "en": "one form for two English tenses"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "elle a mangée",
+        "correct": "elle a mangé",
+        "why": {
+          "en": "Making the participle agree with the subject after avoir: 'elle a mangée' is wrong."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the past participle of prendre?"
+        },
+        "solution": "pris",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "passé_composé",
+        "avoir"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_vrb_010",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 50,
+      "title": {
+        "en": "Passé composé with être"
+      },
+      "summary": {
+        "en": "Movement verbs and all reflexive verbs use être, and the participle then agrees with the subject."
+      },
+      "explanation": {
+        "en": "The common list is aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, retourner, passer, devenir. With être the participle behaves like an adjective: add -e for feminine and -s for plural. English has no such agreement, so this is a new habit; all reflexive verbs use être as well.\n\nPassé composé with être and agreement:\n- je (m./f.) → suis → Je suis allé / allée.\n- tu (m./f.) → es → Tu es parti / partie.\n- il → est → Il est arrivé.\n- elle → est → Elle est arrivée.\n- nous (m./f.) → sommes → Nous sommes arrivés / arrivées.\n- vous (m./f.) → êtes → Vous êtes resté / restée.\n- ils → sont → Ils sont partis.\n- elles → sont → Elles sont parties."
+      },
+      "contrast": {
+        "en": "English 'have gone' uses have; French movement and reflexive verbs use être and agree the participle."
+      },
+      "examples": [
+        {
+          "l1": "She went to Paris.",
+          "l2": "Elle est allée à Paris.",
+          "hint": {
+            "en": "être + allée (feminine)"
+          }
+        },
+        {
+          "l1": "We arrived at eight o'clock.",
+          "l2": "Nous sommes arrivés à huit heures.",
+          "hint": {
+            "en": "plural -s"
+          }
+        },
+        {
+          "l1": "I got up at seven. (male speaker)",
+          "l2": "Je me suis levé à sept heures.",
+          "hint": {
+            "en": "reflexive takes être"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "j'ai allé",
+        "correct": "je suis allé",
+        "why": {
+          "en": "Writing 'j'ai allé' or 'elle est allé': the auxiliary and the agreement must both be right."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which auxiliary does sortir take?"
+        },
+        "solution": "être",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "passé_composé",
+        "être"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_vrb_011",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 60,
+      "title": {
+        "en": "Reflexive verbs: se lever, s'appeler"
+      },
+      "summary": {
+        "en": "Many everyday verbs need a reflexive pronoun that matches the subject."
+      },
+      "explanation": {
+        "en": "English often uses a plain verb where French requires a reflexive one: my name is becomes je m'appelle, I get up becomes je me lève. The pronouns are me, te, se, nous, vous, se, shortened to m', t', s' before a vowel. Learn the verb together with se, because leaving the pronoun out breaks the meaning; in the passé composé all reflexives take être.\n\nPresent tense of se lever (to get up) and s'appeler (to be called):\n- je → me lève → m'appelle\n- tu → te lèves → t'appelles\n- il/elle/on → se lève → s'appelle\n- nous → nous levons → nous appelons\n- vous → vous levez → vous appelez\n- ils/elles → se lèvent → s'appellent"
+      },
+      "contrast": {
+        "en": "English 'I get up' has no reflexive pronoun; French needs je me lève."
+      },
+      "examples": [
+        {
+          "l1": "My name is Hanspeter.",
+          "l2": "Je m'appelle Hanspeter.",
+          "hint": {
+            "en": "literally I call myself"
+          }
+        },
+        {
+          "l1": "We get up at half past six.",
+          "l2": "Nous nous levons à six heures et demie.",
+          "hint": {
+            "en": "subject nous + reflexive nous"
+          }
+        },
+        {
+          "l1": "What is your name? (informal)",
+          "l2": "Comment tu t'appelles ?",
+          "hint": {
+            "en": "spoken question by intonation"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "je lève à sept heures",
+        "correct": "je me lève à sept heures",
+        "why": {
+          "en": "Dropping the reflexive pronoun: 'je lève à sept heures' is wrong, it must be je me lève."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Je ___ appelle Marie.'"
+        },
+        "solution": "m'",
+        "accepted": [
+          "me"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "reflexive_verbs",
+        "lever_appeler"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_vrb_012",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 70,
+      "title": {
+        "en": "Imparfait or passé composé"
+      },
+      "summary": {
+        "en": "The imparfait describes background and habits, the passé composé reports completed events."
+      },
+      "explanation": {
+        "en": "English signals this with used to, was plus -ing or the simple past; French makes it a tense choice. Build the imparfait from the nous form of the present: drop -ons and add -ais, -ais, -ait, -ions, -iez, -aient (nous parlons gives je parlais). être is the exception: j'étais.\n\nImparfait and passé composé of parler:\n- je → parlais → ai parlé\n- tu → parlais → as parlé\n- il/elle/on → parlait → a parlé\n- nous → parlions → avons parlé\n- vous → parliez → avez parlé\n- ils/elles → parlaient → ont parlé"
+      },
+      "contrast": {
+        "en": "English 'was -ing' is a continuous tense; French chooses imparfait (background) or passé composé (completed)."
+      },
+      "examples": [
+        {
+          "l1": "When I was a child, I played football.",
+          "l2": "Quand j'étais petit, je jouais au football.",
+          "hint": {
+            "en": "habit: imparfait"
+          }
+        },
+        {
+          "l1": "It was raining when I went out.",
+          "l2": "Il pleuvait quand je suis sorti.",
+          "hint": {
+            "en": "background vs single event"
+          }
+        },
+        {
+          "l1": "Yesterday I met Marie.",
+          "l2": "Hier, j'ai rencontré Marie.",
+          "hint": {
+            "en": "completed event: passé composé"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "j'étais mangeant. (meaning: I was eating)",
+        "correct": "je mangeais. (meaning: I was eating)",
+        "why": {
+          "en": "Translating every English was plus -ing with être: I was eating is je mangeais."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which tense for 'Every summer we went to the sea'?"
+        },
+        "solution": "imparfait (nous allions)",
+        "accepted": [
+          "imparfait",
+          "nous allions"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "imparfait_passé",
+        "composé"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_vrb_013",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 80,
+      "title": {
+        "en": "que plus subjunctive after il faut que"
+      },
+      "summary": {
+        "en": "A change of subject after certain expressions forces que plus a subjunctive form."
+      },
+      "explanation": {
+        "en": "At A1 you mainly recognise the pattern and use a few fixed chunks. The trigger is a new subject: je veux partir (same subject, infinitive) but je veux que tu partes (new subject, que plus subjunctive). Common triggers are il faut que, je veux que, j'aimerais que, il est important que; frequent forms are que je fasse, que tu sois, qu'il ait, que nous allions.\n\nSame subject versus new subject:\n- vouloir → Je veux partir. → Je veux que tu partes.\n- il faut → Il faut partir. → Il faut que je parte.\n- il est important → Il est important de partir. → Il est important que tu partes.\n- aimer → J'aime venir. → J'aimerais que tu viennes."
+      },
+      "contrast": {
+        "en": "English says 'I want you to come'; French needs que + subjunctive when the subject changes."
+      },
+      "examples": [
+        {
+          "l1": "You must leave now.",
+          "l2": "Il faut que tu partes maintenant.",
+          "hint": {
+            "en": "il faut que + partes"
+          }
+        },
+        {
+          "l1": "I want you to come.",
+          "l2": "Je veux que tu viennes.",
+          "hint": {
+            "en": "new subject: que + subjunctive"
+          }
+        },
+        {
+          "l1": "I want to come.",
+          "l2": "Je veux venir.",
+          "hint": {
+            "en": "same subject: infinitive"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "je veux que je parte",
+        "correct": "je veux partir",
+        "why": {
+          "en": "Omitting que because English uses a plain form (I want you to come); both que and the subjunctive are obligatory."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which is correct: 'je veux partir' or 'je veux que je parte'?"
+        },
+        "solution": "je veux partir",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "que_plus",
+        "subjunctive_after"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_vrb_014",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 90,
+      "title": {
+        "en": "Commands: parle, parlons, parlez"
+      },
+      "summary": {
+        "en": "The imperative uses the tu, nous or vous form without a subject pronoun."
+      },
+      "explanation": {
+        "en": "English Speak! has no person marker; French chooses tu, nous or vous. For -er verbs the tu form loses its -s: tu parles becomes parle ! The -ir and -re groups keep it: finis !, attends ! Reflexive verbs move the pronoun after the verb with a hyphen: lève-toi, levons-nous, levez-vous.\n\nImperative forms:\n- tu → parle → finis → attends → lève-toi\n- nous → parlons → finissons → attendons → levons-nous\n- vous → parlez → finissez → attendez → levez-vous"
+      },
+      "contrast": {
+        "en": "English imperative keeps you; French drops the subject pronoun and the -s in the tu form of -er verbs."
+      },
+      "examples": [
+        {
+          "l1": "Speak more slowly, please. (to a friend)",
+          "l2": "Parle plus lentement, s'il te plaît.",
+          "hint": {
+            "en": "-er verb: no -s"
+          }
+        },
+        {
+          "l1": "Wait for me! (polite)",
+          "l2": "Attendez-moi !",
+          "hint": {
+            "en": "pronoun after the verb"
+          }
+        },
+        {
+          "l1": "Let's go!",
+          "l2": "Allons-y !",
+          "hint": {
+            "en": "nous form + y"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "tu parle !",
+        "correct": "parle !",
+        "why": {
+          "en": "Keeping the subject pronoun or the -s: 'tu parle !' and 'parles !' are both wrong for one friend."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the tu command of finir?"
+        },
+        "solution": "finis !",
+        "accepted": [
+          "Finis !"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "commands_parle",
+        "parlons_parlez"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_vrb_015",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 100,
+      "title": {
+        "en": "Polite requests: je voudrais, pourriez-vous"
+      },
+      "summary": {
+        "en": "The conditional of vouloir, pouvoir and aimer gives the polite forms English builds with would and could."
+      },
+      "explanation": {
+        "en": "English softens requests with would or could; French uses the conditional: je voudrais, je pourrais, j'aimerais, pourriez-vous. The endings are the future stem plus -ais, -ais, -ait, -ions, -iez, -aient. At A1 learn these as fixed polite formulas rather than as a full tense.\n\nConditional: polite forms:\n- je → voudrais → pourrais → aimerais\n- tu → voudrais → pourrais → aimerais\n- il/elle/on → voudrait → pourrait → aimerait\n- nous → voudrions → pourrions → aimerions\n- vous → voudriez → pourriez → aimeriez\n- ils/elles → voudraient → pourraient → aimeraient"
+      },
+      "contrast": {
+        "en": "English builds politeness with would and could; French uses the conditional (je voudrais, pourriez-vous)."
+      },
+      "examples": [
+        {
+          "l1": "I would like a coffee, please.",
+          "l2": "Je voudrais un café, s'il vous plaît.",
+          "hint": {
+            "en": "voudrais, not veux"
+          }
+        },
+        {
+          "l1": "Could you help me?",
+          "l2": "Pourriez-vous m'aider ?",
+          "hint": {
+            "en": "conditional + inversion"
+          }
+        },
+        {
+          "l1": "I would like to book a table.",
+          "l2": "J'aimerais réserver une table.",
+          "hint": {
+            "en": "aimerais + infinitive"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Je veux un café.",
+        "correct": "Je voudrais un café.",
+        "why": {
+          "en": "Ordering with je veux un café: grammatical but blunt, exactly like I want a coffee in English."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you make 'vous pouvez m'aider' polite?"
+        },
+        "solution": "Pourriez-vous m'aider ?",
+        "accepted": [
+          "Pourriez-vous m'aider?"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "polite_requests",
+        "voudrais_pourriez"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_dec_001",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 10,
+      "title": {
+        "en": "Two genders, no neuter"
+      },
+      "summary": {
+        "en": "Every French noun is masculine or feminine, and the article and adjective show it."
+      },
+      "explanation": {
+        "en": "English the never changes and it covers things; French assigns every noun, including tables, ideas and countries, to masculine or feminine. There is no fully reliable rule, so learn each noun with its article: le livre, la table. Some endings help: -tion, -té, -ance are usually feminine; -age, -ment, -eau are usually masculine. Before a vowel or mute h, le and la become l'.\n\nGender and articles:\n- Masculine → le / un → les / des → le livre (the book)\n- Feminine → la / une → les / des → la table (the table)\n- Before a vowel → l' / un, une → les / des → l'hôtel (the hotel)"
+      },
+      "contrast": {
+        "en": "English nouns have no gender; French nouns are masculine or feminine and the article shows it."
+      },
+      "examples": [
+        {
+          "l1": "The book is on the table.",
+          "l2": "Le livre est sur la table.",
+          "hint": {
+            "en": "livre masculine, table feminine"
+          }
+        },
+        {
+          "l1": "It is a big city.",
+          "l2": "C'est une grande ville.",
+          "hint": {
+            "en": "ville feminine: une grande"
+          }
+        },
+        {
+          "l1": "The station is near.",
+          "l2": "La gare est proche.",
+          "hint": {
+            "en": "gare feminine"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "le gare",
+        "correct": "la gare",
+        "why": {
+          "en": "Learning table without la: you then cannot build une grande table correctly."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which article goes with gare?"
+        },
+        "solution": "la",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "two_genders",
+        "neuter"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_dec_002",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 20,
+      "title": {
+        "en": "Plural nouns: a silent -s"
+      },
+      "summary": {
+        "en": "Add -s for the plural, with -x and -aux in some patterns; the ending is not pronounced."
+      },
+      "explanation": {
+        "en": "English plural -s is audible (book to books); French plural -s and -x are silent, so le livre and les livres sound different only because of the article. The determiner is therefore the real plural signal: le and la become les, un and une become des, mon becomes mes.\n\nPlural patterns:\n- most nouns: add -s → un livre → des livres\n- nouns in -s, -x, -z: no change → un nez → des nez\n- -eau: add -x → un bateau → des bateaux\n- -al: becomes -aux → un cheval → des chevaux\n- some -ail: becomes -aux → un travail → des travaux"
+      },
+      "contrast": {
+        "en": "English plural -s is heard; the French plural -s is silent and only the article shows it."
+      },
+      "examples": [
+        {
+          "l1": "I have two brothers.",
+          "l2": "J'ai deux frères.",
+          "hint": {
+            "en": "plural -s is silent"
+          }
+        },
+        {
+          "l1": "The children are in the garden.",
+          "l2": "Les enfants sont dans le jardin.",
+          "hint": {
+            "en": "les marks the plural"
+          }
+        },
+        {
+          "l1": "I read two newspapers.",
+          "l2": "Je lis deux journaux.",
+          "hint": {
+            "en": "journal: journaux"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "enfant sont dans jardin",
+        "correct": "les enfants sont dans le jardin",
+        "why": {
+          "en": "Forgetting the plural article: 'enfants sont dans jardin' is not French."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the plural of un cheval?"
+        },
+        "solution": "des chevaux",
+        "accepted": [
+          "chevaux"
+        ]
+      },
+      "tags": [
+        "nouns_articles",
+        "plural_nouns",
+        "silent"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_dec_003",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 30,
+      "title": {
+        "en": "Definite articles and compulsory contractions"
+      },
+      "summary": {
+        "en": "le, la, l', les, and the obligatory mergers au, aux, du, des."
+      },
+      "explanation": {
+        "en": "English the is invariable and to the stays two words. French contracts à and de with le and les obligatorily, while à la, à l', de la and de l' stay unchanged. French also uses the definite article far more often than English, for general statements and likes: j'aime le café.\n\nContractions of à and de:\n- à + le → au → Je vais au cinéma.\n- à + les → aux → Je parle aux enfants.\n- à + la → à la → Je vais à la banque.\n- à + l' → à l' → Je vais à l'hôtel.\n- de + le → du → le livre du professeur\n- de + les → des → la couleur des murs\n- de + la → de la → la porte de la maison\n- de + l' → de l' → le nom de l'hôtel"
+      },
+      "contrast": {
+        "en": "English keeps 'to the' apart; French fuses à + le → au and de + les → des."
+      },
+      "examples": [
+        {
+          "l1": "I am going to the bank.",
+          "l2": "Je vais à la banque.",
+          "hint": {
+            "en": "feminine: no contraction"
+          }
+        },
+        {
+          "l1": "He is talking to the children.",
+          "l2": "Il parle aux enfants.",
+          "hint": {
+            "en": "à + les = aux"
+          }
+        },
+        {
+          "l1": "This is the teacher's book.",
+          "l2": "C'est le livre du professeur.",
+          "hint": {
+            "en": "de + le = du"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "à le cinéma",
+        "correct": "au cinéma",
+        "why": {
+          "en": "Writing 'à le cinéma' or 'de les enfants'; the contraction is not optional."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Combine à plus le marché."
+        },
+        "solution": "au marché",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "definite_articles",
+        "compulsory_contractions"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_dec_004",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 40,
+      "title": {
+        "en": "Indefinite articles: un, une, des"
+      },
+      "summary": {
+        "en": "French requires an article where English can drop it, and un, une, des become de after a negation."
+      },
+      "explanation": {
+        "en": "Where English says I bought books, French must say j'ai acheté des livres; des is the plural of un and une and has no English equivalent word. In a negative sentence the article normally becomes de, or d' before a vowel. After être it stays: ce n'est pas un problème.\n\nIndefinite articles, positive and negative:\n- Masculine → un livre → pas de livre\n- Feminine → une table → pas de table\n- Before a vowel → un ami / une amie → pas d'ami / pas d'amie\n- Plural → des livres → pas de livres"
+      },
+      "contrast": {
+        "en": "English can drop the article; French requires un, une, des, and des becomes de after a negation."
+      },
+      "examples": [
+        {
+          "l1": "I have children.",
+          "l2": "J'ai des enfants.",
+          "hint": {
+            "en": "des is obligatory"
+          }
+        },
+        {
+          "l1": "I don't have a car.",
+          "l2": "Je n'ai pas de voiture.",
+          "hint": {
+            "en": "une becomes de"
+          }
+        },
+        {
+          "l1": "She bought apples.",
+          "l2": "Elle a acheté des pommes.",
+          "hint": {
+            "en": "plural indefinite: des"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "j'ai enfants",
+        "correct": "j'ai des enfants",
+        "why": {
+          "en": "Copying the English zero article: 'j'ai enfants' is wrong."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Negate: 'J'ai des questions.'"
+        },
+        "solution": "Je n'ai pas de questions.",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "indefinite_articles",
+        "une_des"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_dec_005",
+      "level": "A1",
+      "category": "determiners_quantifiers",
+      "order": 10,
+      "title": {
+        "en": "Partitive: du, de la, de l'"
+      },
+      "summary": {
+        "en": "An unspecified quantity of something uncountable needs a partitive article that English leaves out."
+      },
+      "explanation": {
+        "en": "English says I drink coffee with no article; French must mark the partitive. These forms look like the contractions of de plus le, but the function differs: du café is some coffee, du professeur is of the teacher. After a negation and after expressions of quantity the partitive becomes de: beaucoup de café, un kilo de pommes.\n\nPartitive articles:\n- masculine → du → Je bois du café. → Je ne bois pas de café.\n- feminine → de la → Elle mange de la viande. → Elle ne mange pas de viande.\n- before a vowel → de l' → Je veux de l'eau. → Je ne veux pas d'eau.\n- plural → des → J'achète des légumes. → Je n'achète pas de légumes."
+      },
+      "contrast": {
+        "en": "English omits 'some' with uncountable things; French needs the partitive du, de la, de l'."
+      },
+      "examples": [
+        {
+          "l1": "I drink coffee in the morning.",
+          "l2": "Je bois du café le matin.",
+          "hint": {
+            "en": "café masculine: du"
+          }
+        },
+        {
+          "l1": "Would you like some water?",
+          "l2": "Tu veux de l'eau ?",
+          "hint": {
+            "en": "vowel: de l'"
+          }
+        },
+        {
+          "l1": "I don't eat meat.",
+          "l2": "Je ne mange pas de viande.",
+          "hint": {
+            "en": "negation: de"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "je bois café",
+        "correct": "je bois du café",
+        "why": {
+          "en": "Two classic errors: 'je bois café' with no partitive, and 'je ne bois pas du café' instead of de."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'beaucoup ___ lait'."
+        },
+        "solution": "de",
+        "accepted": []
+      },
+      "tags": [
+        "determiners_quantifiers",
+        "partitive"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_dec_006",
+      "level": "A1",
+      "category": "adjectives_adverbs",
+      "order": 10,
+      "title": {
+        "en": "Adjective agreement"
+      },
+      "summary": {
+        "en": "Adjectives add -e for feminine and -s for plural, with several irregular patterns."
+      },
+      "explanation": {
+        "en": "English adjectives never change (a small house, small houses); French adjectives agree in gender and number with the noun. Many common adjectives are irregular: blanc and blanche, heureux and heureuse, beau and belle, nouveau and nouvelle, vieux and vieille. A mixed group takes the masculine plural form.\n\nAdjective agreement:\n- petit → petite → petits → petites\n- blanc → blanche → blancs → blanches\n- heureux → heureuse → heureux → heureuses\n- beau → belle → beaux → belles\n- nouveau → nouvelle → nouveaux → nouvelles\n- vieux → vieille → vieux → vieilles"
+      },
+      "contrast": {
+        "en": "English adjectives never change; French adds -e for feminine and -s for plural."
+      },
+      "examples": [
+        {
+          "l1": "A white house.",
+          "l2": "Une maison blanche.",
+          "hint": {
+            "en": "feminine: blanche"
+          }
+        },
+        {
+          "l1": "They are happy. (a group of women)",
+          "l2": "Elles sont heureuses.",
+          "hint": {
+            "en": "feminine plural: heureuses"
+          }
+        },
+        {
+          "l1": "My parents are French.",
+          "l2": "Mes parents sont français.",
+          "hint": {
+            "en": "mixed group: masculine plural"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "une maison blanc",
+        "correct": "une maison blanche",
+        "why": {
+          "en": "Leaving the dictionary form: 'une maison blanc' is wrong although English white never changes."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the feminine plural of blanc?"
+        },
+        "solution": "blanches",
+        "accepted": []
+      },
+      "tags": [
+        "adjectives_adverbs",
+        "adjective_agreement"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_dec_007",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 30,
+      "title": {
+        "en": "Possessives agree with the thing, not the owner"
+      },
+      "summary": {
+        "en": "mon, ma, mes and son, sa, ses are chosen by the noun that follows, so son livre can be his or her book."
+      },
+      "explanation": {
+        "en": "English marks the owner (his versus her); French marks the possessed object: son frère is his or her brother, sa sœur is his or her sister. Before a vowel or mute h, ma, ta and sa become mon, ton and son: mon amie, son école. With plural owners the sets are notre and nos, votre and vos, leur and leurs.\n\nPossessive determiners:\n- je → mon → ma (mon before a vowel) → mes\n- tu → ton → ta (ton before a vowel) → tes\n- il/elle/on → son → sa (son before a vowel) → ses\n- nous → notre → notre → nos\n- vous → votre → votre → vos\n- ils/elles → leur → leur → leurs"
+      },
+      "contrast": {
+        "en": "English his/her follows the owner; French son, sa, ses follows the noun, so son livre can be his or her book."
+      },
+      "examples": [
+        {
+          "l1": "Her brother is called Marc.",
+          "l2": "Son frère s'appelle Marc.",
+          "hint": {
+            "en": "frère masculine: son"
+          }
+        },
+        {
+          "l1": "His sister lives in Bern.",
+          "l2": "Sa sœur habite à Berne.",
+          "hint": {
+            "en": "sœur feminine: sa"
+          }
+        },
+        {
+          "l1": "This is my friend Marie.",
+          "l2": "C'est mon amie Marie.",
+          "hint": {
+            "en": "mon before a vowel"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "ma amie",
+        "correct": "mon amie",
+        "why": {
+          "en": "Choosing son or sa by the owner's gender as English does, or writing 'ma amie'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say 'their children'?"
+        },
+        "solution": "leurs enfants",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "possessives_agree",
+        "thing_not"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_dec_008",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 40,
+      "title": {
+        "en": "Demonstratives: ce, cet, cette, ces"
+      },
+      "summary": {
+        "en": "One English this or that becomes four French forms, with -ci and -là for near and far."
+      },
+      "explanation": {
+        "en": "English distinguishes near and far (this and that, these and those); French distinguishes gender and number instead and only adds -ci (here) or -là (there) when the contrast matters. cet is used before a vowel sound or mute h: cet homme, cet hôtel.\n\nDemonstrative determiners:\n- ce → masculine, consonant → ce livre\n- cet → masculine, vowel or mute h → cet hôtel\n- cette → feminine → cette table\n- ces → plural, both genders → ces livres\n- -ci / -là → near / far → ce livre-ci, ce livre-là"
+      },
+      "contrast": {
+        "en": "English has two forms (this, that); French has ce, cet, cette, ces and chooses by gender and first sound."
+      },
+      "examples": [
+        {
+          "l1": "This hotel is expensive.",
+          "l2": "Cet hôtel est cher.",
+          "hint": {
+            "en": "mute h: cet"
+          }
+        },
+        {
+          "l1": "I like these shoes.",
+          "l2": "J'aime ces chaussures.",
+          "hint": {
+            "en": "plural: ces"
+          }
+        },
+        {
+          "l1": "This book, not that one.",
+          "l2": "Ce livre-ci, pas ce livre-là.",
+          "hint": {
+            "en": "-ci near, -là far"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "ce hôtel",
+        "correct": "cet hôtel",
+        "why": {
+          "en": "Writing 'ce hôtel' or 'cet femme'; check both gender and the first sound."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which form goes before homme?"
+        },
+        "solution": "cet",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "demonstratives_cet",
+        "cette_ces"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_dec_009",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 50,
+      "title": {
+        "en": "Stressed pronouns: moi, toi, lui, elle"
+      },
+      "summary": {
+        "en": "After prepositions, in short answers and for emphasis French uses a separate pronoun set."
+      },
+      "explanation": {
+        "en": "English switches to me, him, her after prepositions; French switches to moi, toi, lui, elle, nous, vous, eux, elles: avec moi, pour lui, chez elle. These forms also stand alone (Who is it? - Me becomes moi) and appear in comparisons: plus grand que moi. Note that lui means him here, while before a verb lui means to him or to her.\n\nSubject and stressed pronouns:\n- je → moi → avec moi\n- tu → toi → pour toi\n- il → lui → chez lui\n- elle → elle → avec elle\n- nous → nous → sans nous\n- vous → vous → chez vous\n- ils → eux → pour eux\n- elles → elles → avec elles"
+      },
+      "contrast": {
+        "en": "English uses the same pronoun after prepositions; French uses stressed pronouns (moi, toi, lui, elle)."
+      },
+      "examples": [
+        {
+          "l1": "Are you coming with me?",
+          "l2": "Tu viens avec moi ?",
+          "hint": {
+            "en": "après avec: moi"
+          }
+        },
+        {
+          "l1": "Me too.",
+          "l2": "Moi aussi.",
+          "hint": {
+            "en": "fixed phrase"
+          }
+        },
+        {
+          "l1": "She is taller than him.",
+          "l2": "Elle est plus grande que lui.",
+          "hint": {
+            "en": "comparison: stressed form"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "avec je",
+        "correct": "avec moi",
+        "why": {
+          "en": "Writing 'avec je' or 'pour me', or translating Me too as 'je aussi'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say 'It is me'?"
+        },
+        "solution": "C'est moi.",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "stressed_pronouns",
+        "moi_toi"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_dec_010",
+      "level": "A1",
+      "category": "determiners_quantifiers",
+      "order": 20,
+      "title": {
+        "en": "tout, toute, tous, toutes"
+      },
+      "summary": {
+        "en": "English all and every are invariable, but French tout agrees with the noun."
+      },
+      "explanation": {
+        "en": "Two patterns are worth memorising: tout le monde (everyone) is grammatically singular and takes a singular verb, and tous les jours or toutes les semaines mean every day or every week although the noun is plural.\n\nForms of tout:\n- tout → masculine singular → tout le monde\n- toute → feminine singular → toute la journée\n- tous → masculine plural → tous les jours\n- toutes → feminine plural → toutes les semaines"
+      },
+      "contrast": {
+        "en": "English all and every never change; French tout agrees with the noun (tout, toute, tous, toutes)."
+      },
+      "examples": [
+        {
+          "l1": "Everyone is here.",
+          "l2": "Tout le monde est ici.",
+          "hint": {
+            "en": "singular verb est"
+          }
+        },
+        {
+          "l1": "I work every day.",
+          "l2": "Je travaille tous les jours.",
+          "hint": {
+            "en": "jours masculine plural"
+          }
+        },
+        {
+          "l1": "She studied all morning.",
+          "l2": "Elle a étudié toute la matinée.",
+          "hint": {
+            "en": "matinée feminine singular"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Tout le monde sont ici.",
+        "correct": "Tout le monde est ici.",
+        "why": {
+          "en": "Writing 'Tout le monde sont ici': the meaning is plural but the grammar is singular."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which form goes before les semaines?"
+        },
+        "solution": "toutes",
+        "accepted": []
+      },
+      "tags": [
+        "determiners_quantifiers",
+        "tout_toute",
+        "tous_toutes"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_prp_001",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 10,
+      "title": {
+        "en": "Places: à, en, au, aux, dans, chez"
+      },
+      "summary": {
+        "en": "The preposition depends on the type of place and, for countries, on its gender."
+      },
+      "explanation": {
+        "en": "English uses in and to for almost everything. Cities take à for both in and to. Countries take en when feminine (most ending in -e), au when masculine and aux when plural; from follows the same logic with de, du, des. Use dans for physical enclosure and chez for people and professionals.\n\nPrepositions of place:\n- city (in / to) → à → J'habite à Genève.\n- feminine country → en → Elle travaille en Suisse.\n- masculine country → au → Je vais au Portugal.\n- plural country → aux → Il vit aux États-Unis.\n- inside a space → dans → dans la cuisine\n- person or professional → chez → chez le médecin\n- from a feminine country → de → Je viens de France.\n- from a masculine country → du → Je viens du Canada.\n- from a plural country → des → Je viens des États-Unis."
+      },
+      "contrast": {
+        "en": "English 'in Paris' uses one preposition; French uses à for cities and en, au, aux for countries by gender."
+      },
+      "examples": [
+        {
+          "l1": "I live in Geneva and I am going to Paris.",
+          "l2": "J'habite à Genève et je vais à Paris.",
+          "hint": {
+            "en": "cities: à for in and to"
+          }
+        },
+        {
+          "l1": "She works in Switzerland.",
+          "l2": "Elle travaille en Suisse.",
+          "hint": {
+            "en": "feminine country: en"
+          }
+        },
+        {
+          "l1": "We are going to the doctor's.",
+          "l2": "Nous allons chez le médecin.",
+          "hint": {
+            "en": "person: chez"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "dans Paris",
+        "correct": "à Paris",
+        "why": {
+          "en": "Saying 'dans Paris' for in Paris or 'à France'; the country pattern is en, au, aux."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which preposition goes with Portugal?"
+        },
+        "solution": "au Portugal",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions",
+        "places_aux",
+        "dans_chez"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_prp_002",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 20,
+      "title": {
+        "en": "à or de after a verb"
+      },
+      "summary": {
+        "en": "The preposition before an infinitive is fixed by the verb, not by English to."
+      },
+      "explanation": {
+        "en": "English to hides the difference; French verbs demand à, de, or nothing at all (vouloir, pouvoir, devoir, aimer, aller). The same verbs keep their preposition before a noun: penser à quelque chose, parler de quelque chose.\n\nVerb patterns with infinitives:\n- commencer à → to start → Je commence à travailler.\n- apprendre à → to learn → J'apprends à nager.\n- réussir à → to manage → J'ai réussi à ouvrir la porte.\n- essayer de → to try → J'essaie de dormir.\n- finir de → to finish → J'ai fini de manger.\n- décider de → to decide → J'ai décidé de partir.\n- avant de → before → Avant de partir, je ferme la fenêtre.\n- sans → without → Il est parti sans parler.\n- no preposition → vouloir, pouvoir, devoir → Je dois partir."
+      },
+      "contrast": {
+        "en": "English 'to' before an infinitive; French chooses à or de by the verb, and the choice is fixed."
+      },
+      "examples": [
+        {
+          "l1": "I am learning to swim.",
+          "l2": "J'apprends à nager.",
+          "hint": {
+            "en": "apprendre à"
+          }
+        },
+        {
+          "l1": "I have finished eating.",
+          "l2": "J'ai fini de manger.",
+          "hint": {
+            "en": "finir de"
+          }
+        },
+        {
+          "l1": "Before leaving, I close the window.",
+          "l2": "Avant de partir, je ferme la fenêtre.",
+          "hint": {
+            "en": "avant de + infinitive"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "j'ai fini à manger",
+        "correct": "j'ai fini de manger",
+        "why": {
+          "en": "Using à everywhere because of English to: 'j'ai fini à manger' is wrong."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which preposition follows essayer?"
+        },
+        "solution": "à",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions",
+        "after_verb"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_prp_003",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 30,
+      "title": {
+        "en": "Time: depuis, pendant, il y a, dans"
+      },
+      "summary": {
+        "en": "These time prepositions also determine the tense, and depuis takes a present where English uses a perfect."
+      },
+      "explanation": {
+        "en": "English uses a perfect after for and since (I have lived here for two years); French uses the present with depuis. pendant frames a completed stretch, normally with a past tense. il y a points backwards (ago) and dans points forwards (in from now); clock time takes à and ranges use de ... à.\n\nTime prepositions and tense:\n- depuis → since / for (still going on) → present → J'habite ici depuis deux ans.\n- pendant → for (finished period) → past → J'ai habité à Paris pendant deux ans.\n- il y a → ago → past → Il est arrivé il y a deux heures.\n- dans → in (from now) → future → Je pars dans deux jours.\n- à → at (clock time) → any → Le magasin ouvre à neuf heures.\n- de ... à → from ... to → any → de neuf heures à cinq heures"
+      },
+      "contrast": {
+        "en": "English says 'I have waited for ten minutes'; French depuis takes the present tense."
+      },
+      "examples": [
+        {
+          "l1": "I have been living here for two years.",
+          "l2": "J'habite ici depuis deux ans.",
+          "hint": {
+            "en": "present + depuis"
+          }
+        },
+        {
+          "l1": "He arrived two hours ago.",
+          "l2": "Il est arrivé il y a deux heures.",
+          "hint": {
+            "en": "il y a = ago"
+          }
+        },
+        {
+          "l1": "The shop opens at nine.",
+          "l2": "Le magasin ouvre à neuf heures.",
+          "hint": {
+            "en": "clock time: à"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "j'ai habité ici depuis deux ans",
+        "correct": "j'habite ici depuis deux ans",
+        "why": {
+          "en": "Building a perfect after depuis: say j'habite ici depuis deux ans, not 'j'ai habité ici depuis deux ans'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say 'I have been waiting for ten minutes'?"
+        },
+        "solution": "J'attends depuis dix minutes.",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions",
+        "time_depuis",
+        "pendant_dans"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_syn_001",
+      "level": "A1",
+      "category": "sentence_structure",
+      "order": 10,
+      "title": {
+        "en": "Statements: subject, verb, object"
+      },
+      "summary": {
+        "en": "French keeps subject plus verb plus object even when a time or place expression comes first."
+      },
+      "explanation": {
+        "en": "English is mostly SVO too, but it can invert after a fronted negative (Never have I seen that). French never does this in a statement: hier, je suis allé au marché. Nothing comes between the subject pronoun and its verb except ne and object pronouns, so an adverb such as souvent goes after the verb.\n\nStatement word order:\n- (none) → Je → mange → une pomme.\n- Hier, → je → suis allé → au marché.\n- En Suisse, → on → parle → quatre langues.\n- Le matin, → elle → boit → du café."
+      },
+      "contrast": {
+        "en": "English changes order after a fronted time expression; French keeps subject + verb + object."
+      },
+      "examples": [
+        {
+          "l1": "Yesterday I saw Marie.",
+          "l2": "Hier, j'ai vu Marie.",
+          "hint": {
+            "en": "no inversion after hier"
+          }
+        },
+        {
+          "l1": "In Switzerland we speak four languages.",
+          "l2": "En Suisse, on parle quatre langues.",
+          "hint": {
+            "en": "place first, then subject"
+          }
+        },
+        {
+          "l1": "I have never seen that.",
+          "l2": "Je n'ai jamais vu ça.",
+          "hint": {
+            "en": "subject stays before the verb"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Demain vais-je à Berne. (statement)",
+        "correct": "Demain je vais à Berne. (statement)",
+        "why": {
+          "en": "Copying English inversion: 'jamais ai-je vu' is not a normal French statement."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Is 'Demain je vais à Berne' correct?"
+        },
+        "solution": "Oui, c'est correct.",
+        "accepted": []
+      },
+      "tags": [
+        "sentence_structure",
+        "statements_subject",
+        "verb_object"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_syn_002",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 10,
+      "title": {
+        "en": "Negation: ne ... pas"
+      },
+      "summary": {
+        "en": "Negation forms a bracket around the conjugated verb or auxiliary, with no helper verb like do."
+      },
+      "explanation": {
+        "en": "English needs do (I do not speak); French needs only ne and pas. In compound tenses the bracket surrounds the auxiliary. Before an infinitive both parts stay together: ne pas fumer. In everyday speech ne is usually dropped, but write it; after a negation un, une, des, du and de la become de.\n\nNegative patterns:\n- ne ... pas → around the conjugated verb → Je ne comprends pas.\n- ne ... pas → around the auxiliary → Je n'ai pas fini.\n- ne ... jamais → around the conjugated verb → Elle ne boit jamais de café.\n- ne ... rien → around the auxiliary → Je n'ai rien dit.\n- ne ... plus → around the conjugated verb → Il ne travaille plus.\n- ne pas → both before an infinitive → Ne pas fumer.\n- spoken French → ne dropped → Je comprends pas."
+      },
+      "contrast": {
+        "en": "English needs do in negation; French brackets the verb with ne ... pas and has no helper verb."
+      },
+      "examples": [
+        {
+          "l1": "I do not understand.",
+          "l2": "Je ne comprends pas.",
+          "hint": {
+            "en": "no word for do"
+          }
+        },
+        {
+          "l1": "She never drinks coffee.",
+          "l2": "Elle ne boit jamais de café.",
+          "hint": {
+            "en": "jamais replaces pas"
+          }
+        },
+        {
+          "l1": "I have not finished.",
+          "l2": "Je n'ai pas fini.",
+          "hint": {
+            "en": "bracket around ai"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "je fais ne parle pas",
+        "correct": "je ne parle pas",
+        "why": {
+          "en": "Adding a do verb ('je fais ne parle pas') or putting pas before the conjugated verb."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Negate: 'Je suis allé.'"
+        },
+        "solution": "Je ne suis pas allé.",
+        "accepted": []
+      },
+      "tags": [
+        "questions_negation",
+        "negation_pas"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_syn_003",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 20,
+      "title": {
+        "en": "Questions: intonation, est-ce que, inversion"
+      },
+      "summary": {
+        "en": "Three correct question patterns, none of them using a word for do."
+      },
+      "explanation": {
+        "en": "English questions need do, does, did or a moved auxiliary; French raises the voice, adds the fixed marker est-ce que, or swaps verb and subject with a hyphen. Intonation is the everyday spoken choice, est-ce que is safe everywhere, inversion is formal. With a noun subject, inversion repeats the pronoun (Marie vient-elle ?), and a -t- is inserted between two vowels (parle-t-il ?).\n\nQuestion patterns:\n- statement + rising voice → everyday speech → Tu viens ?\n- est-ce que + statement → neutral, always safe → Est-ce que tu viens ?\n- verb-subject inversion → formal or written → Viens-tu ?\n- inversion with -t- → il / elle before a vowel → Parle-t-il français ?\n- noun subject + pronoun → formal → Marie vient-elle ?\n- question word + est-ce que → neutral → Où est-ce que tu habites ?\n- question word at the end → spoken → Tu habites où ?"
+      },
+      "contrast": {
+        "en": "English uses do for questions; French uses intonation, est-ce que or inversion."
+      },
+      "examples": [
+        {
+          "l1": "Do you speak English?",
+          "l2": "Est-ce que vous parlez anglais ?",
+          "hint": {
+            "en": "est-ce que + statement"
+          }
+        },
+        {
+          "l1": "Where do you live? (spoken)",
+          "l2": "Tu habites où ?",
+          "hint": {
+            "en": "question word at the end"
+          }
+        },
+        {
+          "l1": "What are you doing?",
+          "l2": "Qu'est-ce que tu fais ?",
+          "hint": {
+            "en": "qu'est-ce que = what (object)"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Faire il parle français ?",
+        "correct": "Parle-t-il français ?",
+        "why": {
+          "en": "Translating do as faire in a question, or forgetting the hyphen in inversion."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Turn 'Il parle français' into an inverted question."
+        },
+        "solution": "Parle-t-il français ?",
+        "accepted": [
+          "Parle-t-il français?"
+        ]
+      },
+      "tags": [
+        "questions_negation",
+        "questions_intonation",
+        "est_que"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_syn_004",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 60,
+      "title": {
+        "en": "Object pronouns go before the verb"
+      },
+      "summary": {
+        "en": "French places object pronouns in front of the verb, unlike English I see him."
+      },
+      "explanation": {
+        "en": "English puts the pronoun after the verb; French puts it before: je le vois. In the negative the bracket surrounds pronoun plus verb: je ne le vois pas. With an infinitive the pronoun stands before that infinitive (je vais le voir), and in the passé composé before the auxiliary (je l'ai vu).\n\nObject pronouns:\n- 1st singular → me (m') → me (m')\n- 2nd singular → te (t') → te (t')\n- 3rd singular → le / la (l') → lui\n- 1st plural → nous → nous\n- 2nd plural → vous → vous\n- 3rd plural → les → leur"
+      },
+      "contrast": {
+        "en": "English object pronouns follow the verb; French places them before it."
+      },
+      "examples": [
+        {
+          "l1": "I see him.",
+          "l2": "Je le vois.",
+          "hint": {
+            "en": "le before vois"
+          }
+        },
+        {
+          "l1": "I am not calling her.",
+          "l2": "Je ne lui téléphone pas.",
+          "hint": {
+            "en": "téléphoner à: lui"
+          }
+        },
+        {
+          "l1": "I am going to buy them.",
+          "l2": "Je vais les acheter.",
+          "hint": {
+            "en": "pronoun before the infinitive"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "je vois le",
+        "correct": "je le vois",
+        "why": {
+          "en": "Leaving the pronoun after the verb: 'je vois le' and 'je vais acheter les' are wrong."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Say 'I know her' with a pronoun."
+        },
+        "solution": "Je la connais.",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "object_pronouns",
+        "before_verb"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_syn_005",
+      "level": "A1",
+      "category": "adjectives_adverbs",
+      "order": 20,
+      "title": {
+        "en": "Adjective position"
+      },
+      "summary": {
+        "en": "Most adjectives follow the noun, while a short frequent group goes before it."
+      },
+      "explanation": {
+        "en": "English puts adjectives before the noun; French normally puts them after, especially colours, nationalities, shapes and long adjectives. A small group goes before: beau, joli, jeune, vieux, nouveau, bon, mauvais, petit, grand, gros, a useful hook being beauty, age, goodness, size. Position can change meaning: un grand homme is a great man, un homme grand is a tall man.\n\nWhere adjectives go:\n- before: beauty → beau, joli → une belle journée\n- before: age → jeune, vieux, nouveau → un vieux ami\n- before: goodness → bon, mauvais → un bon repas\n- before: size → petit, grand, gros → une grande maison\n- after: colour → rouge, bleu, vert → une voiture rouge\n- after: nationality → suisse, français, italien → un village suisse\n- after: long adjectives → intéressant, difficile, important → un livre intéressant"
+      },
+      "contrast": {
+        "en": "English adjectives come before the noun; most French adjectives follow it."
+      },
+      "examples": [
+        {
+          "l1": "A red car.",
+          "l2": "Une voiture rouge.",
+          "hint": {
+            "en": "colour after the noun"
+          }
+        },
+        {
+          "l1": "A small Swiss village.",
+          "l2": "Un petit village suisse.",
+          "hint": {
+            "en": "petit before, suisse after"
+          }
+        },
+        {
+          "l1": "He is a great man.",
+          "l2": "C'est un grand homme.",
+          "hint": {
+            "en": "grand before = great"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "une rouge voiture",
+        "correct": "une voiture rouge",
+        "why": {
+          "en": "Fronting every adjective as in English: 'une rouge voiture' is wrong."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Where does intéressant go in relation to livre?"
+        },
+        "solution": "après le nom (le livre intéressant)",
+        "accepted": [
+          "après"
+        ]
+      },
+      "tags": [
+        "adjectives_adverbs",
+        "adjective_position"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_syn_006",
+      "level": "A1",
+      "category": "adjectives_adverbs",
+      "order": 30,
+      "title": {
+        "en": "Adverb position"
+      },
+      "summary": {
+        "en": "Adverbs follow the verb and never sit between the subject pronoun and the verb."
+      },
+      "explanation": {
+        "en": "English allows I often speak English; French says je parle souvent anglais. Short adverbs (bien, mal, déjà, toujours, souvent) follow the conjugated verb, and in compound tenses stand between auxiliary and participle: j'ai bien dormi. très goes before an adjective or adverb (très grand, très bien), while beaucoup follows a verb (il travaille beaucoup).\n\nWhere adverbs go:\n- short adverb, simple tense → after the verb → Je parle souvent anglais.\n- short adverb, compound tense → between auxiliary and participle → Elle a bien dormi.\n- long adverb in -ment → after the verb → Il parle lentement.\n- très + adjective or adverb → before it → très grand, très bien\n- beaucoup + verb → after the verb → Il travaille beaucoup.\n- in a negative sentence → after pas → Je ne comprends pas bien."
+      },
+      "contrast": {
+        "en": "English adverbs often sit between subject and verb; French never splits the pronoun from the verb."
+      },
+      "examples": [
+        {
+          "l1": "I often speak English at work.",
+          "l2": "Je parle souvent anglais au travail.",
+          "hint": {
+            "en": "souvent after parle"
+          }
+        },
+        {
+          "l1": "She slept well.",
+          "l2": "Elle a bien dormi.",
+          "hint": {
+            "en": "bien between a and dormi"
+          }
+        },
+        {
+          "l1": "He works a lot.",
+          "l2": "Il travaille beaucoup.",
+          "hint": {
+            "en": "beaucoup, not très"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "je souvent parle",
+        "correct": "je parle souvent",
+        "why": {
+          "en": "Writing 'je souvent parle' or 'il très travaille', both caused by English word order."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Where does toujours go in 'je suis en retard'?"
+        },
+        "solution": "après le verbe (je suis toujours en retard)",
+        "accepted": [
+          "après le verbe"
+        ]
+      },
+      "tags": [
+        "adjectives_adverbs",
+        "adverb_position"
+      ]
+    }
+  ]
+}

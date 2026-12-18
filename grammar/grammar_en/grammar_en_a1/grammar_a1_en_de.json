@@ -1,0 +1,2167 @@
+{
+  "schema_version": "2.0.0",
+  "content_version": "0.1.0",
+  "generated": "2026-12-18",
+  "framework": "CEFR",
+  "direction": {
+    "l1": "en",
+    "l2": "de"
+  },
+  "ui_languages": [
+    "en"
+  ],
+  "l1_variant": "en-GB",
+  "l2_variant": "de-CH",
+  "content_status": "draft",
+  "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "sources": [
+      "CEFR A1 descriptors",
+      "Goethe-Zertifikat A1: Start Deutsch 1",
+      "telc Deutsch A1"
+    ]
+  },
+  "field_docs": {
+    "id": "stable, unique, never reuse. Recommendation: L2 prefix, e.g. gr_a1_de_vrb_001 (progress key)",
+    "level": "CEFR level, e.g. A1",
+    "category": "ID of a category from categories",
+    "order": "sort order within the category, in steps of 10",
+    "title": "UI title, keyed by ui_languages",
+    "summary": "one sentence for the list view, keyed by ui_languages",
+    "explanation": "detailed explanation, keyed by ui_languages",
+    "contrast": "core difference L1 - L2, keyed by ui_languages",
+    "examples": "list of {l1, l2, hint?}; hint keyed by ui_languages",
+    "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+    "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+    "prerequisites": "optional, IDs of blocks that should be read first",
+    "exam_focus": "optional, exam hint, keyed by ui_languages",
+    "tags": "free keywords for filter/search"
+  },
+  "levels": [
+    "A1"
+  ],
+  "levels_info": [
+    {
+      "level": "A1",
+      "title": {
+        "en": "Beginner"
+      },
+      "can_do": {
+        "en": "Understand and build simple sentences about yourself and everyday life."
+      },
+      "exams": [
+        "Goethe-Zertifikat A1: Start Deutsch 1",
+        "telc Deutsch A1"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "sentence_structure",
+      "order": 1,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Sentence structure and word order"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "questions_negation",
+      "order": 2,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Questions and negation"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "verbs_tenses",
+      "order": 3,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Verbs and tenses"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "nouns_articles",
+      "order": 4,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Nouns and articles"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "pronouns",
+      "order": 5,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Pronouns"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "adjectives_adverbs",
+      "order": 6,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Adjectives, adverbs, comparison"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "prepositions",
+      "order": 7,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Prepositions"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "conjunctions",
+      "order": 8,
+      "scope": "shared",
+      "parent": "sentence_structure",
+      "title": {
+        "en": "Conjunctions"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "sein_haben_werden",
+      "order": 9,
+      "scope": "de",
+      "parent": "verbs_tenses",
+      "title": {
+        "en": "sein, haben, werden (to be, to have, to become)"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "modal_verbs",
+      "order": 10,
+      "scope": "de",
+      "parent": "verbs_tenses",
+      "title": {
+        "en": "Modal verbs (können, müssen, dürfen, sollen, wollen)"
+      },
+      "levels": [
+        "A1"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "gr_a1_de_vrb_001",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 10,
+      "title": {
+        "en": "Present tense: regular verbs"
+      },
+      "summary": {
+        "en": "How to conjugate regular German verbs in the present tense."
+      },
+      "explanation": {
+        "en": "German regular verbs follow a predictable pattern. Take the infinitive (e.g. machen), remove the ending -en to get the stem (mach-), then add the personal endings: -e, -st, -t, -en, -t, -en. Stems ending in -t or -d add an extra -e before the -st and -t endings (du arbeitest, er arbeitet).\n\nPresent tense of machen (to do/make):\n- ich → mache\n- du → machst\n- er/sie/es → macht\n- wir → machen\n- ihr → macht\n- sie/Sie → machen"
+      },
+      "contrast": {
+        "en": "English has one present form per person; German adds personal endings (-e, -st, -t, -en)."
+      },
+      "examples": [
+        {
+          "l1": "I make coffee every morning.",
+          "l2": "Ich mache jeden Morgen Kaffee.",
+          "hint": {
+            "en": "machen: ich mache"
+          }
+        },
+        {
+          "l1": "Where do you live?",
+          "l2": "Wo wohnst du?",
+          "hint": {
+            "en": "wohnen: du wohnst"
+          }
+        },
+        {
+          "l1": "She works in a hospital.",
+          "l2": "Sie arbeitet in einem Krankenhaus.",
+          "hint": {
+            "en": "arbeiten: sie arbeitet (extra -e)"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "du arbeitst",
+        "correct": "du arbeitest",
+        "why": {
+          "en": "Forgetting the extra -e before -st/-t in stems ending in -t or -d (e.g. 'du arbeitst' instead of 'du arbeitest')."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the 'du' form of 'wohnen'?"
+        },
+        "solution": "wohnst",
+        "accepted": [
+          "du wohnst"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "present_tense",
+        "regular_verbs"
+      ]
+    },
+    {
+      "id": "gr_a1_de_vrb_002",
+      "level": "A1",
+      "category": "sein_haben_werden",
+      "order": 10,
+      "title": {
+        "en": "Present tense: sein (to be)"
+      },
+      "summary": {
+        "en": "The irregular conjugation of the verb sein in the present tense."
+      },
+      "explanation": {
+        "en": "sein (to be) is the most important German verb and is completely irregular. Its forms must be memorised.\n\nPresent tense of sein (to be):\n- ich → bin\n- du → bist\n- er/sie/es → ist\n- wir → sind\n- ihr → seid\n- sie/Sie → sind"
+      },
+      "contrast": {
+        "en": "English uses am, is, are; German uses one verb - sein."
+      },
+      "examples": [
+        {
+          "l1": "I am a student.",
+          "l2": "Ich bin Student.",
+          "hint": {
+            "en": "ich bin"
+          }
+        },
+        {
+          "l1": "Are you tired?",
+          "l2": "Bist du müde?",
+          "hint": {
+            "en": "du bist"
+          }
+        },
+        {
+          "l1": "We are from Switzerland.",
+          "l2": "Wir sind aus der Schweiz.",
+          "hint": {
+            "en": "wir sind"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Ich habe 25 Jahre alt.",
+        "correct": "Ich bin 25 Jahre alt.",
+        "why": {
+          "en": "Using 'ich habe' instead of 'ich bin' for age or states — German uses sein for age: 'Ich bin 25 Jahre alt.'"
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Er ___ Arzt.'"
+        },
+        "solution": "ist",
+        "accepted": []
+      },
+      "tags": [
+        "sein_haben_werden",
+        "present_tense",
+        "sein"
+      ]
+    },
+    {
+      "id": "gr_a1_de_vrb_003",
+      "level": "A1",
+      "category": "sein_haben_werden",
+      "order": 20,
+      "title": {
+        "en": "Present tense: haben (to have)"
+      },
+      "summary": {
+        "en": "The irregular conjugation of the verb haben in the present tense."
+      },
+      "explanation": {
+        "en": "haben (to have) is irregular, especially in the du and er/sie/es forms, where the stem vowel changes and the -b- is dropped in du hast and er hat.\n\nPresent tense of haben (to have):\n- ich → habe\n- du → hast\n- er/sie/es → hat\n- wir → haben\n- ihr → habt\n- sie/Sie → haben"
+      },
+      "contrast": {
+        "en": "English says 'I am 25'; German uses haben for age."
+      },
+      "examples": [
+        {
+          "l1": "I have a question.",
+          "l2": "Ich habe eine Frage.",
+          "hint": {
+            "en": "ich habe"
+          }
+        },
+        {
+          "l1": "Do you have time?",
+          "l2": "Hast du Zeit?",
+          "hint": {
+            "en": "du hast"
+          }
+        },
+        {
+          "l1": "He has a dog.",
+          "l2": "Er hat einen Hund.",
+          "hint": {
+            "en": "er hat"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Ich habe 25.",
+        "correct": "Ich bin 25.",
+        "why": {
+          "en": "Saying 'ich habe' for age — use sein instead: 'Ich bin 25', not 'Ich habe 25'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the 'er' form of 'haben'?"
+        },
+        "solution": "hat",
+        "accepted": []
+      },
+      "tags": [
+        "sein_haben_werden",
+        "present_tense",
+        "haben_have"
+      ]
+    },
+    {
+      "id": "gr_a1_de_vrb_004",
+      "level": "A1",
+      "category": "sein_haben_werden",
+      "order": 30,
+      "title": {
+        "en": "Present tense: werden (to become)"
+      },
+      "summary": {
+        "en": "The irregular conjugation of the verb werden in the present tense."
+      },
+      "explanation": {
+        "en": "werden (to become/get) is irregular in the du and er/sie/es forms (du wirst, er wird). It is also used as an auxiliary for the future tense and the passive voice.\n\nPresent tense of werden (to become):\n- ich → werde\n- du → wirst\n- er/sie/es → wird\n- wir → werden\n- ihr → werdet\n- sie/Sie → werden"
+      },
+      "contrast": {
+        "en": "English become is one meaning; German werden never means simply 'to be'."
+      },
+      "examples": [
+        {
+          "l1": "I am becoming a teacher.",
+          "l2": "Ich werde Lehrer.",
+          "hint": {
+            "en": "ich werde"
+          }
+        },
+        {
+          "l1": "It is getting cold.",
+          "l2": "Es wird kalt.",
+          "hint": {
+            "en": "es wird"
+          }
+        },
+        {
+          "l1": "What do you want to become?",
+          "l2": "Was willst du werden?",
+          "hint": {
+            "en": "werden as infinitive"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Ich werde Arzt. (meaning: I am a doctor)",
+        "correct": "Ich werde Arzt. (meaning: I am becoming a doctor)",
+        "why": {
+          "en": "Confusing werden (to become) with sein (to be): 'Ich werde Arzt' means 'I am becoming a doctor', not 'I am a doctor'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the 'du' form of 'werden'?"
+        },
+        "solution": "wirst",
+        "accepted": []
+      },
+      "tags": [
+        "sein_haben_werden",
+        "present_tense",
+        "werden_become"
+      ]
+    },
+    {
+      "id": "gr_a1_de_vrb_005",
+      "level": "A1",
+      "category": "modal_verbs",
+      "order": 10,
+      "title": {
+        "en": "Modal verbs: overview"
+      },
+      "summary": {
+        "en": "How German modal verbs work and their shared conjugation pattern."
+      },
+      "explanation": {
+        "en": "German has six modal verbs: können (can), müssen (must/have to), dürfen (may/be allowed to), sollen (should/be supposed to), wollen (want to), and mögen (like to). A modal verb is always paired with a bare infinitive at the end of the clause: 'Ich kann gut schwimmen'. The singular forms have no -st or -t endings except in du/er, and the singular vowels often change.\n\nModal verbs in the present tense:\n- ich → kann → muss → darf → soll → will → mag\n- du → kannst → musst → darfst → sollst → willst → magst\n- er/sie/es → kann → muss → darf → soll → will → mag\n- wir → können → müssen → dürfen → sollen → wollen → mögen\n- ihr → könnt → müsst → dürft → sollt → wollt → mögt\n- sie/Sie → können → müssen → dürfen → sollen → wollen → mögen"
+      },
+      "contrast": {
+        "en": "English modals take a bare infinitive; German puts the infinitive at the end of the clause."
+      },
+      "examples": [
+        {
+          "l1": "I can swim.",
+          "l2": "Ich kann schwimmen.",
+          "hint": {
+            "en": "modal + infinitive at the end"
+          }
+        },
+        {
+          "l1": "We must go now.",
+          "l2": "Wir müssen jetzt gehen.",
+          "hint": {
+            "en": "wir müssen + infinitive"
+          }
+        },
+        {
+          "l1": "She wants to eat pizza.",
+          "l2": "Sie will Pizza essen.",
+          "hint": {
+            "en": "sie will + infinitive"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Ich schwimmen kann.",
+        "correct": "Ich kann schwimmen.",
+        "why": {
+          "en": "Putting the infinitive before the modal verb. In German, the infinitive always goes to the end of the clause: 'Ich kann schwimmen', not 'Ich schwimmen kann'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How would you say 'I can speak German'?"
+        },
+        "solution": "Ich kann Deutsch sprechen.",
+        "accepted": []
+      },
+      "tags": [
+        "modal_verbs",
+        "overview"
+      ]
+    },
+    {
+      "id": "gr_a1_de_vrb_006",
+      "level": "A1",
+      "category": "modal_verbs",
+      "order": 20,
+      "title": {
+        "en": "Modal verb: können (can/to be able to)"
+      },
+      "summary": {
+        "en": "Using können to express ability or possibility."
+      },
+      "explanation": {
+        "en": "können means 'can' or 'to be able to'. Use it to talk about abilities and possibilities. In the singular, the vowel changes from ö to a (ich kann, du kannst, er kann).\n\nPresent tense of können:\n- ich → kann\n- du → kannst\n- er/sie/es → kann\n- wir → können\n- ihr → könnt\n- sie/Sie → können"
+      },
+      "contrast": {
+        "en": "English can has one form; German können is conjugated per person."
+      },
+      "examples": [
+        {
+          "l1": "I can speak German.",
+          "l2": "Ich kann Deutsch sprechen.",
+          "hint": {
+            "en": "ich kann + infinitive"
+          }
+        },
+        {
+          "l1": "Can you help me?",
+          "l2": "Kannst du mir helfen?",
+          "hint": {
+            "en": "du kannst"
+          }
+        },
+        {
+          "l1": "We cannot come tomorrow.",
+          "l2": "Wir können morgen nicht kommen.",
+          "hint": {
+            "en": "negation: nicht before infinitive"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Ich kann Deutsch spreche.",
+        "correct": "Ich kann Deutsch sprechen.",
+        "why": {
+          "en": "Forgetting that the main verb stays in the infinitive at the end: 'Ich kann Deutsch sprechen', not 'Ich kann Deutsch spreche'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Translate: 'She can play the piano.'"
+        },
+        "solution": "Sie kann Klavier spielen.",
+        "accepted": []
+      },
+      "tags": [
+        "modal_verbs",
+        "modal_verb",
+        "können_can"
+      ]
+    },
+    {
+      "id": "gr_a1_de_vrb_007",
+      "level": "A1",
+      "category": "modal_verbs",
+      "order": 30,
+      "title": {
+        "en": "Modal verb: müssen (must/to have to)"
+      },
+      "summary": {
+        "en": "Using müssen to express obligation or necessity."
+      },
+      "explanation": {
+        "en": "müssen means 'must' or 'to have to'. Use it for obligations, rules, and necessities. The singular forms change the vowel from ü to u (ich muss, du musst, er muss).\n\nPresent tense of müssen:\n- ich → muss\n- du → musst\n- er/sie/es → muss\n- wir → müssen\n- ihr → müsst\n- sie/Sie → müssen"
+      },
+      "contrast": {
+        "en": "English 'must not' is a prohibition; German müssen nicht means 'do not have to'."
+      },
+      "examples": [
+        {
+          "l1": "I have to go home.",
+          "l2": "Ich muss nach Hause gehen.",
+          "hint": {
+            "en": "ich muss + infinitive"
+          }
+        },
+        {
+          "l1": "You must do your homework.",
+          "l2": "Du musst deine Hausaufgaben machen.",
+          "hint": {
+            "en": "du musst"
+          }
+        },
+        {
+          "l1": "We must not be late.",
+          "l2": "Wir dürfen nicht zu spät sein.",
+          "hint": {
+            "en": "note: 'must not' = dürfen nicht"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Du musst nicht rauchen. (meaning: you must not smoke)",
+        "correct": "Du darfst nicht rauchen. (meaning: you must not smoke)",
+        "why": {
+          "en": "English 'must not' (prohibition) is not 'müssen nicht' — use 'dürfen nicht' instead. 'Müssen nicht' means 'don't have to'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say 'I have to work'?"
+        },
+        "solution": "Ich muss arbeiten.",
+        "accepted": []
+      },
+      "tags": [
+        "modal_verbs",
+        "modal_verb",
+        "müssen_must"
+      ]
+    },
+    {
+      "id": "gr_a1_de_vrb_008",
+      "level": "A1",
+      "category": "modal_verbs",
+      "order": 40,
+      "title": {
+        "en": "Modal verb: dürfen (may/to be allowed to)"
+      },
+      "summary": {
+        "en": "Using dürfen to ask for or give permission."
+      },
+      "explanation": {
+        "en": "dürfen means 'may' or 'to be allowed to'. Use it for permission and prohibition (with nicht). The singular forms change the vowel from ü to a (ich darf, du darfst, er darf).\n\nPresent tense of dürfen:\n- ich → darf\n- du → darfst\n- er/sie/es → darf\n- wir → dürfen\n- ihr → dürft\n- sie/Sie → dürfen"
+      },
+      "contrast": {
+        "en": "English 'may/can' covers permission; German separates dürfen (permission) from können (ability)."
+      },
+      "examples": [
+        {
+          "l1": "May I come in?",
+          "l2": "Darf ich hereinkommen?",
+          "hint": {
+            "en": "darf ich + infinitive"
+          }
+        },
+        {
+          "l1": "You are not allowed to smoke here.",
+          "l2": "Sie dürfen hier nicht rauchen.",
+          "hint": {
+            "en": "prohibition: dürfen + nicht"
+          }
+        },
+        {
+          "l1": "Can I pay by card?",
+          "l2": "Darf ich mit Karte zahlen?",
+          "hint": {
+            "en": "polite request with dürfen"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Kann ich hier sitzen? (asking about ability)",
+        "correct": "Darf ich hier sitzen? (asking about permission)",
+        "why": {
+          "en": "Using 'können' instead of 'dürfen' for permission. 'Kann ich?' asks about ability; 'Darf ich?' asks about permission."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you ask 'May I sit here?'"
+        },
+        "solution": "Darf ich hier sitzen?",
+        "accepted": []
+      },
+      "tags": [
+        "modal_verbs",
+        "modal_verb",
+        "dürfen_may"
+      ]
+    },
+    {
+      "id": "gr_a1_de_vrb_009",
+      "level": "A1",
+      "category": "modal_verbs",
+      "order": 50,
+      "title": {
+        "en": "Modal verb: sollen (should/to be supposed to)"
+      },
+      "summary": {
+        "en": "Using sollen to give advice or talk about obligations set by others."
+      },
+      "explanation": {
+        "en": "sollen means 'should' or 'to be supposed to'. Use it for recommendations, instructions, and things others expect you to do. Its singular forms are regular (no vowel change): ich soll, du sollst, er soll.\n\nPresent tense of sollen:\n- ich → soll\n- du → sollst\n- er/sie/es → soll\n- wir → sollen\n- ihr → sollt\n- sie/Sie → sollen"
+      },
+      "contrast": {
+        "en": "English should covers advice; German sollen is an expectation from someone else."
+      },
+      "examples": [
+        {
+          "l1": "You should see a doctor.",
+          "l2": "Du sollst einen Arzt sehen.",
+          "hint": {
+            "en": "du sollst + infinitive"
+          }
+        },
+        {
+          "l1": "What should I do?",
+          "l2": "Was soll ich machen?",
+          "hint": {
+            "en": "soll ich"
+          }
+        },
+        {
+          "l1": "We are supposed to be there at 8.",
+          "l2": "Wir sollen um 8 Uhr dort sein.",
+          "hint": {
+            "en": "wir sollen"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Du willst das machen. (meaning: someone expects it)",
+        "correct": "Du sollst das machen. (meaning: someone expects it)",
+        "why": {
+          "en": "Confusing sollen (should, external expectation) with wollen (want). 'Du sollst' means someone expects it; 'du willst' means you want it."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Translate: 'I should learn more.'"
+        },
+        "solution": "Ich soll mehr lernen.",
+        "accepted": []
+      },
+      "tags": [
+        "modal_verbs",
+        "modal_verb",
+        "sollen_should"
+      ]
+    },
+    {
+      "id": "gr_a1_de_vrb_010",
+      "level": "A1",
+      "category": "modal_verbs",
+      "order": 60,
+      "title": {
+        "en": "Modal verb: wollen (want to)"
+      },
+      "summary": {
+        "en": "Using wollen to express strong intention or desire."
+      },
+      "explanation": {
+        "en": "wollen means 'want to'. Use it for intentions and desires. The singular forms are irregular: ich will, du willst, er will (the stem vowel changes from o to i).\n\nPresent tense of wollen:\n- ich → will\n- du → willst\n- er/sie/es → will\n- wir → wollen\n- ihr → wollt\n- sie/Sie → wollen"
+      },
+      "contrast": {
+        "en": "English 'want' vs 'would like'; German says wollen for wanting and möchten for polite requests."
+      },
+      "examples": [
+        {
+          "l1": "I want to go to Berlin.",
+          "l2": "Ich will nach Berlin fahren.",
+          "hint": {
+            "en": "ich will + infinitive"
+          }
+        },
+        {
+          "l1": "Do you want to come with us?",
+          "l2": "Willst du mit uns kommen?",
+          "hint": {
+            "en": "willst du"
+          }
+        },
+        {
+          "l1": "They want to buy a house.",
+          "l2": "Sie wollen ein Haus kaufen.",
+          "hint": {
+            "en": "sie wollen"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Ich will einen Kaffee.",
+        "correct": "Ich möchte einen Kaffee.",
+        "why": {
+          "en": "In polite requests, use möchten instead of wollen. 'Ich will einen Kaffee' sounds demanding; 'Ich möchte einen Kaffee' is polite."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say 'We want to eat'?"
+        },
+        "solution": "Wir wollen essen.",
+        "accepted": []
+      },
+      "tags": [
+        "modal_verbs",
+        "modal_verb",
+        "wollen_want"
+      ]
+    },
+    {
+      "id": "gr_a1_de_vrb_011",
+      "level": "A1",
+      "category": "modal_verbs",
+      "order": 70,
+      "title": {
+        "en": "Modal verb: mögen (like) and möchten (would like)"
+      },
+      "summary": {
+        "en": "Using mögen to express likes and möchten for polite requests."
+      },
+      "explanation": {
+        "en": "mögen means 'to like'. Its singular forms are irregular: ich mag, du magst, er mag. The subjunctive form möchten ('would like') is very common at A1 for polite requests and is conjugated like a modal: ich möchte, du möchtest, er möchte.\n\nPresent tense of mögen and möchten:\n- ich → mag → möchte\n- du → magst → möchtest\n- er/sie/es → mag → möchte\n- wir → mögen → möchten\n- ihr → mögt → möchtet\n- sie/Sie → mögen → möchten"
+      },
+      "contrast": {
+        "en": "English 'like' vs 'would like'; German uses mögen for likes and möchten for polite requests."
+      },
+      "examples": [
+        {
+          "l1": "I like chocolate.",
+          "l2": "Ich mag Schokolade.",
+          "hint": {
+            "en": "mögen + noun"
+          }
+        },
+        {
+          "l1": "I would like a coffee, please.",
+          "l2": "Ich möchte einen Kaffee, bitte.",
+          "hint": {
+            "en": "polite request with möchten"
+          }
+        },
+        {
+          "l1": "Would you like to dance?",
+          "l2": "Möchtest du tanzen?",
+          "hint": {
+            "en": "möchtest du + infinitive"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Ich will einen Tee.",
+        "correct": "Ich möchte einen Tee.",
+        "why": {
+          "en": "Using 'ich will' for polite requests. Use 'ich möchte' instead — it is much more polite."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you politely order 'a tea'?"
+        },
+        "solution": "Ich möchte einen Tee.",
+        "accepted": [
+          "Ich hätte gern einen Tee."
+        ]
+      },
+      "tags": [
+        "modal_verbs",
+        "modal_verb",
+        "mögen_like"
+      ]
+    },
+    {
+      "id": "gr_a1_de_vrb_012",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 20,
+      "title": {
+        "en": "Perfect tense: verbs with haben"
+      },
+      "summary": {
+        "en": "How to form the perfect tense with haben for most German verbs."
+      },
+      "explanation": {
+        "en": "The perfect tense (Perfekt) is the main past tense in spoken German. Most verbs form it with the present tense of haben + the past participle (Partizip II) at the end of the clause. Regular participles are formed with ge- + stem + -t (machen → gemacht). Irregular participles usually end in -en and often change the stem vowel (sprechen → gesprochen, lesen → gelesen).\n\nPerfect tense with haben:\n- ich → habe → Ich habe gearbeitet.\n- du → hast → Du hast gespielt.\n- er/sie/es → hat → Er hat gelesen.\n- wir → haben → Wir haben gegessen.\n- ihr → habt → Ihr habt geschlafen.\n- sie/Sie → haben → Sie haben gewohnt."
+      },
+      "contrast": {
+        "en": "English often uses a simple past; German tells the past with haben plus a participle at the end."
+      },
+      "examples": [
+        {
+          "l1": "I worked yesterday.",
+          "l2": "Ich habe gestern gearbeitet.",
+          "hint": {
+            "en": "regular participle: ge- + arbeit + -et"
+          }
+        },
+        {
+          "l1": "Have you read the book?",
+          "l2": "Hast du das Buch gelesen?",
+          "hint": {
+            "en": "irregular participle: gelesen"
+          }
+        },
+        {
+          "l1": "We ate pizza.",
+          "l2": "Wir haben Pizza gegessen.",
+          "hint": {
+            "en": "irregular participle: gegessen"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Ich gearbeitet habe.",
+        "correct": "Ich habe gearbeitet.",
+        "why": {
+          "en": "Putting the participle before the auxiliary verb. The participle goes at the end: 'Ich habe gearbeitet', not 'Ich gearbeitet habe'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the past participle of 'machen'?"
+        },
+        "solution": "gemacht",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "perfect_tense",
+        "verbs_haben"
+      ]
+    },
+    {
+      "id": "gr_a1_de_vrb_013",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 30,
+      "title": {
+        "en": "Perfect tense: verbs with sein"
+      },
+      "summary": {
+        "en": "How to form the perfect tense with sein for verbs of movement and change of state."
+      },
+      "explanation": {
+        "en": "A small group of verbs form the perfect tense with sein instead of haben. These are mainly verbs of movement (gehen, fahren, fliegen, kommen) and change of state (werden, einschlafen), plus the verb bleiben (to stay). The participle goes at the end of the clause.\n\nPerfect tense with sein:\n- ich → bin → Ich bin gefahren.\n- du → bist → Du bist gegangen.\n- er/sie/es → ist → Er ist gekommen.\n- wir → sind → Wir sind geflogen.\n- ihr → seid → Ihr seid geblieben.\n- sie/Sie → sind → Sie sind aufgewacht."
+      },
+      "contrast": {
+        "en": "English 'have gone' uses have; German verbs of movement use sein."
+      },
+      "examples": [
+        {
+          "l1": "I went to Berlin.",
+          "l2": "Ich bin nach Berlin gefahren.",
+          "hint": {
+            "en": "movement verb: fahren → gefahren"
+          }
+        },
+        {
+          "l1": "She came home late.",
+          "l2": "Sie ist spät nach Hause gekommen.",
+          "hint": {
+            "en": "movement verb: kommen → gekommen"
+          }
+        },
+        {
+          "l1": "We stayed at home.",
+          "l2": "Wir sind zu Hause geblieben.",
+          "hint": {
+            "en": "bleiben → geblieben"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Ich habe nach Berlin gefahren.",
+        "correct": "Ich bin nach Berlin gefahren.",
+        "why": {
+          "en": "Using haben with movement verbs. 'Ich habe nach Berlin gefahren' is wrong; use 'Ich bin nach Berlin gefahren'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which auxiliary: 'Ich ___ nach Hause gegangen'?"
+        },
+        "solution": "bin",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "perfect_tense",
+        "verbs_sein"
+      ]
+    },
+    {
+      "id": "gr_a1_de_vrb_014",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 40,
+      "title": {
+        "en": "Preterite: sein and haben"
+      },
+      "summary": {
+        "en": "The simple past (preterite) forms of sein and haben."
+      },
+      "explanation": {
+        "en": "The preterite (Präteritum) is mainly used in written German, but the preterite forms of sein (war) and haben (hatte) are also common in spoken German. They are irregular and must be memorised.\n\nPreterite of sein and haben:\n- ich → war → hatte\n- du → warst → hattest\n- er/sie/es → war → hatte\n- wir → waren → hatten\n- ihr → wart → hattet\n- sie/Sie → waren → hatten"
+      },
+      "contrast": {
+        "en": "English was/had; German uses war/hatte, and in speech war is preferred over bin gewesen."
+      },
+      "examples": [
+        {
+          "l1": "I was at home yesterday.",
+          "l2": "Ich war gestern zu Hause.",
+          "hint": {
+            "en": "war = preterite of sein"
+          }
+        },
+        {
+          "l1": "She had a good idea.",
+          "l2": "Sie hatte eine gute Idee.",
+          "hint": {
+            "en": "hatte = preterite of haben"
+          }
+        },
+        {
+          "l1": "We were in Italy.",
+          "l2": "Wir waren in Italien.",
+          "hint": {
+            "en": "waren = preterite of sein (wir)"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Ich bin gewesen. (in spoken German)",
+        "correct": "Ich war. (in spoken German)",
+        "why": {
+          "en": "Using 'ich bin gewesen' in speech when 'ich war' is more natural. Both are correct, but 'war' is preferred in spoken German."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the preterite of 'haben' for 'du'?"
+        },
+        "solution": "hattest",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "preterite_sein",
+        "haben"
+      ]
+    },
+    {
+      "id": "gr_a1_de_vrb_015",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 50,
+      "title": {
+        "en": "Preterite: modal verbs"
+      },
+      "summary": {
+        "en": "The simple past forms of the six German modal verbs."
+      },
+      "explanation": {
+        "en": "Modal verbs use the preterite in both spoken and written German (the perfect tense is rare for modals). The preterite forms are: konnte, musste, durfte, sollte, wollte, mochte. Note that the umlaut is dropped in konnte, musste, durfte, mochte.\n\nPreterite of modal verbs:\n- ich → konnte → musste → durfte → sollte → wollte → mochte\n- du → konntest → musstest → durftest → solltest → wolltest → mochtest\n- er/sie/es → konnte → musste → durfte → sollte → wollte → mochte\n- wir → konnten → mussten → durften → sollten → wollten → mochten\n- ihr → konntet → musstet → durftet → solltet → wolltet → mochtet\n- sie/Sie → konnten → mussten → durften → sollten → wollten → mochten"
+      },
+      "contrast": {
+        "en": "English could; German prefers the preterite konnte over the perfect with modals."
+      },
+      "examples": [
+        {
+          "l1": "I could not come yesterday.",
+          "l2": "Ich konnte gestern nicht kommen.",
+          "hint": {
+            "en": "konnte + infinitive"
+          }
+        },
+        {
+          "l1": "We had to wait.",
+          "l2": "Wir mussten warten.",
+          "hint": {
+            "en": "mussten + infinitive"
+          }
+        },
+        {
+          "l1": "She wanted to travel.",
+          "l2": "Sie wollte reisen.",
+          "hint": {
+            "en": "wollte + infinitive"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Ich habe kommen können.",
+        "correct": "Ich konnte kommen.",
+        "why": {
+          "en": "Using the perfect tense for modals. 'Ich habe kommen können' is grammatically possible but uncommon; use 'Ich konnte kommen' instead."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the preterite of 'können' for 'ich'?"
+        },
+        "solution": "konnte",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "preterite_modal",
+        "verbs"
+      ]
+    },
+    {
+      "id": "gr_a1_de_dec_001",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 10,
+      "title": {
+        "en": "Definite articles: nominative"
+      },
+      "summary": {
+        "en": "The definite articles der, die, das in the nominative case."
+      },
+      "explanation": {
+        "en": "German nouns have three genders: masculine (der), feminine (die), and neuter (das). In the plural, the article is always die. The nominative case is used for the subject of a sentence.\n\nDefinite articles in the nominative:\n- Masculine → der → die\n- Feminine → die → die\n- Neuter → das → die"
+      },
+      "contrast": {
+        "en": "English has one 'the'; German has der, die, das by grammatical gender."
+      },
+      "examples": [
+        {
+          "l1": "The man is tall.",
+          "l2": "Der Mann ist groß.",
+          "hint": {
+            "en": "masculine: der"
+          }
+        },
+        {
+          "l1": "The woman is nice.",
+          "l2": "Die Frau ist nett.",
+          "hint": {
+            "en": "feminine: die"
+          }
+        },
+        {
+          "l1": "The child is small.",
+          "l2": "Das Kind ist klein.",
+          "hint": {
+            "en": "neuter: das"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Die Mädchen (singular)",
+        "correct": "Das Mädchen (singular)",
+        "why": {
+          "en": "Assuming the gender of a German noun matches the natural gender. 'Das Mädchen' (the girl) is neuter, not feminine."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the nominative article for 'Buch' (book)?"
+        },
+        "solution": "das",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "definite_articles",
+        "nominative"
+      ]
+    },
+    {
+      "id": "gr_a1_de_dec_002",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 20,
+      "title": {
+        "en": "Definite articles: accusative"
+      },
+      "summary": {
+        "en": "The definite articles in the accusative case."
+      },
+      "explanation": {
+        "en": "The accusative case marks the direct object of a sentence. Only the masculine article changes: der → den. Feminine (die), neuter (das), and plural (die) remain unchanged.\n\nDefinite articles in the accusative:\n- Masculine → der → den\n- Feminine → die → die\n- Neuter → das → das\n- Plural → die → die"
+      },
+      "contrast": {
+        "en": "English 'the' never changes; German der becomes den in the accusative (masculine)."
+      },
+      "examples": [
+        {
+          "l1": "I see the man.",
+          "l2": "Ich sehe den Mann.",
+          "hint": {
+            "en": "masculine accusative: den"
+          }
+        },
+        {
+          "l1": "I see the woman.",
+          "l2": "Ich sehe die Frau.",
+          "hint": {
+            "en": "feminine: no change"
+          }
+        },
+        {
+          "l1": "I see the child.",
+          "l2": "Ich sehe das Kind.",
+          "hint": {
+            "en": "neuter: no change"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Ich sehe der Mann.",
+        "correct": "Ich sehe den Mann.",
+        "why": {
+          "en": "Forgetting that the masculine article changes to den in the accusative: 'Ich sehe der Mann' is wrong."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Ich kaufe ___ Apfel.' (der Apfel)"
+        },
+        "solution": "den",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "definite_articles",
+        "accusative"
+      ]
+    },
+    {
+      "id": "gr_a1_de_dec_003",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 30,
+      "title": {
+        "en": "Definite articles: dative"
+      },
+      "summary": {
+        "en": "The definite articles in the dative case."
+      },
+      "explanation": {
+        "en": "The dative case marks the indirect object (the receiver of an action). All genders change in the dative: der → dem, die → der, das → dem, and plural die → den (with an -n added to the noun if possible).\n\nDefinite articles in the dative:\n- Masculine → der → den → dem\n- Feminine → die → die → der\n- Neuter → das → das → dem\n- Plural → die → die → den (+n)"
+      },
+      "contrast": {
+        "en": "English has no case endings; German adds -n to plural nouns in the dative."
+      },
+      "examples": [
+        {
+          "l1": "I give the man the book.",
+          "l2": "Ich gebe dem Mann das Buch.",
+          "hint": {
+            "en": "masculine dative: dem"
+          }
+        },
+        {
+          "l1": "I help the woman.",
+          "l2": "Ich helfe der Frau.",
+          "hint": {
+            "en": "feminine dative: der"
+          }
+        },
+        {
+          "l1": "I give the children a gift.",
+          "l2": "Ich gebe den Kindern ein Geschenk.",
+          "hint": {
+            "en": "plural dative: den + n"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "mit den Kinder",
+        "correct": "mit den Kindern",
+        "why": {
+          "en": "Forgetting to add -n to plural nouns in the dative: 'den Kinder' is wrong; it must be 'den Kindern'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Ich gebe ___ Frau das Buch.' (die Frau)"
+        },
+        "solution": "der",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "definite_articles",
+        "dative"
+      ]
+    },
+    {
+      "id": "gr_a1_de_dec_004",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 40,
+      "title": {
+        "en": "Indefinite articles: nominative and accusative"
+      },
+      "summary": {
+        "en": "The indefinite articles ein/eine/ein in the nominative and accusative."
+      },
+      "explanation": {
+        "en": "The indefinite article (a/an) is ein for masculine and neuter, eine for feminine. In the accusative, only the masculine changes: ein → einen. Feminine (eine) and neuter (ein) stay the same.\n\nIndefinite articles in nominative and accusative:\n- Masculine → ein → einen\n- Feminine → eine → eine\n- Neuter → ein → ein\n- Plural → keine (no article) → keine"
+      },
+      "contrast": {
+        "en": "English a/an never changes; German ein becomes einen in the accusative (masculine)."
+      },
+      "examples": [
+        {
+          "l1": "That is a man.",
+          "l2": "Das ist ein Mann.",
+          "hint": {
+            "en": "masculine nominative: ein"
+          }
+        },
+        {
+          "l1": "I see a man.",
+          "l2": "Ich sehe einen Mann.",
+          "hint": {
+            "en": "masculine accusative: einen"
+          }
+        },
+        {
+          "l1": "I have a question.",
+          "l2": "Ich habe eine Frage.",
+          "hint": {
+            "en": "feminine: eine (no change)"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Ich sehe ein Mann.",
+        "correct": "Ich sehe einen Mann.",
+        "why": {
+          "en": "Forgetting that the masculine indefinite article changes to einen in the accusative: 'Ich sehe ein Mann' is wrong."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Ich kaufe ___ Tisch.' (der Tisch)"
+        },
+        "solution": "einen",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "indefinite_articles",
+        "nominative_accusative"
+      ]
+    },
+    {
+      "id": "gr_a1_de_dec_005",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 10,
+      "title": {
+        "en": "Personal pronouns: nominative"
+      },
+      "summary": {
+        "en": "The subject pronouns in German."
+      },
+      "explanation": {
+        "en": "The nominative personal pronouns are used as the subject of a sentence. Note that er (he), sie (she/they), and es (it) depend on the grammatical gender of the noun.\n\nPersonal pronouns in the nominative:\n- 1st → ich (I) → wir (we)\n- 2nd (informal) → du (you) → ihr (you all)\n- 3rd → er/sie/es (he/she/it) → sie (they)\n- 2nd (formal) → Sie (you) → Sie (you)"
+      },
+      "contrast": {
+        "en": "English 'it' covers all things; German uses er, sie, es by the noun's gender."
+      },
+      "examples": [
+        {
+          "l1": "I am a student.",
+          "l2": "Ich bin Student.",
+          "hint": {
+            "en": "ich = I"
+          }
+        },
+        {
+          "l1": "Where are you from?",
+          "l2": "Woher kommst du?",
+          "hint": {
+            "en": "du = informal you"
+          }
+        },
+        {
+          "l1": "They live in Munich.",
+          "l2": "Sie wohnen in München.",
+          "hint": {
+            "en": "sie = they"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Die Tür? Es ist offen.",
+        "correct": "Die Tür? Sie ist offen.",
+        "why": {
+          "en": "Using 'es' for a feminine noun. 'Die Tür' (door) is feminine, so refer to it with 'sie', not 'es'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which pronoun replaces 'der Mann'?"
+        },
+        "solution": "er",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "personal_pronouns",
+        "nominative"
+      ]
+    },
+    {
+      "id": "gr_a1_de_dec_006",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 20,
+      "title": {
+        "en": "Personal pronouns: accusative"
+      },
+      "summary": {
+        "en": "The direct object pronouns in German."
+      },
+      "explanation": {
+        "en": "The accusative personal pronouns replace the direct object. They are: mich, dich, ihn/sie/es, uns, euch, sie/Sie.\n\nPersonal pronouns in the accusative:\n- 1st singular → ich → mich\n- 2nd singular → du → dich\n- 3rd singular → er/sie/es → ihn/sie/es\n- 1st plural → wir → uns\n- 2nd plural → ihr → euch\n- 3rd plural → sie → sie\n- formal → Sie → Sie"
+      },
+      "contrast": {
+        "en": "English him is one form; German uses ihn (accusative) or ihm (dative)."
+      },
+      "examples": [
+        {
+          "l1": "Do you love me?",
+          "l2": "Liebst du mich?",
+          "hint": {
+            "en": "mich = me"
+          }
+        },
+        {
+          "l1": "I see him.",
+          "l2": "Ich sehe ihn.",
+          "hint": {
+            "en": "ihn = him"
+          }
+        },
+        {
+          "l1": "I call you.",
+          "l2": "Ich rufe dich an.",
+          "hint": {
+            "en": "dich = informal you"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Ich helfe ihn.",
+        "correct": "Ich helfe ihm.",
+        "why": {
+          "en": "Confusing 'ihn' (him) with 'ihm' (to him, dative). 'Ich sehe ihn' (accusative) vs. 'Ich helfe ihm' (dative)."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Replace 'den Mann' with a pronoun in 'Ich sehe den Mann'."
+        },
+        "solution": "Ich sehe ihn.",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "personal_pronouns",
+        "accusative"
+      ]
+    },
+    {
+      "id": "gr_a1_de_dec_007",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 30,
+      "title": {
+        "en": "Personal pronouns: dative"
+      },
+      "summary": {
+        "en": "The indirect object pronouns in German."
+      },
+      "explanation": {
+        "en": "The dative personal pronouns replace the indirect object. They are: mir, dir, ihm/ihr/ihm, uns, euch, ihnen/Ihnen.\n\nPersonal pronouns in the dative:\n- 1st singular → ich → mich → mir\n- 2nd singular → du → dich → dir\n- 3rd singular → er/sie/es → ihn/sie/es → ihm/ihr/ihm\n- 1st plural → wir → uns → uns\n- 2nd plural → ihr → euch → euch\n- 3rd plural → sie → sie → ihnen\n- formal → Sie → Sie → Ihnen"
+      },
+      "contrast": {
+        "en": "English 'me' is one form; German uses mich (accusative) or mir (dative) by the verb."
+      },
+      "examples": [
+        {
+          "l1": "Can you help me?",
+          "l2": "Kannst du mir helfen?",
+          "hint": {
+            "en": "mir = to me (dative)"
+          }
+        },
+        {
+          "l1": "I give him the book.",
+          "l2": "Ich gebe ihm das Buch.",
+          "hint": {
+            "en": "ihm = to him"
+          }
+        },
+        {
+          "l1": "The teacher gives us homework.",
+          "l2": "Der Lehrer gibt uns Hausaufgaben.",
+          "hint": {
+            "en": "uns = to us (same as accusative)"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Kannst du mich helfen?",
+        "correct": "Kannst du mir helfen?",
+        "why": {
+          "en": "Using 'mich' instead of 'mir' with dative verbs like helfen, danken, gefallen: 'Kannst du mich helfen?' is wrong; it must be 'Kannst du mir helfen?'"
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Das Buch gefällt ___ (I).'"
+        },
+        "solution": "mir",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "personal_pronouns",
+        "dative"
+      ]
+    },
+    {
+      "id": "gr_a1_de_dec_008",
+      "level": "A1",
+      "category": "adjectives_adverbs",
+      "order": 10,
+      "title": {
+        "en": "Adjective declension with definite article"
+      },
+      "summary": {
+        "en": "How adjectives change after der/die/das."
+      },
+      "explanation": {
+        "en": "When an adjective comes before a noun with a definite article, it takes 'weak' endings: -e in the nominative singular (all genders) and in the accusative feminine and neuter; -en in all other cases (accusative masculine, all dative forms, and all plural forms).\n\nAdjective declension after definite article:\n- Nominative → der gute Mann → die gute Frau → das gute Kind → die guten Kinder\n- Accusative → den guten Mann → die gute Frau → das gute Kind → die guten Kinder\n- Dative → dem guten Mann → der guten Frau → dem guten Kind → den guten Kindern"
+      },
+      "contrast": {
+        "en": "English adjectives never change; German adjectives take -en after dem, der, den."
+      },
+      "examples": [
+        {
+          "l1": "The good man is here.",
+          "l2": "Der gute Mann ist hier.",
+          "hint": {
+            "en": "nominative masculine: -e"
+          }
+        },
+        {
+          "l1": "I see the good man.",
+          "l2": "Ich sehe den guten Mann.",
+          "hint": {
+            "en": "accusative masculine: -en"
+          }
+        },
+        {
+          "l1": "I help the good woman.",
+          "l2": "Ich helfe der guten Frau.",
+          "hint": {
+            "en": "dative feminine: -en"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "dem gute Mann",
+        "correct": "dem guten Mann",
+        "why": {
+          "en": "Using -e in the dative instead of -en. After dem/der/den, adjectives always end in -en: 'dem guten Mann', not 'dem gute Mann'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Ich sehe ___ alten Mann.' (der alte Mann)"
+        },
+        "solution": "den",
+        "accepted": []
+      },
+      "tags": [
+        "adjectives_adverbs",
+        "adjective_declension",
+        "definite_article"
+      ]
+    },
+    {
+      "id": "gr_a1_de_dec_009",
+      "level": "A1",
+      "category": "adjectives_adverbs",
+      "order": 20,
+      "title": {
+        "en": "Adjective declension with indefinite article"
+      },
+      "summary": {
+        "en": "How adjectives change after ein/eine/ein."
+      },
+      "explanation": {
+        "en": "After an indefinite article (ein/eine/ein), adjectives take 'mixed' endings. The adjective must show the gender that ein does not: nominative masculine -er (ein guter Mann), nominative/accusative neuter -es (ein gutes Kind), nominative/accusative feminine -e (eine gute Frau). All dative and plural forms end in -en.\n\nAdjective declension after indefinite article:\n- Nominative → ein guter Mann → eine gute Frau → ein gutes Kind\n- Accusative → einen guten Mann → eine gute Frau → ein gutes Kind\n- Dative → einem guten Mann → einer guten Frau → einem guten Kind"
+      },
+      "contrast": {
+        "en": "English 'a good man' has no ending; German marks gender and case on the adjective."
+      },
+      "examples": [
+        {
+          "l1": "That is a good man.",
+          "l2": "Das ist ein guter Mann.",
+          "hint": {
+            "en": "nominative masculine: -er"
+          }
+        },
+        {
+          "l1": "I have a good idea.",
+          "l2": "Ich habe eine gute Idee.",
+          "hint": {
+            "en": "feminine: -e"
+          }
+        },
+        {
+          "l1": "I see a good child.",
+          "l2": "Ich sehe ein gutes Kind.",
+          "hint": {
+            "en": "neuter: -es"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "ein gute Mann",
+        "correct": "ein guter Mann",
+        "why": {
+          "en": "Forgetting the -er ending for nominative masculine: 'ein gute Mann' is wrong; it must be 'ein guter Mann'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which is correct: 'ein schöner Haus', 'ein schönes Haus', or 'ein schöne Haus'?"
+        },
+        "solution": "ein schönes Haus",
+        "accepted": []
+      },
+      "tags": [
+        "adjectives_adverbs",
+        "adjective_declension",
+        "indefinite_article"
+      ]
+    },
+    {
+      "id": "gr_a1_de_prp_001",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 10,
+      "title": {
+        "en": "Prepositions with dative"
+      },
+      "summary": {
+        "en": "Prepositions that always take the dative case."
+      },
+      "explanation": {
+        "en": "The following prepositions always take the dative case: aus (from/out of), bei (at/near/with), mit (with), nach (after/to), seit (since/for), von (from/of), zu (to/at). Memorise them as a group.\n\nDative prepositions:\n- aus → from/out of → Ich komme aus der Schweiz.\n- bei → at/near/with → Ich wohne bei meinen Eltern.\n- mit → with → Ich fahre mit dem Bus.\n- nach → after/to → Nach dem Essen gehe ich spazieren.\n- seit → since/for → Ich lerne seit einem Jahr Deutsch.\n- von → from/of → Das ist das Buch von dem Lehrer.\n- zu → to/at → Ich gehe zu der Arbeit."
+      },
+      "contrast": {
+        "en": "English 'with, to, from' take no case; German mit, zu, nach, aus, von, bei always take the dative."
+      },
+      "examples": [
+        {
+          "l1": "I come from Switzerland.",
+          "l2": "Ich komme aus der Schweiz.",
+          "hint": {
+            "en": "aus + dative: der Schweiz"
+          }
+        },
+        {
+          "l1": "I travel by bus.",
+          "l2": "Ich fahre mit dem Bus.",
+          "hint": {
+            "en": "mit + dative: dem Bus"
+          }
+        },
+        {
+          "l1": "I have been learning German for a year.",
+          "l2": "Ich lerne seit einem Jahr Deutsch.",
+          "hint": {
+            "en": "seit + dative: einem Jahr"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "mit den Bus",
+        "correct": "mit dem Bus",
+        "why": {
+          "en": "Using the accusative after these prepositions. 'mit dem Bus' (dative) is correct, not 'mit den Bus'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Ich gehe ___ Arzt.' (zu + der Arzt)"
+        },
+        "solution": "zum",
+        "accepted": [
+          "zu dem"
+        ]
+      },
+      "tags": [
+        "prepositions",
+        "prepositions_dative"
+      ]
+    },
+    {
+      "id": "gr_a1_de_prp_002",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 20,
+      "title": {
+        "en": "Prepositions with accusative"
+      },
+      "summary": {
+        "en": "Prepositions that always take the accusative case."
+      },
+      "explanation": {
+        "en": "The following prepositions always take the accusative case: durch (through), für (for), gegen (against/around), ohne (without), um (around/at). Memorise them as a group.\n\nAccusative prepositions:\n- durch → through → Wir gehen durch den Park.\n- für → for → Das Geschenk ist für dich.\n- gegen → against/around → Ich bin gegen den Plan.\n- ohne → without → Ich trinke Kaffee ohne Zucker.\n- um → around/at → Der Kurs beginnt um acht Uhr."
+      },
+      "contrast": {
+        "en": "English 'for' is invariable; German für, ohne, gegen, durch, um always take the accusative."
+      },
+      "examples": [
+        {
+          "l1": "This gift is for you.",
+          "l2": "Das Geschenk ist für dich.",
+          "hint": {
+            "en": "für + accusative: dich"
+          }
+        },
+        {
+          "l1": "We walk through the park.",
+          "l2": "Wir gehen durch den Park.",
+          "hint": {
+            "en": "durch + accusative: den Park"
+          }
+        },
+        {
+          "l1": "I drink coffee without sugar.",
+          "l2": "Ich trinke Kaffee ohne Zucker.",
+          "hint": {
+            "en": "ohne + accusative: Zucker (no article)"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "für dem Kind",
+        "correct": "für das Kind",
+        "why": {
+          "en": "Using the dative after für. 'für dem Kind' is wrong; it must be 'für das Kind' (accusative)."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Das ist ___ meinen Vater.' (für)"
+        },
+        "solution": "für",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions",
+        "prepositions_accusative"
+      ]
+    },
+    {
+      "id": "gr_a1_de_prp_003",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 30,
+      "title": {
+        "en": "Two-way prepositions (Wechselpräpositionen)"
+      },
+      "summary": {
+        "en": "Prepositions that take accusative for motion and dative for location."
+      },
+      "explanation": {
+        "en": "The following prepositions can take either the accusative or the dative: an (on/at), auf (on), in (in/to), über (over/about), unter (under), vor (in front of), hinter (behind), neben (next to), zwischen (between). Use the accusative for motion/direction (wohin? — where to?) and the dative for location/position (wo? — where?).\n\nTwo-way prepositions: motion vs. location:\n- an → Ich gehe an den See. → Ich bin am See.\n- auf → Ich lege das Buch auf den Tisch. → Das Buch liegt auf dem Tisch.\n- in → Ich gehe in die Stadt. → Ich bin in der Stadt.\n- über → Ich hänge das Bild über das Sofa. → Das Bild hängt über dem Sofa.\n- unter → Ich stelle den Koffer unter den Tisch. → Der Koffer steht unter dem Tisch.\n- vor → Ich stelle das Auto vor das Haus. → Das Auto steht vor dem Haus.\n- hinter → Ich gehe hinter das Haus. → Ich bin hinter dem Haus.\n- neben → Ich setze mich neben den Mann. → Ich sitze neben dem Mann.\n- zwischen → Ich stelle mich zwischen die Leute. → Ich stehe zwischen den Leuten."
+      },
+      "contrast": {
+        "en": "English in/on never change; German switches between accusative (motion) and dative (location)."
+      },
+      "examples": [
+        {
+          "l1": "I am going into the city.",
+          "l2": "Ich gehe in die Stadt.",
+          "hint": {
+            "en": "motion → accusative: die Stadt"
+          }
+        },
+        {
+          "l1": "I am in the city.",
+          "l2": "Ich bin in der Stadt.",
+          "hint": {
+            "en": "location → dative: der Stadt"
+          }
+        },
+        {
+          "l1": "The book is on the table.",
+          "l2": "Das Buch liegt auf dem Tisch.",
+          "hint": {
+            "en": "location → dative: dem Tisch"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Ich gehe auf den Weg. (meaning: I walk on the path)",
+        "correct": "Ich gehe auf dem Weg. (meaning: I walk on the path)",
+        "why": {
+          "en": "Choosing the case by the verb rather than by the meaning. Even 'gehen' can take the dative if it describes a location: 'Ich gehe auf dem Weg' (I walk on the path)."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Ich lege das Buch ___ Tisch.' (auf + der Tisch)"
+        },
+        "solution": "auf den",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions",
+        "two_way",
+        "prepositions_wechselpräpositionen"
+      ]
+    },
+    {
+      "id": "gr_a1_de_syn_001",
+      "level": "A1",
+      "category": "sentence_structure",
+      "order": 10,
+      "title": {
+        "en": "Statements: verb-second (V2) word order"
+      },
+      "summary": {
+        "en": "In German statements, the conjugated verb is always in position 2."
+      },
+      "explanation": {
+        "en": "In a German declarative sentence, the conjugated verb is always in the second position. The subject is usually in position 1, but if another element (an adverb, a prepositional phrase, an object) is placed first for emphasis, the subject moves to position 3, after the verb.\n\nV2 word order patterns:\n- Ich → spiele → gern → Fußball.\n- Gestern → habe → ich → Fußball gespielt.\n- In Berlin → wohnt → meine Schwester → .\n- Das Buch → lese → ich → jeden Abend."
+      },
+      "contrast": {
+        "en": "English keeps subject-verb-object; German keeps the verb in position 2 whatever comes first."
+      },
+      "examples": [
+        {
+          "l1": "I play football.",
+          "l2": "Ich spiele Fußball.",
+          "hint": {
+            "en": "subject in position 1"
+          }
+        },
+        {
+          "l1": "Yesterday I played football.",
+          "l2": "Gestern habe ich Fußball gespielt.",
+          "hint": {
+            "en": "time expression first → verb second → subject third"
+          }
+        },
+        {
+          "l1": "In Berlin lives my sister.",
+          "l2": "In Berlin wohnt meine Schwester.",
+          "hint": {
+            "en": "place first → verb second → subject third"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Gestern ich habe Fußball gespielt.",
+        "correct": "Gestern habe ich Fußball gespielt.",
+        "why": {
+          "en": "Keeping the subject in position 1 after a fronted element: 'Gestern ich habe Fußball gespielt' is wrong. The verb must stay in position 2."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Correct the word order: 'Heute ich gehe ins Kino.'"
+        },
+        "solution": "Heute gehe ich ins Kino.",
+        "accepted": []
+      },
+      "tags": [
+        "sentence_structure",
+        "statements_verb",
+        "second_word"
+      ]
+    },
+    {
+      "id": "gr_a1_de_syn_002",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 10,
+      "title": {
+        "en": "Yes/no questions: verb-first (V1) word order"
+      },
+      "summary": {
+        "en": "In yes/no questions, the conjugated verb moves to position 1."
+      },
+      "explanation": {
+        "en": "To form a yes/no question, move the conjugated verb to position 1, followed by the subject and the rest of the sentence. The intonation rises at the end.\n\nV1 word order for yes/no questions:\n- Spielst → du → Fußball?\n- Hast → du → Zeit?\n- Wohnst → du → in Berlin?\n- Kannst → du → mir helfen?"
+      },
+      "contrast": {
+        "en": "English adds do/does; German moves the verb to position 1."
+      },
+      "examples": [
+        {
+          "l1": "Do you play football?",
+          "l2": "Spielst du Fußball?",
+          "hint": {
+            "en": "verb first: spielst"
+          }
+        },
+        {
+          "l1": "Do you have time?",
+          "l2": "Hast du Zeit?",
+          "hint": {
+            "en": "verb first: hast"
+          }
+        },
+        {
+          "l1": "Can you help me?",
+          "l2": "Kannst du mir helfen?",
+          "hint": {
+            "en": "modal first: kannst"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Do du spielst?",
+        "correct": "Spielst du?",
+        "why": {
+          "en": "Adding 'do' as an auxiliary. German has no 'do'-support: 'Do you play?' is simply 'Spielst du?'"
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Turn 'Du wohnst in Berlin' into a yes/no question."
+        },
+        "solution": "Wohnst du in Berlin?",
+        "accepted": []
+      },
+      "tags": [
+        "questions_negation",
+        "yes_questions",
+        "verb_first"
+      ]
+    },
+    {
+      "id": "gr_a1_de_syn_003",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 20,
+      "title": {
+        "en": "W-questions: question word + verb + subject"
+      },
+      "summary": {
+        "en": "In W-questions, the question word occupies position 1 and the verb position 2."
+      },
+      "explanation": {
+        "en": "W-questions begin with a question word (wer, was, wo, wann, wie, warum, woher, wohin). The question word is in position 1, the conjugated verb in position 2, and the subject in position 3.\n\nW-question word order:\n- Wo → wohnst → du → ?\n- Was → machst → du → ?\n- Wann → kommst → du → ?\n- Warum → lernst → du → Deutsch?\n- Woher → kommst → du → ?"
+      },
+      "contrast": {
+        "en": "English W-questions need do-support; German puts the verb right after the W-word."
+      },
+      "examples": [
+        {
+          "l1": "Where do you live?",
+          "l2": "Wo wohnst du?",
+          "hint": {
+            "en": "wo + verb + subject"
+          }
+        },
+        {
+          "l1": "What are you doing?",
+          "l2": "Was machst du?",
+          "hint": {
+            "en": "was + verb + subject"
+          }
+        },
+        {
+          "l1": "Where are you from?",
+          "l2": "Woher kommst du?",
+          "hint": {
+            "en": "woher + verb + subject"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Wo du wohnst?",
+        "correct": "Wo wohnst du?",
+        "why": {
+          "en": "Putting the subject before the verb after a W-word: 'Wo du wohnst?' is wrong; it must be 'Wo wohnst du?'"
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Ask 'When does the film start?' in German."
+        },
+        "solution": "Wann beginnt der Film?",
+        "accepted": [
+          "Wann fängt der Film an?"
+        ]
+      },
+      "tags": [
+        "questions_negation",
+        "questions_question",
+        "word_verb"
+      ]
+    },
+    {
+      "id": "gr_a1_de_syn_004",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 30,
+      "title": {
+        "en": "Negation: nicht"
+      },
+      "summary": {
+        "en": "How to negate verbs, adjectives, and whole clauses with nicht."
+      },
+      "explanation": {
+        "en": "nicht negates verbs, adjectives, adverbs, and whole clauses. It usually goes at the end of the clause, but before the second part of a split verb (e.g. separable prefix) and before a preposition. If a specific element is negated, nicht goes directly before it.\n\nPosition of nicht:\n- Whole clause → Ich verstehe das nicht.\n- Verb → Ich arbeite nicht.\n- Adjective → Das ist nicht gut.\n- Specific element → Nicht ich habe das gemacht.\n- Before preposition → Ich fahre nicht nach Berlin."
+      },
+      "contrast": {
+        "en": "English not stays next to the verb; German nicht goes to the end of the clause."
+      },
+      "examples": [
+        {
+          "l1": "I do not understand that.",
+          "l2": "Ich verstehe das nicht.",
+          "hint": {
+            "en": "nicht at the end"
+          }
+        },
+        {
+          "l1": "That is not good.",
+          "l2": "Das ist nicht gut.",
+          "hint": {
+            "en": "nicht before adjective"
+          }
+        },
+        {
+          "l1": "I am not going to Berlin.",
+          "l2": "Ich fahre nicht nach Berlin.",
+          "hint": {
+            "en": "nicht before prepositional phrase"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Ich nicht verstehe das.",
+        "correct": "Ich verstehe das nicht.",
+        "why": {
+          "en": "Putting nicht before the verb: 'Ich nicht verstehe das' is wrong. In a main clause, nicht goes at the end."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Negate: 'Ich verstehe das.'"
+        },
+        "solution": "Ich verstehe das nicht.",
+        "accepted": []
+      },
+      "tags": [
+        "questions_negation",
+        "negation_nicht"
+      ]
+    },
+    {
+      "id": "gr_a1_de_syn_005",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 40,
+      "title": {
+        "en": "Negation: kein"
+      },
+      "summary": {
+        "en": "How to negate nouns with kein."
+      },
+      "explanation": {
+        "en": "Use kein to negate nouns that have no article or an indefinite article (ein/eine). kein declines like ein: kein (m/n), keine (f/pl), and in the accusative masculine keinen. In the dative: keinem (m/n), keiner (f), keinen (pl).\n\nDeclension of kein:\n- Nominative → kein → keine → kein → keine\n- Accusative → keinen → keine → kein → keine\n- Dative → keinem → keiner → keinem → keinen"
+      },
+      "contrast": {
+        "en": "English says 'not a ...'; German negates nouns with kein instead of nicht."
+      },
+      "examples": [
+        {
+          "l1": "I have no time.",
+          "l2": "Ich habe keine Zeit.",
+          "hint": {
+            "en": "keine + feminine noun"
+          }
+        },
+        {
+          "l1": "That is not a book.",
+          "l2": "Das ist kein Buch.",
+          "hint": {
+            "en": "kein + neuter noun"
+          }
+        },
+        {
+          "l1": "I see no man.",
+          "l2": "Ich sehe keinen Mann.",
+          "hint": {
+            "en": "keinen + masculine accusative"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Ich habe nicht Zeit.",
+        "correct": "Ich habe keine Zeit.",
+        "why": {
+          "en": "Using nicht instead of kein for nouns with an indefinite article: 'Ich habe nicht Zeit' is wrong; it must be 'Ich habe keine Zeit'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Negate: 'Ich habe einen Hund.'"
+        },
+        "solution": "Ich habe keinen Hund.",
+        "accepted": []
+      },
+      "tags": [
+        "questions_negation",
+        "negation_kein"
+      ]
+    },
+    {
+      "id": "gr_a1_de_syn_006",
+      "level": "A1",
+      "category": "conjunctions",
+      "order": 10,
+      "title": {
+        "en": "Subordinate clauses: weil, dass, wenn"
+      },
+      "summary": {
+        "en": "In subordinate clauses, the conjugated verb moves to the end."
+      },
+      "explanation": {
+        "en": "Subordinate clauses are introduced by conjunctions like weil (because), dass (that), and wenn (if/when). In these clauses, the conjugated verb moves to the very end. If the subordinate clause comes first, the main clause begins with the verb.\n\nSubordinate clause word order:\n- weil → ... + subject + ... + verb (end) → Ich bleibe zu Hause, weil ich krank bin.\n- dass → ... + subject + ... + verb (end) → Ich weiß, dass du kommst.\n- wenn → ... + subject + ... + verb (end) → Wenn ich Zeit habe, komme ich."
+      },
+      "contrast": {
+        "en": "English keeps subject-verb order; German moves the verb to the end after weil, dass, wenn."
+      },
+      "examples": [
+        {
+          "l1": "I stay at home because I am ill.",
+          "l2": "Ich bleibe zu Hause, weil ich krank bin.",
+          "hint": {
+            "en": "verb 'bin' at the end of the weil-clause"
+          }
+        },
+        {
+          "l1": "I know that you are coming.",
+          "l2": "Ich weiß, dass du kommst.",
+          "hint": {
+            "en": "verb 'kommst' at the end"
+          }
+        },
+        {
+          "l1": "If I have time, I will come.",
+          "l2": "Wenn ich Zeit habe, komme ich.",
+          "hint": {
+            "en": "subordinate clause first → main clause starts with verb"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "weil ich bin krank",
+        "correct": "weil ich krank bin",
+        "why": {
+          "en": "Keeping the verb in position 2 in a subordinate clause: 'weil ich bin krank' is wrong; it must be 'weil ich krank bin'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Ich lerne Deutsch, weil ich in Deutschland ___ (wohnen).'"
+        },
+        "solution": "wohne",
+        "accepted": []
+      },
+      "tags": [
+        "conjunctions",
+        "subordinate_clauses",
+        "weil_dass"
+      ]
+    }
+  ]
+}

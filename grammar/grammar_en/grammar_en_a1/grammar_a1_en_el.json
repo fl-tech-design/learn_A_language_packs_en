@@ -1,0 +1,1921 @@
+{
+  "schema_version": "2.0.0",
+  "content_version": "0.1.0",
+  "generated": "2026-12-18",
+  "framework": "CEFR",
+  "direction": {
+    "l1": "en",
+    "l2": "el"
+  },
+  "ui_languages": [
+    "en"
+  ],
+  "l1_variant": "en-GB",
+  "l2_variant": "el-GR",
+  "content_status": "draft",
+  "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "sources": [
+      "CEFR A1 descriptors",
+      "Πιστοποίηση Ελληνομάθειας A1",
+      "ΚΕΓ (Κέντρο Ελληνικής Γλώσσας) A1"
+    ]
+  },
+  "field_docs": {
+    "id": "stable, unique, never reuse. Recommendation: L2 prefix, e.g. gr_a1_de_vrb_001 (progress key)",
+    "level": "CEFR level, e.g. A1",
+    "category": "ID of a category from categories",
+    "order": "sort order within the category, in steps of 10",
+    "title": "UI title, keyed by ui_languages",
+    "summary": "one sentence for the list view, keyed by ui_languages",
+    "explanation": "detailed explanation, keyed by ui_languages",
+    "contrast": "core difference L1 - L2, keyed by ui_languages",
+    "examples": "list of {l1, l2, hint?}; hint keyed by ui_languages",
+    "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+    "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+    "prerequisites": "optional, IDs of blocks that should be read first",
+    "exam_focus": "optional, exam hint, keyed by ui_languages",
+    "tags": "free keywords for filter/search"
+  },
+  "levels": [
+    "A1"
+  ],
+  "levels_info": [
+    {
+      "level": "A1",
+      "title": {
+        "en": "Beginner"
+      },
+      "can_do": {
+        "en": "Understand and build simple sentences about yourself and everyday life."
+      },
+      "exams": [
+        "Πιστοποίηση Ελληνομάθειας A1"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "sentence_structure",
+      "order": 1,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Sentence structure and word order"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "questions_negation",
+      "order": 2,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Questions and negation"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "verbs_tenses",
+      "order": 3,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Verbs and tenses"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "nouns_articles",
+      "order": 4,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Nouns and articles"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "pronouns",
+      "order": 5,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Pronouns"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "adjectives_adverbs",
+      "order": 6,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Adjectives, adverbs, comparison"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "prepositions",
+      "order": 7,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Prepositions"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "conjunctions",
+      "order": 8,
+      "scope": "shared",
+      "parent": "sentence_structure",
+      "title": {
+        "en": "Conjunctions"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "imai_exo",
+      "order": 9,
+      "scope": "el",
+      "parent": "verbs_tenses",
+      "title": {
+        "en": "είμαι, έχω, πάω, υπάρχει (to be, to have, to go, there is)"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "modal_verbs",
+      "order": 10,
+      "scope": "el",
+      "parent": "verbs_tenses",
+      "title": {
+        "en": "μπορώ, θέλω, πρέπει (can, want, must)"
+      },
+      "levels": [
+        "A1"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "gr_a1_el_vrb_001",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 10,
+      "title": {
+        "en": "Present tense: regular -ω verbs"
+      },
+      "summary": {
+        "en": "How regular Greek verbs conjugate in the present tense."
+      },
+      "explanation": {
+        "en": "Greek verbs are grouped by their 1st-person singular ending. Regular verbs end in -ω. Remove -ω to get the stem, then add the personal endings: -ω, -εις, -ει, -ουμε, -ετε, -ουν. Unlike English, Greek does not need a subject pronoun, because the ending already shows the person: 'γράφω' means 'I write'.\n\nPresent tense of γράφω (to write):\n- 1sg (I) → γράφω\n- 2sg (you) → γράφεις\n- 3sg (he/she/it) → γράφει\n- 1pl (we) → γράφουμε\n- 2pl (you all) → γράφετε\n- 3pl (they) → γράφουν"
+      },
+      "contrast": {
+        "en": "English always names the subject; Greek drops the subject pronoun and marks the person on the verb ending."
+      },
+      "examples": [
+        {
+          "l1": "I write a letter.",
+          "l2": "Γράφω ένα γράμμα.",
+          "hint": {
+            "en": "no pronoun needed: γράφω already means 'I write'"
+          }
+        },
+        {
+          "l1": "Where do you live?",
+          "l2": "Πού μένεις;",
+          "hint": {
+            "en": "μένω (to live/stay): 2sg μένεις"
+          }
+        },
+        {
+          "l1": "She works in a hospital.",
+          "l2": "Δουλεύει σε ένα νοσοκομείο.",
+          "hint": {
+            "en": "δουλεύω: 3sg δουλεύει"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Εγώ γράφω. (neutral statement)",
+        "correct": "Γράφω. (neutral statement)",
+        "why": {
+          "en": "Adding an English-style subject pronoun in every sentence. Greek normally drops it: 'Γράφω', not 'Εγώ γράφω', unless you want emphasis."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the 'we' form of 'μένω'?"
+        },
+        "solution": "μένουμε",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "present_tense",
+        "regular_verbs"
+      ]
+    },
+    {
+      "id": "gr_a1_el_vrb_002",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 20,
+      "title": {
+        "en": "Present tense: contract verbs (-άω / -ώ)"
+      },
+      "summary": {
+        "en": "Verbs like μιλάω and αγαπώ lose a vowel when endings are added."
+      },
+      "explanation": {
+        "en": "Many very common Greek verbs end in -άω or -ώ (e.g. μιλάω 'to speak', αγαπώ 'to love', θέλω 'to want'). Their endings look like the regular -ω pattern but the stem vowel contracts with the ending. Both -άω and -ώ forms exist for many verbs (μιλάω / μιλώ); the -άω form is more colloquial, the -ώ form more formal. You will hear both.\n\nPresent tense of μιλάω (to speak) and αγαπώ (to love):\n- 1sg → μιλάω / μιλώ → αγαπώ\n- 2sg → μιλάς → αγαπάς\n- 3sg → μιλάει / μιλά → αγαπάει / αγαπά\n- 1pl → μιλάμε → αγαπάμε\n- 2pl → μιλάτε → αγαπάτε\n- 3pl → μιλάνε / μιλούν → αγαπάνε / αγαπούν"
+      },
+      "contrast": {
+        "en": "English keeps one stem; Greek -άω verbs contract the stem vowel before the ending."
+      },
+      "examples": [
+        {
+          "l1": "I speak a little Greek.",
+          "l2": "Μιλάω λίγο ελληνικά.",
+          "hint": {
+            "en": "μιλάω: 1sg"
+          }
+        },
+        {
+          "l1": "Do you love me?",
+          "l2": "Μ' αγαπάς;",
+          "hint": {
+            "en": "αγαπώ: 2sg αγαπάς; note the clitic μ'"
+          }
+        },
+        {
+          "l1": "We speak English.",
+          "l2": "Μιλάμε αγγλικά.",
+          "hint": {
+            "en": "μιλάμε: 1pl"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "μιλάεις",
+        "correct": "μιλάς",
+        "why": {
+          "en": "Expecting a single fixed ending like in -ω verbs. In -άω verbs the stem vowel contracts: μιλά-ω → μιλάς, not 'μιλάεις'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the 'you (sg)' form of 'αγαπώ'?"
+        },
+        "solution": "αγαπάς",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "present_tense",
+        "contract_verbs"
+      ]
+    },
+    {
+      "id": "gr_a1_el_vrb_003",
+      "level": "A1",
+      "category": "imai_exo",
+      "order": 10,
+      "title": {
+        "en": "Present tense: είμαι (to be)"
+      },
+      "summary": {
+        "en": "The irregular present tense of the verb 'to be'."
+      },
+      "explanation": {
+        "en": "είμαι (to be) is irregular and must be memorised. Unlike English 'am/is/are', Greek uses one stem with different endings. As with all Greek verbs, the subject pronoun is normally omitted.\n\nPresent tense of είμαι (to be):\n- 1sg → είμαι\n- 2sg → είσαι\n- 3sg → είναι\n- 1pl → είμαστε\n- 2pl → είστε\n- 3pl → είναι"
+      },
+      "contrast": {
+        "en": "English has three present forms (am, is, are); Greek είμαι covers two persons with είναι."
+      },
+      "examples": [
+        {
+          "l1": "I am a student.",
+          "l2": "Είμαι φοιτητής.",
+          "hint": {
+            "en": "είμαι: 1sg; no 'εγώ' needed"
+          }
+        },
+        {
+          "l1": "Are you tired?",
+          "l2": "Είσαι κουρασμένος;",
+          "hint": {
+            "en": "είσαι: 2sg; question = same word order, rising intonation"
+          }
+        },
+        {
+          "l1": "We are from Greece.",
+          "l2": "Είμαστε από την Ελλάδα.",
+          "hint": {
+            "en": "είμαστε: 1pl"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Είναι από την Αθήνα. (meaning: I am)",
+        "correct": "Είμαι από την Αθήνα.",
+        "why": {
+          "en": "Using 'είναι' for both 3sg and 3pl is correct — but do not confuse it with 'είστε' (2pl/formal). 'Είναι' = he/she/it is OR they are."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: '___ από την Αθήνα.' (I am)"
+        },
+        "solution": "Είμαι",
+        "accepted": [
+          "Είμαι από την Αθήνα."
+        ]
+      },
+      "tags": [
+        "imai_exo",
+        "present_tense",
+        "είμαι"
+      ]
+    },
+    {
+      "id": "gr_a1_el_vrb_004",
+      "level": "A1",
+      "category": "imai_exo",
+      "order": 20,
+      "title": {
+        "en": "Present tense: έχω (to have)"
+      },
+      "summary": {
+        "en": "The irregular present tense of the verb 'to have'."
+      },
+      "explanation": {
+        "en": "έχω (to have) is irregular in the 3rd persons, where the stem loses the -χ-: έχει, έχουν. The other forms are regular.\n\nPresent tense of έχω (to have):\n- 1sg → έχω\n- 2sg → έχεις\n- 3sg → έχει\n- 1pl → έχουμε\n- 2pl → έχετε\n- 3pl → έχουν"
+      },
+      "contrast": {
+        "en": "English says 'I am 25'; Greek also uses 'to be' for age, not έχω."
+      },
+      "examples": [
+        {
+          "l1": "I have a question.",
+          "l2": "Έχω μια ερώτηση.",
+          "hint": {
+            "en": "έχω: 1sg"
+          }
+        },
+        {
+          "l1": "Do you have time?",
+          "l2": "Έχεις χρόνο;",
+          "hint": {
+            "en": "έχεις: 2sg"
+          }
+        },
+        {
+          "l1": "He has a dog.",
+          "l2": "Έχει ένα σκύλο.",
+          "hint": {
+            "en": "έχει: 3sg (no χ)"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Έχω 25 χρονών.",
+        "correct": "Είμαι 25 χρονών.",
+        "why": {
+          "en": "Using 'έχω' for age. Greek uses 'είμαι' + years: 'Είμαι 25 χρονών' (I am 25 years old), not 'Έχω 25'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the 'they' form of 'έχω'?"
+        },
+        "solution": "έχουν",
+        "accepted": []
+      },
+      "tags": [
+        "imai_exo",
+        "present_tense",
+        "έχω_have"
+      ]
+    },
+    {
+      "id": "gr_a1_el_vrb_005",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 30,
+      "title": {
+        "en": "Present tense: common irregular verbs"
+      },
+      "summary": {
+        "en": "Five high-frequency verbs that do not follow the regular -ω pattern."
+      },
+      "explanation": {
+        "en": "These verbs appear constantly in A1 and are irregular in the present: πηγαίνω (to go), κάνω (to do/make), λέω (to say), βλέπω (to see), τρώω (to eat). Note that λέω and τρώω belong to the contract group (-άω/-ώ type) and lose a vowel in some forms.\n\nPresent tense of πηγαίνω, κάνω, λέω, βλέπω, τρώω:\n- 1sg → πηγαίνω → κάνω → λέω → βλέπω → τρώω\n- 2sg → πηγαίνεις → κάνεις → λες → βλέπεις → τρως\n- 3sg → πηγαίνει → κάνει → λέει → βλέπει → τρώει\n- 1pl → πηγαίνουμε → κάνουμε → λέμε → βλέπουμε → τρώμε\n- 2pl → πηγαίνετε → κάνετε → λέτε → βλέπετε → τρώτε\n- 3pl → πηγαίνουν → κάνουν → λένε → βλέπουν → τρώνε"
+      },
+      "contrast": {
+        "en": "English irregular verbs keep their present endings; Greek irregulars change the stem vowel (λες, τρως)."
+      },
+      "examples": [
+        {
+          "l1": "I go to school.",
+          "l2": "Πηγαίνω στο σχολείο.",
+          "hint": {
+            "en": "πηγαίνω: 1sg"
+          }
+        },
+        {
+          "l1": "What are you doing?",
+          "l2": "Τι κάνεις;",
+          "hint": {
+            "en": "κάνω: 2sg κάνεις"
+          }
+        },
+        {
+          "l1": "What does he say?",
+          "l2": "Τι λέει;",
+          "hint": {
+            "en": "λέω: 3sg λέει"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "λέεις",
+        "correct": "λες",
+        "why": {
+          "en": "Treating λέω and τρώω like regular -ω verbs: the correct 2sg forms are 'λες' and 'τρως', not 'λέεις' / 'τρώεις'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the 'we' form of 'τρώω'?"
+        },
+        "solution": "τρώμε",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "present_tense",
+        "irregular_verbs"
+      ]
+    },
+    {
+      "id": "gr_a1_el_vrb_006",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 40,
+      "title": {
+        "en": "Past tense: aorist (simple past)"
+      },
+      "summary": {
+        "en": "The Greek aorist is the default past tense for completed actions."
+      },
+      "explanation": {
+        "en": "Greek has no single 'past tense' like English. The aorist (αόριστος) expresses a completed action in the past and is the default past tense in speech. It is formed with a special past stem, the past-tense endings -α, -ες, -ε, -αμε, -ατε, -αν, and (for most verbs) an augment ε- at the front when the stem begins with a consonant. The past stem often differs from the present stem and must be learned with each verb.\n\nAorist of γράφω (to write) and μένω (to stay/live):\n- 1sg → έγραψα → έμεινα\n- 2sg → έγραψες → έμεινες\n- 3sg → έγραψε → έμεινε\n- 1pl → γράψαμε → μείναμε\n- 2pl → γράψατε → μείνατε\n- 3pl → έγραψαν → έμειναν"
+      },
+      "contrast": {
+        "en": "English adds -ed to the stem; Greek builds the aorist from its own past stem (γράφω → έγραψα)."
+      },
+      "examples": [
+        {
+          "l1": "I wrote a letter yesterday.",
+          "l2": "Έγραψα ένα γράμμα χθες.",
+          "hint": {
+            "en": "aorist: augment ε- + past stem γραψ- + -α"
+          }
+        },
+        {
+          "l1": "We stayed at home.",
+          "l2": "Μείναμε στο σπίτι.",
+          "hint": {
+            "en": "1pl: no augment (it drops after the first syllable)"
+          }
+        },
+        {
+          "l1": "She came late.",
+          "l2": "Ήρθε αργά.",
+          "hint": {
+            "en": "έρχομαι → aorist ήρθα (irregular stem)"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "γράψα (built on the present stem)",
+        "correct": "έγραψα",
+        "why": {
+          "en": "Trying to build the aorist from the present stem. The past stem is often different: γράφω → έγραψα, not 'έγραψα' from 'γραφ-'. Learn the aorist form with the verb."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the 1sg aorist of 'μένω'?"
+        },
+        "solution": "έμεινα",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "past_tense",
+        "aorist_simple"
+      ]
+    },
+    {
+      "id": "gr_a1_el_vrb_007",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 50,
+      "title": {
+        "en": "Past tense: imperfect (παρατατικός)"
+      },
+      "summary": {
+        "en": "The imperfect describes ongoing or repeated past actions."
+      },
+      "explanation": {
+        "en": "The imperfect (παρατατικός) describes a past action that was ongoing, habitual, or repeated ('I was writing', 'I used to write'). It is built from the present stem (not the aorist stem) with the same past endings -α, -ες, -ε, -αμε, -ατε, -αν and an augment ε- where possible. Contrast: aorist = completed event; imperfect = ongoing/repeated event.\n\nImperfect of γράφω (to write):\n- 1sg → έγραφα\n- 2sg → έγραφες\n- 3sg → έγραφε\n- 1pl → γράφαμε\n- 2pl → γράφατε\n- 3pl → έγραφαν"
+      },
+      "contrast": {
+        "en": "English 'was doing' is a continuous form; Greek marks ongoing past with the imperfect, not the aorist."
+      },
+      "examples": [
+        {
+          "l1": "I was writing a letter.",
+          "l2": "Έγραφα ένα γράμμα.",
+          "hint": {
+            "en": "imperfect: ongoing action"
+          }
+        },
+        {
+          "l1": "We used to live in Athens.",
+          "l2": "Μέναμε στην Αθήνα.",
+          "hint": {
+            "en": "imperfect: habitual past"
+          }
+        },
+        {
+          "l1": "They were playing football.",
+          "l2": "Έπαιζαν ποδόσφαιρο.",
+          "hint": {
+            "en": "imperfect: ongoing"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Έγραψα. (meaning: I was writing)",
+        "correct": "Έγραφα. (meaning: I was writing)",
+        "why": {
+          "en": "Using the aorist for ongoing actions. 'Έγραψα' = I wrote (completed); 'Έγραφα' = I was writing (ongoing). English 'was doing' maps to the imperfect, not the aorist."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which form means 'I was writing': 'έγραψα' or 'έγραφα'?"
+        },
+        "solution": "έγραφα",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "past_tense",
+        "imperfect_παρατατικός"
+      ]
+    },
+    {
+      "id": "gr_a1_el_vrb_008",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 60,
+      "title": {
+        "en": "Future tense with θα"
+      },
+      "summary": {
+        "en": "Greek forms the future with the particle θα + verb."
+      },
+      "explanation": {
+        "en": "Greek has no future inflections. The future is formed with the invariable particle θα followed by the verb. The verb takes a subjunctive-style form: θα γράψω (aorist subjunctive = future completed action) or θα γράφω (present subjunctive = future ongoing action). For A1, use θα + aorist-subjunctive for single future events and θα + present-subjunctive for ongoing future events.\n\nFuture of γράφω with θα:\n- 1sg → θα γράψω → θα γράφω\n- 2sg → θα γράψεις → θα γράφεις\n- 3sg → θα γράψει → θα γράφει\n- 1pl → θα γράψουμε → θα γράφουμε\n- 2pl → θα γράψετε → θα γράφετε\n- 3pl → θα γράψουν → θα γράφουν"
+      },
+      "contrast": {
+        "en": "English adds 'will'; Greek adds the separate particle θα before the verb."
+      },
+      "examples": [
+        {
+          "l1": "I will write a letter tomorrow.",
+          "l2": "Θα γράψω ένα γράμμα αύριο.",
+          "hint": {
+            "en": "θα + aorist subjunctive: single future event"
+          }
+        },
+        {
+          "l1": "We will go to Greece.",
+          "l2": "Θα πάμε στην Ελλάδα.",
+          "hint": {
+            "en": "θα + πάμε"
+          }
+        },
+        {
+          "l1": "What will you do?",
+          "l2": "Τι θα κάνεις;",
+          "hint": {
+            "en": "θα + κάνεις"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "γράψω (without θα)",
+        "correct": "θα γράψω",
+        "why": {
+          "en": "Trying to add a future ending to the verb. Greek always uses the separate particle θα: 'θα γράψω', never a single inflected future form."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Translate: 'I will eat.' (use θα + τρώω)"
+        },
+        "solution": "θα φάω",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "future_tense"
+      ]
+    },
+    {
+      "id": "gr_a1_el_vrb_009",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 70,
+      "title": {
+        "en": "Subjunctive with να"
+      },
+      "summary": {
+        "en": "The particle να introduces subjunctive verb forms used after modals, wants, and many subordinate clauses."
+      },
+      "explanation": {
+        "en": "Modern Greek has no infinitive. Where English uses 'to + verb' (I want to go, I can swim), Greek uses να + subjunctive verb. The subjunctive uses the same endings as the future (θα γράψω → να γράψω; θα γράφω → να γράφω). This is one of the biggest differences from English: 'I want to go' = 'Θέλω να πάω', literally 'I want that I go'.\n\nSubjunctive with να: γράφω:\n- 1sg → να γράψω → να γράφω\n- 2sg → να γράψεις → να γράφεις\n- 3sg → να γράψει → να γράφει\n- 1pl → να γράψουμε → να γράφουμε\n- 2pl → να γράψετε → να γράφετε\n- 3pl → να γράψουν → να γράφουν"
+      },
+      "contrast": {
+        "en": "English uses 'to + verb' after want; Greek has no infinitive and uses να + finite verb."
+      },
+      "examples": [
+        {
+          "l1": "I want to go home.",
+          "l2": "Θέλω να πάω σπίτι.",
+          "hint": {
+            "en": "no infinitive: θέλω + να + subjunctive"
+          }
+        },
+        {
+          "l1": "I can swim.",
+          "l2": "Μπορώ να κολυμπήσω.",
+          "hint": {
+            "en": "μπορώ + να + subjunctive"
+          }
+        },
+        {
+          "l1": "Do you want to eat?",
+          "l2": "Θέλεις να φας;",
+          "hint": {
+            "en": "θέλεις + να + φας (aorist subjunctive of τρώω)"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Θέλω κοιμηθώ.",
+        "correct": "Θέλω να κοιμηθώ.",
+        "why": {
+          "en": "Looking for an infinitive. Greek has none: after θέλω, μπορώ, πρέπει, ξέρω, etc., use να + a finite verb form, not a bare verb."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Translate: 'I want to sleep.' (use να + κοιμηθώ)"
+        },
+        "solution": "Θέλω να κοιμηθώ.",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "subjunctive"
+      ]
+    },
+    {
+      "id": "gr_a1_el_vrb_010",
+      "level": "A1",
+      "category": "modal_verbs",
+      "order": 10,
+      "title": {
+        "en": "Modal-like verbs: μπορώ, πρέπει, θέλω"
+      },
+      "summary": {
+        "en": "Three high-frequency verbs used with να to express ability, obligation, and desire."
+      },
+      "explanation": {
+        "en": "Greek does not have a separate class of modal verbs like English can/must/want. Instead it uses full verbs followed by να + subjunctive: μπορώ (can/be able to), πρέπει (must/be necessary), θέλω (want). Only μπορώ and θέλω conjugate for person; πρέπει is impersonal (used only in 3sg).\n\nConjugation of μπορώ and θέλω (present):\n- 1sg → μπορώ → θέλω\n- 2sg → μπορείς → θέλεις\n- 3sg → μπορεί → θέλει\n- 1pl → μπορούμε → θέλουμε\n- 2pl → μπορείτε → θέλετε\n- 3pl → μπορούν → θέλουν"
+      },
+      "contrast": {
+        "en": "English modals are invariable; Greek μπορώ and θέλω are conjugated, while πρέπει stays impersonal."
+      },
+      "examples": [
+        {
+          "l1": "I can speak Greek.",
+          "l2": "Μπορώ να μιλήσω ελληνικά.",
+          "hint": {
+            "en": "μπορώ + να + subjunctive"
+          }
+        },
+        {
+          "l1": "You must leave now.",
+          "l2": "Πρέπει να φύγεις τώρα.",
+          "hint": {
+            "en": "πρέπει is impersonal; the person is in the να-clause"
+          }
+        },
+        {
+          "l1": "We want to eat.",
+          "l2": "Θέλουμε να φάμε.",
+          "hint": {
+            "en": "θέλουμε + να + φάμε"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Πρέπω να πάω.",
+        "correct": "Πρέπει να πάω.",
+        "why": {
+          "en": "Conjugating πρέπει. It is impersonal and stays 'πρέπει' for all persons: 'Πρέπει να πάω', 'Πρέπει να πας', 'Πρέπει να πάμε'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Translate: 'I must go.' (use πρέπει + να)"
+        },
+        "solution": "Πρέπει να πάω.",
+        "accepted": []
+      },
+      "tags": [
+        "modal_verbs",
+        "modal_like",
+        "verbs_μπορώ"
+      ]
+    },
+    {
+      "id": "gr_a1_el_vrb_011",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 80,
+      "title": {
+        "en": "No infinitive in Greek"
+      },
+      "summary": {
+        "en": "Greek has no infinitive; use να + subjunctive instead."
+      },
+      "explanation": {
+        "en": "English uses 'to + verb' after many verbs and adjectives (I want to go, it is easy to learn). Modern Greek has no infinitive form. Instead it uses να + a finite subjunctive verb, with the subject built into the ending. This affects many everyday phrases and is the single biggest structural difference for English speakers learning Greek.\n\nEnglish infinitive → Greek να-clause:\n- want to do → θέλω να + subjunctive → Θέλω να πάω.\n- can do → μπορώ να + subjunctive → Μπορώ να έρθω.\n- must do → πρέπει να + subjunctive → Πρέπει να φύγω.\n- like doing / to do → μου αρέσει να + subjunctive → Μου αρέσει να διαβάζω.\n- it is easy to do → είναι εύκολο να + subjunctive → Είναι εύκολο να μάθεις."
+      },
+      "contrast": {
+        "en": "English uses the infinitive 'to eat'; Greek has none and says να + conjugated verb."
+      },
+      "examples": [
+        {
+          "l1": "I like to read.",
+          "l2": "Μου αρέσει να διαβάζω.",
+          "hint": {
+            "en": "μου αρέσει + να + subjunctive"
+          }
+        },
+        {
+          "l1": "It is difficult to learn Greek.",
+          "l2": "Είναι δύσκολο να μάθεις ελληνικά.",
+          "hint": {
+            "en": "adjective + να + subjunctive"
+          }
+        },
+        {
+          "l1": "I forgot to call you.",
+          "l2": "Ξέχασα να σε πάρω.",
+          "hint": {
+            "en": "ξεχνάω + να + subjunctive; note clitic 'σε'"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Θέλω τρώω.",
+        "correct": "Θέλω να φάω.",
+        "why": {
+          "en": "Trying to use a single-word 'to go', 'to eat' form. There is none: always use να + a conjugated verb form."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How would you say 'I want to eat'?"
+        },
+        "solution": "Θέλω να φάω.",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "infinitive_greek"
+      ]
+    },
+    {
+      "id": "gr_a1_el_vrb_012",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 90,
+      "title": {
+        "en": "Imperative"
+      },
+      "summary": {
+        "en": "How to give commands and instructions in Greek."
+      },
+      "explanation": {
+        "en": "Greek has a 2nd-person imperative for singular and plural, and a 3rd-person formal imperative. For most verbs the singular imperative is formed from the stem and the plural adds -τε. Two aspects exist: the present imperative (ongoing action: 'keep doing') and the aorist imperative (single completed action: 'do it'). For A1, focus on the basic forms.\n\nImperative of γράφω and πηγαίνω:\n- 2sg → γράψε → πήγαινε\n- 2pl → γράψτε → πηγαίνετε\n- 3sg formal → γράψτε → πηγαίνετε"
+      },
+      "contrast": {
+        "en": "English 'sit down!' has one form; Greek separates the 2sg imperative from the formal 2pl (-τε)."
+      },
+      "examples": [
+        {
+          "l1": "Write your name!",
+          "l2": "Γράψε το όνομά σου!",
+          "hint": {
+            "en": "2sg imperative: γράψε"
+          }
+        },
+        {
+          "l1": "Go to the right!",
+          "l2": "Πήγαινε δεξιά!",
+          "hint": {
+            "en": "2sg imperative: πήγαινε"
+          }
+        },
+        {
+          "l1": "Please come in.",
+          "l2": "Περάστε, παρακαλώ.",
+          "hint": {
+            "en": "2pl/formal imperative: περάστε"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Πέρνα. (to a stranger)",
+        "correct": "Περάστε. (to a stranger)",
+        "why": {
+          "en": "Using the 2sg imperative in formal contexts. In shops, offices, and with strangers, use the 2pl/formal form (-τε): 'Περάστε', not 'Πέρνα'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say 'Sit down!' (2sg) using 'κάθομαι' → imperative 'κάθισε'?"
+        },
+        "solution": "Κάθισε!",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "imperative"
+      ]
+    },
+    {
+      "id": "gr_a1_el_dec_001",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 10,
+      "title": {
+        "en": "Definite article: ο, η, το"
+      },
+      "summary": {
+        "en": "Greek nouns have one of three grammatical genders, each with its own article."
+      },
+      "explanation": {
+        "en": "Every Greek noun is masculine, feminine, or neuter, and the definite article agrees with the noun: ο (masculine), η (feminine), το (neuter). The article is required in many places where English uses none. In the plural: οι (masc./fem.), τα (neut.). The gender is not predictable from meaning and must be learned with the noun.\n\nDefinite article in the nominative:\n- Masculine → ο → οι\n- Feminine → η → οι\n- Neuter → το → τα"
+      },
+      "contrast": {
+        "en": "English has one 'the'; Greek has ο, η, το by grammatical gender."
+      },
+      "examples": [
+        {
+          "l1": "The man is tall.",
+          "l2": "Ο άντρας είναι ψηλός.",
+          "hint": {
+            "en": "masculine: ο"
+          }
+        },
+        {
+          "l1": "The woman is nice.",
+          "l2": "Η γυναίκα είναι ωραία.",
+          "hint": {
+            "en": "feminine: η"
+          }
+        },
+        {
+          "l1": "The child is small.",
+          "l2": "Το παιδί είναι μικρό.",
+          "hint": {
+            "en": "neuter: το"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Η κορίτσι.",
+        "correct": "Το κορίτσι.",
+        "why": {
+          "en": "Assuming the gender follows the natural sex. 'Το κορίτσι' (the girl) is neuter, not feminine."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the article for 'βιβλίο' (book)?"
+        },
+        "solution": "το",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "definite_article"
+      ]
+    },
+    {
+      "id": "gr_a1_el_dec_002",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 20,
+      "title": {
+        "en": "Indefinite article: ένας, μία, ένα"
+      },
+      "summary": {
+        "en": "The indefinite article is used much like English 'a/an'."
+      },
+      "explanation": {
+        "en": "The indefinite article has three forms, one per gender: ένας (masculine), μία (feminine), ένα (neuter). It is used like English 'a/an'. It has no plural form — to say 'some' use the bare plural or the adjective 'μερικοί'.\n\nIndefinite article in the nominative:\n- Masculine → ένας\n- Feminine → μία\n- Neuter → ένα"
+      },
+      "contrast": {
+        "en": "English has no plural of 'a/an' either; Greek ένας, μία, ένα is singular only."
+      },
+      "examples": [
+        {
+          "l1": "That is a man.",
+          "l2": "Αυτός είναι ένας άντρας.",
+          "hint": {
+            "en": "masculine: ένας"
+          }
+        },
+        {
+          "l1": "I have a question.",
+          "l2": "Έχω μία ερώτηση.",
+          "hint": {
+            "en": "feminine: μία"
+          }
+        },
+        {
+          "l1": "It is a book.",
+          "l2": "Είναι ένα βιβλίο.",
+          "hint": {
+            "en": "neuter: ένα"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "ένας βιβλία (for 'some books')",
+        "correct": "βιβλία / μερικά βιβλία",
+        "why": {
+          "en": "Using 'ένας/μία/ένα' for 'some'. There is no plural indefinite article: 'some books' = 'βιβλία' or 'μερικά βιβλία'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which indefinite article goes with 'σκύλος' (dog, masc.)?"
+        },
+        "solution": "ένας",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "indefinite_article",
+        "ένας_μία"
+      ]
+    },
+    {
+      "id": "gr_a1_el_dec_003",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 30,
+      "title": {
+        "en": "Masculine nouns in -ος"
+      },
+      "summary": {
+        "en": "The largest class of masculine nouns and their endings."
+      },
+      "explanation": {
+        "en": "Many masculine nouns end in -ος (ο άντρας → actually -ας, but the -ος type is very large: ο δάσκαλος 'teacher', ο δρόμος 'road'). Their endings change with case and number. Greek has four cases: nominative, genitive, accusative, vocative. For A1, focus on nominative, genitive, and accusative.\n\nMasculine nouns in -ος (ο δάσκαλος, teacher):\n- Nominative → ο δάσκαλος → οι δάσκαλοι\n- Genitive → του δασκάλου → των δασκάλων\n- Accusative → τον δάσκαλο → τους δασκάλους"
+      },
+      "contrast": {
+        "en": "English nouns never change by case; Greek -ος nouns change ending and article in the accusative."
+      },
+      "examples": [
+        {
+          "l1": "The teacher is here.",
+          "l2": "Ο δάσκαλος είναι εδώ.",
+          "hint": {
+            "en": "nominative singular"
+          }
+        },
+        {
+          "l1": "I see the teacher.",
+          "l2": "Βλέπω τον δάσκαλο.",
+          "hint": {
+            "en": "accusative singular: -ο"
+          }
+        },
+        {
+          "l1": "The teacher's book.",
+          "l2": "Το βιβλίο του δασκάλου.",
+          "hint": {
+            "en": "genitive singular: -ου"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Βλέπω ο δάσκαλος.",
+        "correct": "Βλέπω τον δάσκαλο.",
+        "why": {
+          "en": "Using the nominative after a verb. Direct objects take the accusative: 'Βλέπω τον δάσκαλο', not 'Βλέπω ο δάσκαλος'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the accusative singular of 'ο δρόμος' (road)?"
+        },
+        "solution": "τον δρόμο",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "masculine_nouns"
+      ]
+    },
+    {
+      "id": "gr_a1_el_dec_004",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 40,
+      "title": {
+        "en": "Feminine nouns in -η / -α"
+      },
+      "summary": {
+        "en": "The two main feminine noun classes and their endings."
+      },
+      "explanation": {
+        "en": "Feminine nouns mostly end in -η (η γυναίκα → note -α is also feminine: η γυναίκα, η θάλασσα 'sea') or -η (η αδερφή 'sister', η τιμή 'price'). The -η type changes to -ης in the genitive singular; the -α type changes to -ας. Both change to -ες in the accusative plural.\n\nFeminine nouns: η αδερφή (sister, -η) and η γυναίκα (woman, -α):\n- Nominative → η αδερφή → οι αδερφές → η γυναίκα → οι γυναίκες\n- Genitive → της αδερφής → των αδερφών → της γυναίκας → των γυναικών\n- Accusative → την αδερφή → τις αδερφές → τη γυναίκα → τις γυναίκες"
+      },
+      "contrast": {
+        "en": "English 'the' is invariable; Greek feminine nouns take την or τη in the accusative."
+      },
+      "examples": [
+        {
+          "l1": "The woman is here.",
+          "l2": "Η γυναίκα είναι εδώ.",
+          "hint": {
+            "en": "nominative singular"
+          }
+        },
+        {
+          "l1": "I see the woman.",
+          "l2": "Βλέπω τη γυναίκα.",
+          "hint": {
+            "en": "accusative singular: τη"
+          }
+        },
+        {
+          "l1": "I see the women.",
+          "l2": "Βλέπω τις γυναίκες.",
+          "hint": {
+            "en": "accusative plural: τις"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Βλέπω η αδερφή.",
+        "correct": "Βλέπω την αδερφή.",
+        "why": {
+          "en": "Using 'την' instead of 'τη' before most consonants in informal speech — both are acceptable, but 'τη γυναίκα' is the normal colloquial form and 'την γυναίκα' the careful form."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the accusative singular of 'η αδερφή'?"
+        },
+        "solution": "την αδερφή",
+        "accepted": [
+          "τη αδερφή"
+        ]
+      },
+      "tags": [
+        "nouns_articles",
+        "feminine_nouns"
+      ]
+    },
+    {
+      "id": "gr_a1_el_dec_005",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 50,
+      "title": {
+        "en": "Neuter nouns in -ο / -ι"
+      },
+      "summary": {
+        "en": "The two main neuter noun classes."
+      },
+      "explanation": {
+        "en": "Neuter nouns end in -ο (το βιβλίο 'book', το σπίτι is -ι) or -ι (το παιδί 'child', το σπίτι 'house'). The -ο type has genitive -ου and plural -α; the -ι type has genitive -ιού and plural -ια. Accusative is identical to nominative in the neuter, which makes neuter nouns easier than masculine/feminine.\n\nNeuter nouns: το βιβλίο (book, -ο) and το παιδί (child, -ι):\n- Nominative → το βιβλίο → τα βιβλία → το παιδί → τα παιδιά\n- Genitive → του βιβλίου → των βιβλίων → του παιδιού → των παιδιών\n- Accusative → το βιβλίο → τα βιβλία → το παιδί → τα παιδιά"
+      },
+      "contrast": {
+        "en": "English 'it' has no case; Greek neuter nominative and accusative look the same."
+      },
+      "examples": [
+        {
+          "l1": "The book is on the table.",
+          "l2": "Το βιβλίο είναι στο τραπέζι.",
+          "hint": {
+            "en": "nominative = accusative for neuter"
+          }
+        },
+        {
+          "l1": "I see the child.",
+          "l2": "Βλέπω το παιδί.",
+          "hint": {
+            "en": "accusative = nominative: το παιδί"
+          }
+        },
+        {
+          "l1": "The children are playing.",
+          "l2": "Τα παιδιά παίζουν.",
+          "hint": {
+            "en": "plural: τα παιδιά"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Βλέπω τον βιβλίο.",
+        "correct": "Βλέπω το βιβλίο.",
+        "why": {
+          "en": "Adding an extra ending to neuter accusatives. Neuter nominative and accusative are always identical: 'το βιβλίο' in both, never 'τον βιβλίο'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the plural of 'το σπίτι'?"
+        },
+        "solution": "τα σπίτια",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "neuter_nouns"
+      ]
+    },
+    {
+      "id": "gr_a1_el_dec_006",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 10,
+      "title": {
+        "en": "Personal pronouns: nominative"
+      },
+      "summary": {
+        "en": "The subject pronouns in Greek, and when to use them."
+      },
+      "explanation": {
+        "en": "Greek subject pronouns are: εγώ (I), εσύ (you sg/informal), αυτός/αυτή/αυτό (he/she/it), εμείς (we), εσείς (you pl/formal), αυτοί/αυτές/αυτά (they). Because the verb ending already shows the person, these pronouns are normally omitted. They are used for emphasis, contrast, or to avoid ambiguity.\n\nPersonal pronouns in the nominative:\n- 1st → εγώ (I) → εμείς (we)\n- 2nd informal → εσύ (you) → εσείς (you all)\n- 3rd → αυτός/αυτή/αυτό → αυτοί/αυτές/αυτά\n- 2nd formal → εσείς (you) → εσείς (you)"
+      },
+      "contrast": {
+        "en": "English needs a subject pronoun in every clause; Greek drops it unless it is emphasised."
+      },
+      "examples": [
+        {
+          "l1": "I am a student.",
+          "l2": "Είμαι φοιτητής.",
+          "hint": {
+            "en": "no pronoun: verb ending shows 'I'"
+          }
+        },
+        {
+          "l1": "I am a student (not he).",
+          "l2": "Εγώ είμαι φοιτητής.",
+          "hint": {
+            "en": "pronoun added for emphasis/contrast"
+          }
+        },
+        {
+          "l1": "Are you (formal) ready?",
+          "l2": "Είστε έτοιμοι;",
+          "hint": {
+            "en": "formal uses 2pl verb + no pronoun"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Εγώ είμαι εδώ. (neutral)",
+        "correct": "Είμαι εδώ. (neutral)",
+        "why": {
+          "en": "Adding 'εγώ' to every sentence. Greek normally drops subject pronouns; use them only for emphasis."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say 'We are here' with emphasis on 'we'?"
+        },
+        "solution": "Εμείς είμαστε εδώ.",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "personal_pronouns",
+        "nominative"
+      ]
+    },
+    {
+      "id": "gr_a1_el_dec_007",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 20,
+      "title": {
+        "en": "Weak object pronouns (accusative clitics)"
+      },
+      "summary": {
+        "en": "Short unstressed pronouns like με, σε, τον, την, το are attached before the verb."
+      },
+      "explanation": {
+        "en": "Greek has short unstressed object pronouns (clitics) that go directly before the verb: με (me), σε (you sg), τον (him), την (her), το (it), μας (us), σας (you pl/formal), τους/τις/τα (them). They replace the full accusative form and are required in most sentences: 'I see him' = 'Τον βλέπω', literally 'Him I-see'. Stressed forms (εμένα, εσένα, αυτόν, αυτήν, αυτό...) are used for emphasis after prepositions or alone.\n\nWeak accusative clitics:\n- 1sg → με → εμένα\n- 2sg → σε → εσένα\n- 3sg masc. → τον → αυτόν\n- 3sg fem. → την → αυτήν\n- 3sg neut. → το → αυτό\n- 1pl → μας → εμάς\n- 2pl/formal → σας → εσάς\n- 3pl masc. → τους → αυτούς\n- 3pl fem. → τις → αυτές\n- 3pl neut. → τα → αυτά"
+      },
+      "contrast": {
+        "en": "English object pronouns follow the verb; Greek weak pronouns stand before it."
+      },
+      "examples": [
+        {
+          "l1": "I see him.",
+          "l2": "Τον βλέπω.",
+          "hint": {
+            "en": "clitic τον before the verb"
+          }
+        },
+        {
+          "l1": "Can you help me?",
+          "l2": "Μπορείς να με βοηθήσεις;",
+          "hint": {
+            "en": "clitic με before the verb"
+          }
+        },
+        {
+          "l1": "I love you.",
+          "l2": "Σ' αγαπώ.",
+          "hint": {
+            "en": "σε + αγαπώ → σ' αγαπώ (elision)"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Βλέπω την.",
+        "correct": "Την βλέπω.",
+        "why": {
+          "en": "Putting the clitic after the verb as in English. In Greek the clitic comes before the verb: 'Τον βλέπω', not 'Βλέπω τον'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Translate: 'I see her.' (use την)"
+        },
+        "solution": "Την βλέπω.",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "weak_object",
+        "pronouns_accusative"
+      ]
+    },
+    {
+      "id": "gr_a1_el_dec_008",
+      "level": "A1",
+      "category": "adjectives_adverbs",
+      "order": 10,
+      "title": {
+        "en": "Adjective agreement"
+      },
+      "summary": {
+        "en": "Greek adjectives must agree with their noun in gender, number, and case."
+      },
+      "explanation": {
+        "en": "Greek adjectives change their ending to match the noun they describe in gender, number, and case. Most adjectives have three sets of endings (masc./fem./neut.) and follow the same patterns as the nouns they modify: καλός (good) → καλή (fem.) → καλό (neut.). This is a bigger change than in English, where adjectives never change.\n\nAdjective καλός (good) in the nominative:\n- Masculine → ο καλός → οι καλοί\n- Feminine → η καλή → οι καλές\n- Neuter → το καλό → τα καλά"
+      },
+      "contrast": {
+        "en": "English adjectives never change; Greek adjectives agree in gender, number and case."
+      },
+      "examples": [
+        {
+          "l1": "The good man.",
+          "l2": "Ο καλός άντρας.",
+          "hint": {
+            "en": "masc.: καλός"
+          }
+        },
+        {
+          "l1": "The good woman.",
+          "l2": "Η καλή γυναίκα.",
+          "hint": {
+            "en": "fem.: καλή"
+          }
+        },
+        {
+          "l1": "The good children.",
+          "l2": "Τα καλά παιδιά.",
+          "hint": {
+            "en": "neut. pl.: καλά"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "η καλός γυναίκα",
+        "correct": "η καλή γυναίκα",
+        "why": {
+          "en": "Using the masculine adjective with a feminine or neuter noun. The adjective must match the noun: 'η καλή γυναίκα', not 'η καλός γυναίκα'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What form of 'καλός' goes with 'το παιδί'?"
+        },
+        "solution": "το καλό παιδί",
+        "accepted": [
+          "καλό"
+        ]
+      },
+      "tags": [
+        "adjectives_adverbs",
+        "adjective_agreement"
+      ]
+    },
+    {
+      "id": "gr_a1_el_prp_001",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 10,
+      "title": {
+        "en": "Prepositions taking the accusative"
+      },
+      "summary": {
+        "en": "Most Greek prepositions are followed by the accusative case."
+      },
+      "explanation": {
+        "en": "Greek prepositions are much simpler than German ones: nearly all common prepositions take the accusative. There is no dative case in Modern Greek. The most frequent are σε (to/in/at), από (from), με (with), για (for), χωρίς (without), προς (towards), κατά (against/during), μετά (after — also takes genitive).\n\nCommon prepositions with the accusative:\n- σε → to / in / at → Πάω σε ένα σπίτι.\n- από → from → Έρχομαι από την Ελλάδα.\n- με → with → Πάω με το λεωφορείο.\n- για → for / to → Αυτό είναι για σένα.\n- χωρίς → without → Πίνω καφέ χωρίς ζάχαρη.\n- προς → towards → Πηγαίνω προς το κέντρο.\n- κατά → against / during → Κατά τη διάρκεια της ημέρας."
+      },
+      "contrast": {
+        "en": "English prepositions take no case; Greek prepositions are followed by the accusative."
+      },
+      "examples": [
+        {
+          "l1": "I come from Greece.",
+          "l2": "Έρχομαι από την Ελλάδα.",
+          "hint": {
+            "en": "από + accusative: την Ελλάδα"
+          }
+        },
+        {
+          "l1": "I travel by bus.",
+          "l2": "Πάω με το λεωφορείο.",
+          "hint": {
+            "en": "με + accusative: το λεωφορείο"
+          }
+        },
+        {
+          "l1": "This is for you.",
+          "l2": "Αυτό είναι για σένα.",
+          "hint": {
+            "en": "για + stressed pronoun: σένα"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "από η Ελλάδα",
+        "correct": "από την Ελλάδα",
+        "why": {
+          "en": "Using the nominative after a preposition. Greek prepositions require the accusative: 'από την Ελλάδα', not 'από η Ελλάδα'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Πάω ___ το σχολείο.' (σε)"
+        },
+        "solution": "στο",
+        "accepted": [
+          "Πάω στο σχολείο."
+        ]
+      },
+      "tags": [
+        "prepositions",
+        "prepositions_taking",
+        "accusative"
+      ]
+    },
+    {
+      "id": "gr_a1_el_prp_002",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 20,
+      "title": {
+        "en": "σε: to / in / at"
+      },
+      "summary": {
+        "en": "σε is the most common Greek preposition and covers several English prepositions."
+      },
+      "explanation": {
+        "en": "σε corresponds to English 'to', 'in', 'at', 'on'. Before the definite article it fuses: σε + τον → στον, σε + την → στην, σε + το → στο, σε + τους → στους, σε + τις → στις, σε + τα → στα. This fusion is obligatory.\n\nσε + article fusion:\n- σε + τον → στον\n- σε + την → στην\n- σε + το → στο\n- σε + τους → στους\n- σε + τις → στις\n- σε + τα → στα"
+      },
+      "contrast": {
+        "en": "English keeps preposition and article apart; Greek fuses σε + article into στο, στη, στον."
+      },
+      "examples": [
+        {
+          "l1": "I go to the school.",
+          "l2": "Πηγαίνω στο σχολείο.",
+          "hint": {
+            "en": "σε + το → στο"
+          }
+        },
+        {
+          "l1": "I am at the station.",
+          "l2": "Είμαι στον σταθμό.",
+          "hint": {
+            "en": "σε + τον → στον"
+          }
+        },
+        {
+          "l1": "The book is on the table.",
+          "l2": "Το βιβλίο είναι στο τραπέζι.",
+          "hint": {
+            "en": "σε + το → στο"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "σε το σχολείο",
+        "correct": "στο σχολείο",
+        "why": {
+          "en": "Writing 'σε το' instead of 'στο'. The fusion is obligatory: 'στο σχολείο', not 'σε το σχολείο'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Fuse: 'σε + την τράπεζα' = ?"
+        },
+        "solution": "στην τράπεζα",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions"
+      ]
+    },
+    {
+      "id": "gr_a1_el_prp_003",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 30,
+      "title": {
+        "en": "Prepositions of place and time"
+      },
+      "summary": {
+        "en": "Common Greek prepositions for location, direction, and time."
+      },
+      "explanation": {
+        "en": "For A1 the key prepositions are: σε (in/at/to), από (from), για (for), με (with), κοντά (near, takes σε: κοντά σε), μακριά από (far from), μπροστά από (in front of), πίσω από (behind), πάνω σε (on top of), κάτω από (under), μέσα σε (inside). Many are actually adverb + preposition combinations.\n\nPlace and time prepositions:\n- κοντά σε → near → Κοντά στο σπίτι.\n- μακριά από → far from → Μακριά από την πόλη.\n- μπροστά από → in front of → Μπροστά από το μαγαζί.\n- πίσω από → behind → Πίσω από το κτίριο.\n- πάνω σε → on top of → Πάνω στο τραπέζι.\n- κάτω από → under → Κάτω από το κρεβάτι.\n- μέσα σε → inside → Μέσα στο κουτί.\n- μετά από → after (time) → Μετά από το μάθημα."
+      },
+      "contrast": {
+        "en": "English uses one-word prepositions like 'under'; Greek often uses two-part prepositions (κάτω από)."
+      },
+      "examples": [
+        {
+          "l1": "The cat is under the table.",
+          "l2": "Η γάτα είναι κάτω από το τραπέζι.",
+          "hint": {
+            "en": "κάτω από + accusative"
+          }
+        },
+        {
+          "l1": "The shop is near the station.",
+          "l2": "Το μαγαζί είναι κοντά στον σταθμό.",
+          "hint": {
+            "en": "κοντά σε + fused στον"
+          }
+        },
+        {
+          "l1": "I go to school after the lesson.",
+          "l2": "Πάω σχολείο μετά από το μάθημα.",
+          "hint": {
+            "en": "μετά από + accusative"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Το βιβλίο είναι σε το τραπέζι.",
+        "correct": "Το βιβλίο είναι πάνω στο τραπέζι.",
+        "why": {
+          "en": "Using 'σε' for 'under' or 'behind'. Greek uses combinations like 'κάτω από', 'πίσω από', not a single preposition."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Translate: 'The book is on the table.' (use πάνω σε)"
+        },
+        "solution": "Το βιβλίο είναι πάνω στο τραπέζι.",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions",
+        "prepositions_place",
+        "time"
+      ]
+    },
+    {
+      "id": "gr_a1_el_syn_001",
+      "level": "A1",
+      "category": "sentence_structure",
+      "order": 10,
+      "title": {
+        "en": "Basic word order: SVO and its flexibility"
+      },
+      "summary": {
+        "en": "Greek word order is more flexible than English, but SVO is the neutral default."
+      },
+      "explanation": {
+        "en": "The neutral Greek word order is Subject–Verb–Object (SVO), like English. However, because verb endings and case markers show who does what, Greek allows much freer word order than English for emphasis and topic. Subject pronouns are usually dropped. For A1, stick to SVO; recognise that OVS and VSO are also possible for emphasis.\n\nNeutral SVO vs. emphatic order:\n- SVO (neutral) → Ο Γιάννης διαβάζει το βιβλίο. → neutral statement\n- OVS → Το βιβλίο διαβάζει ο Γιάννης. → emphasis on 'the book'\n- VSO → Διαβάζει ο Γιάννης το βιβλίο. → emphasis on the action\n- No pronoun → Διαβάζω. → I read (pronoun dropped)"
+      },
+      "contrast": {
+        "en": "English word order is fixed; Greek allows fronting, usually with a clitic that repeats the object."
+      },
+      "examples": [
+        {
+          "l1": "I read the book.",
+          "l2": "Διαβάζω το βιβλίο.",
+          "hint": {
+            "en": "SVO with dropped subject"
+          }
+        },
+        {
+          "l1": "The book, John reads it.",
+          "l2": "Το βιβλίο το διαβάζει ο Γιάννης.",
+          "hint": {
+            "en": "topicalised object + clitic"
+          }
+        },
+        {
+          "l1": "Maria is reading.",
+          "l2": "Η Μαρία διαβάζει.",
+          "hint": {
+            "en": "SVO with subject"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Το βιβλίο διαβάζω.",
+        "correct": "Διαβάζω το βιβλίο.",
+        "why": {
+          "en": "Assuming English word order always works. Greek tolerates fronted objects, but then a clitic pronoun is often needed to repeat the object."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Make 'Το βιβλίο διαβάζω' sound neutral (SVO)."
+        },
+        "solution": "Διαβάζω το βιβλίο.",
+        "accepted": []
+      },
+      "tags": [
+        "sentence_structure",
+        "word_order",
+        "svo_its"
+      ]
+    },
+    {
+      "id": "gr_a1_el_syn_002",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 10,
+      "title": {
+        "en": "Yes/no questions"
+      },
+      "summary": {
+        "en": "Greek yes/no questions keep the same word order and use rising intonation."
+      },
+      "explanation": {
+        "en": "To form a yes/no question in Greek, keep the statement word order and raise your intonation at the end. You can optionally add 'μήπως' (perhaps/do...by any chance) for a softer question. There is no auxiliary 'do' as in English, and no inversion.\n\nStatement vs. yes/no question:\n- Statement → Μένεις στην Αθήνα. → you live in Athens\n- Question → Μένεις στην Αθήνα; → rising intonation only\n- Softer → Μήπως μένεις στην Αθήνα; → μήπως = by any chance"
+      },
+      "contrast": {
+        "en": "English uses do-support or inversion; Greek keeps the word order and asks by intonation."
+      },
+      "examples": [
+        {
+          "l1": "Do you live in Athens?",
+          "l2": "Μένεις στην Αθήνα;",
+          "hint": {
+            "en": "same word order, rising intonation"
+          }
+        },
+        {
+          "l1": "Are you tired?",
+          "l2": "Είσαι κουρασμένος;",
+          "hint": {
+            "en": "no inversion needed"
+          }
+        },
+        {
+          "l1": "Do you have time, by any chance?",
+          "l2": "Μήπως έχεις χρόνο;",
+          "hint": {
+            "en": "μήπως softens the question"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Do μένεις...;",
+        "correct": "Μένεις...;",
+        "why": {
+          "en": "Looking for a 'do' auxiliary or inverting subject and verb. Greek does neither: 'Μένεις...;' is enough."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Turn 'Έχεις χρόνο.' into a yes/no question."
+        },
+        "solution": "Έχεις χρόνο;",
+        "accepted": []
+      },
+      "tags": [
+        "questions_negation",
+        "yes_questions"
+      ]
+    },
+    {
+      "id": "gr_a1_el_syn_003",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 20,
+      "title": {
+        "en": "Wh-questions"
+      },
+      "summary": {
+        "en": "Greek question words come first, followed by the verb."
+      },
+      "explanation": {
+        "en": "Wh-questions begin with a question word: τι (what), ποιος/ποια/ποιο (who/which), πού (where), πότε (when), γιατί (why), πώς (how), πόσο (how much). The question word comes first, then the verb (with the subject usually omitted or at the end). The question mark in Greek is ';' (the Greek semicolon), not '?'.\n\nCommon question words:\n- τι → what → Τι κάνεις;\n- ποιος/ποια/ποιο → who / which → Ποιος είναι;\n- πού → where → Πού μένεις;\n- πότε → when → Πότε έρχεσαι;\n- γιατί → why → Γιατί κλαις;\n- πώς → how → Πώς είσαι;\n- πόσο → how much → Πόσο κάνει;"
+      },
+      "contrast": {
+        "en": "English writes '?'; Greek writes the semicolon ';' as question mark."
+      },
+      "examples": [
+        {
+          "l1": "What are you doing?",
+          "l2": "Τι κάνεις;",
+          "hint": {
+            "en": "τι + verb + (dropped subject)"
+          }
+        },
+        {
+          "l1": "Where do you live?",
+          "l2": "Πού μένεις;",
+          "hint": {
+            "en": "πού + verb"
+          }
+        },
+        {
+          "l1": "How are you?",
+          "l2": "Πώς είσαι;",
+          "hint": {
+            "en": "πώς + verb"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Τι κάνεις?",
+        "correct": "Τι κάνεις;",
+        "why": {
+          "en": "Using '?' instead of ';' at the end of a Greek question. In Greek the question mark is ';' (the Greek semicolon): 'Τι κάνεις;'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Ask 'When does the film start?' (use πότε)"
+        },
+        "solution": "Πότε αρχίζει η ταινία;",
+        "accepted": [
+          "Πότε ξεκινάει η ταινία;"
+        ]
+      },
+      "tags": [
+        "questions_negation",
+        "questions"
+      ]
+    },
+    {
+      "id": "gr_a1_el_syn_004",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 30,
+      "title": {
+        "en": "Negation: δεν"
+      },
+      "summary": {
+        "en": "Use δεν before the verb to negate statements and questions."
+      },
+      "explanation": {
+        "en": "Negation in Greek is simple: put δεν directly before the verb. Unlike English, no 'do/does' auxiliary is needed. Note that 'δεν' can be written 'δε' before a vowel or the letter κ (δεν έχω → δ' έχω is rare in writing; use δεν). For the future, combine θα + δεν → δεν θα or δε θα.\n\nNegation with δεν:\n- Καταλαβαίνω. → Δεν καταλαβαίνω. → I don't understand.\n- Έχω χρόνο. → Δεν έχω χρόνο. → I don't have time.\n- Θα πάω. → Δεν θα πάω. → I won't go.\n- Είμαι κουρασμένος. → Δεν είμαι κουρασμένος. → I'm not tired."
+      },
+      "contrast": {
+        "en": "English 'not' follows the auxiliary; Greek δεν stands directly before the verb."
+      },
+      "examples": [
+        {
+          "l1": "I do not understand.",
+          "l2": "Δεν καταλαβαίνω.",
+          "hint": {
+            "en": "δεν + verb"
+          }
+        },
+        {
+          "l1": "I do not have time.",
+          "l2": "Δεν έχω χρόνο.",
+          "hint": {
+            "en": "δεν + έχω"
+          }
+        },
+        {
+          "l1": "I will not go.",
+          "l2": "Δεν θα πάω.",
+          "hint": {
+            "en": "δεν before θα"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Καταλαβαίνω δεν.",
+        "correct": "Δεν καταλαβαίνω.",
+        "why": {
+          "en": "Using 'δεν' after the verb: 'Καταλαβαίνω δεν' is wrong. 'δεν' always comes directly before the verb."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Negate: 'Έχω χρόνο.'"
+        },
+        "solution": "Δεν έχω χρόνο.",
+        "accepted": []
+      },
+      "tags": [
+        "questions_negation",
+        "negation_δεν"
+      ]
+    },
+    {
+      "id": "gr_a1_el_syn_005",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 40,
+      "title": {
+        "en": "Negation: μην + subjunctive"
+      },
+      "summary": {
+        "en": "Use μην before the subjunctive to negate να-clauses and prohibitions."
+      },
+      "explanation": {
+        "en": "In subordinate clauses with να, and in negative commands, use μην instead of δεν. 'I don't want to go' = 'Δεν θέλω να μην πάω' (I don't want not-to go), but for the command 'Don't go!' use 'Μην πας!'. The choice between δεν and μην depends on whether the verb is indicative (δεν) or subjunctive/imperative (μην).\n\nδεν vs. μην:\n- Indicative → δεν → Δεν θέλω.\n- Subjunctive (να) → μην → Θέλω να μην πάω.\n- Negative imperative → μην → Μην πας!\n- Negative imperative (pl) → μην → Μην πάτε!"
+      },
+      "contrast": {
+        "en": "English negates commands with don't; Greek uses μην + subjunctive."
+      },
+      "examples": [
+        {
+          "l1": "Do not go!",
+          "l2": "Μην πας!",
+          "hint": {
+            "en": "μην + subjunctive imperative"
+          }
+        },
+        {
+          "l1": "Do not speak!",
+          "l2": "Μην μιλάς!",
+          "hint": {
+            "en": "μην + 2sg imperative"
+          }
+        },
+        {
+          "l1": "I want you not to leave.",
+          "l2": "Θέλω να μη φύγεις.",
+          "hint": {
+            "en": "μη (short form) in να-clause"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Δεν πας!",
+        "correct": "Μην πας!",
+        "why": {
+          "en": "Using 'δεν' in negative commands: 'Δεν πας!' is wrong; it means 'You don't go!' as a statement. Use 'Μην πας!' for 'Don't go!'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Say 'Do not eat!' in Greek."
+        },
+        "solution": "Μη φας!",
+        "accepted": [
+          "Μην φας!"
+        ]
+      },
+      "tags": [
+        "questions_negation",
+        "negation_μην",
+        "subjunctive"
+      ]
+    },
+    {
+      "id": "gr_a1_el_syn_006",
+      "level": "A1",
+      "category": "conjunctions",
+      "order": 10,
+      "title": {
+        "en": "Subordinate clauses: να, ότι, αν, γιατί, όταν"
+      },
+      "summary": {
+        "en": "Common subordinate conjunctions and the verb forms they take."
+      },
+      "explanation": {
+        "en": "The main subordinators are: να (subjunctive: to/in order to), ότι (that — after verbs of saying/thinking), αν (if — conditionals), γιατί (because), όταν (when — habitual/conditional). Note that να takes the subjunctive (same form as the future verb), while ότι takes the indicative. Unlike English, there is no special word order in subordinate clauses: the verb stays where it normally is.\n\nCommon subordinate conjunctions:\n- να → to / that (subj.) → subjunctive → Θέλω να πάω.\n- ότι → that (statement) → indicative → Νομίζω ότι είναι καλά.\n- αν → if → indicative or subjunctive → Αν έρθεις, θα δεις.\n- γιατί → because → indicative → Δεν ήρθα γιατί ήμουν άρρωστος.\n- όταν → when (habitual) → indicative → Όταν βρέχει, μένω σπίτι."
+      },
+      "contrast": {
+        "en": "English uses 'that' for facts and 'to' for wishes; Greek uses ότι for facts and να for wishes."
+      },
+      "examples": [
+        {
+          "l1": "I think that he is fine.",
+          "l2": "Νομίζω ότι είναι καλά.",
+          "hint": {
+            "en": "ότι + indicative"
+          }
+        },
+        {
+          "l1": "If you come, you will see.",
+          "l2": "Αν έρθεις, θα δεις.",
+          "hint": {
+            "en": "αν + subjunctive + future"
+          }
+        },
+        {
+          "l1": "I did not come because I was ill.",
+          "l2": "Δεν ήρθα γιατί ήμουν άρρωστος.",
+          "hint": {
+            "en": "γιατί + indicative"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Νομίζω να έρθει.",
+        "correct": "Νομίζω ότι θα έρθει.",
+        "why": {
+          "en": "Using 'να' where 'ότι' is required (and vice versa). 'Νομίζω να έρθει' sounds wrong; use 'Νομίζω ότι θα έρθει' (I think he will come)."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Complete: 'Νομίζω ___ είναι καλός.' (that)"
+        },
+        "solution": "ότι",
+        "accepted": []
+      },
+      "tags": [
+        "conjunctions",
+        "subordinate_clauses",
+        "ότι_γιατί"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2304 @@
+{
+  "schema_version": "2.0.0",
+  "content_version": "0.1.0",
+  "generated": "2026-12-18",
+  "framework": "CEFR",
+  "direction": {
+    "l1": "en",
+    "l2": "it"
+  },
+  "ui_languages": [
+    "en"
+  ],
+  "l1_variant": "en-GB",
+  "l2_variant": "it-IT",
+  "content_status": "draft",
+  "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "sources": [
+      "CEFR A1 descriptors",
+      "CILS A1",
+      "CELI A1",
+      "telc Italiano A1"
+    ]
+  },
+  "field_docs": {
+    "id": "stable, unique, never reuse. Recommendation: L2 prefix, e.g. gr_a1_de_vrb_001 (progress key)",
+    "level": "CEFR level, e.g. A1",
+    "category": "ID of a category from categories",
+    "order": "sort order within the category, in steps of 10",
+    "title": "UI title, keyed by ui_languages",
+    "summary": "one sentence for the list view, keyed by ui_languages",
+    "explanation": "detailed explanation, keyed by ui_languages",
+    "contrast": "core difference L1 - L2, keyed by ui_languages",
+    "examples": "list of {l1, l2, hint?}; hint keyed by ui_languages",
+    "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+    "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+    "prerequisites": "optional, IDs of blocks that should be read first",
+    "exam_focus": "optional, exam hint, keyed by ui_languages",
+    "tags": "free keywords for filter/search"
+  },
+  "levels": [
+    "A1"
+  ],
+  "levels_info": [
+    {
+      "level": "A1",
+      "title": {
+        "en": "Beginner"
+      },
+      "can_do": {
+        "en": "Understand and build simple sentences about yourself and everyday life."
+      },
+      "exams": [
+        "CILS A1",
+        "CELI A1",
+        "telc Italiano A1"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "sentence_structure",
+      "order": 1,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Sentence structure and word order"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "questions_negation",
+      "order": 2,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Questions and negation"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "verbs_tenses",
+      "order": 3,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Verbs and tenses"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "nouns_articles",
+      "order": 4,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Nouns and articles"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "pronouns",
+      "order": 5,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Pronouns"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "adjectives_adverbs",
+      "order": 6,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Adjectives, adverbs, comparison"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "prepositions",
+      "order": 7,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Prepositions"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "essere_avere",
+      "order": 8,
+      "scope": "it",
+      "parent": "verbs_tenses",
+      "title": {
+        "en": "essere, avere, stare, c'è and ci sono"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "modal_verbs",
+      "order": 9,
+      "scope": "it",
+      "parent": "verbs_tenses",
+      "title": {
+        "en": "potere, volere, dovere (modal verbs)"
+      },
+      "levels": [
+        "A1"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "gr_a1_it_vrb_001",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 10,
+      "title": {
+        "en": "Present tense: regular -are, -ere, -ire verbs"
+      },
+      "summary": {
+        "en": "Italian has three regular conjugation patterns, and the verb ending shows the person."
+      },
+      "explanation": {
+        "en": "English keeps almost the same form (I speak, you speak, we speak) and only adds -s for he speaks. Italian changes the ending for every person, so the verb itself tells you who acts. Remove -are, -ere or -ire and add the endings: parlare gives parlo, parli, parla, parliamo, parlate, parlano. The tu form always ends in -i, the noi form always ends in -iamo, and the loro form ends in -ano or -ono. Some -ire verbs insert -isc-: capire gives capisco, capisci, capisce, capiscono, a pattern English has no equivalent for.\n\nPresent tense of parlare (to speak), prendere (to take), dormire (to sleep):\n- io → parlo → prendo → dormo\n- tu → parli → prendi → dormi\n- lui/lei/Lei → parla → prende → dorme\n- noi → parliamo → prendiamo → dormiamo\n- voi → parlate → prendete → dormite\n- loro → parlano → prendono → dormono"
+      },
+      "contrast": {
+        "en": "English has one present pattern; Italian has three conjugation classes (-are, -ere, -ire) with their own endings."
+      },
+      "examples": [
+        {
+          "l1": "I speak a little Italian.",
+          "l2": "Parlo un po' di italiano.",
+          "hint": {
+            "en": "parlare: io parlo"
+          }
+        },
+        {
+          "l1": "You take the bus every morning.",
+          "l2": "Prendi l'autobus ogni mattina.",
+          "hint": {
+            "en": "prendere: tu prendi"
+          }
+        },
+        {
+          "l1": "We sleep eight hours.",
+          "l2": "Dormiamo otto ore.",
+          "hint": {
+            "en": "dormire: noi dormiamo"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "io parla",
+        "correct": "io parlo",
+        "why": {
+          "en": "Using one flat verb form as in English: 'io parla' is wrong, it must be 'io parlo'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the tu form of prendere?"
+        },
+        "solution": "prendi",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "present_tense",
+        "regular_ere"
+      ]
+    },
+    {
+      "id": "gr_a1_it_vrb_002",
+      "level": "A1",
+      "category": "essere_avere",
+      "order": 10,
+      "title": {
+        "en": "Essere versus stare: two verbs for be"
+      },
+      "summary": {
+        "en": "Essere covers identity, origin, job, lasting qualities, and place, while stare covers health, mood, and the progressive."
+      },
+      "explanation": {
+        "en": "English has one verb be for everything: I am American, I am in Rome, I am fine. Italian splits the work. Essere covers identity, origin, jobs, lasting qualities, and location: Sono americano, Sono di Roma, Sono a Roma, Sono insegnante. Stare covers health, mood, and temporary condition: Sto bene, Come stai?, Sto attento. Stare is also the helper for the progressive: Sto parlando. English I am fine therefore becomes Sto bene, never sono bene, while I am in Rome stays Sono a Roma.\n\nPresent tense of essere (to be) and stare (to stay, to be doing) with typical uses:\n- io → sono → sto\n- tu → sei → stai\n- lui/lei/Lei → è → sta\n- noi → siamo → stiamo\n- voi → siete → state\n- loro → sono → stanno\n- Permanent / right now → Sono felice. (a happy person) → Sto bene. (feeling well now)\n- Place / posture → Sono in ufficio. (location) → Sto seduto. (sitting)\n- Identity / action in progress → Sono americano. → Sto parlando."
+      },
+      "contrast": {
+        "en": "English 'be' covers everything; Italian splits essere (identity, place) from stare (health, mood, progressive)."
+      },
+      "examples": [
+        {
+          "l1": "I am American and I live in Boston.",
+          "l2": "Sono americano e abito a Boston.",
+          "hint": {
+            "en": "essere for identity"
+          }
+        },
+        {
+          "l1": "How are you? I am fine, thanks.",
+          "l2": "Come stai? Sto bene, grazie.",
+          "hint": {
+            "en": "stare for health"
+          }
+        },
+        {
+          "l1": "She is at home, and she is studying right now.",
+          "l2": "Lei è a casa e sta studiando.",
+          "hint": {
+            "en": "essere place, stare progressive"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Sono bene.",
+        "correct": "Sto bene.",
+        "why": {
+          "en": "English uses one verb be, so learners write 'Sono bene' instead of the correct 'Sto bene'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which verb do you use to say how you feel today?"
+        },
+        "solution": "stare (sto bene)",
+        "accepted": [
+          "stare"
+        ]
+      },
+      "tags": [
+        "essere_avere",
+        "essere_stare",
+        "two_verbs"
+      ]
+    },
+    {
+      "id": "gr_a1_it_vrb_003",
+      "level": "A1",
+      "category": "essere_avere",
+      "order": 20,
+      "title": {
+        "en": "Avere, c'è, ci sono, and fa"
+      },
+      "summary": {
+        "en": "Italian uses avere for possession, age, and physical needs, c'è and ci sono for there is and there are, and fa for ago."
+      },
+      "explanation": {
+        "en": "English says I am twenty-five years old, I am hungry, I am cold; Italian uses avere, literally I have: Ho venticinque anni, Ho fame, Ho caldo, Ho sete, Ho bisogno di aiuto. Avere also shows possession: Ho una macchina. For there is and there are English changes only the noun, while Italian changes the whole phrase: C'è un problema, Ci sono due problemi. For ago English puts ago after the time expression, and Italian does the same with fa, but the verb is past: Sono arrivato due ore fa.\n\nPresent tense of avere (to have) plus the patterns c'è, ci sono, and fa:\n- io → ho → Ho fame.\n- tu → hai → Hai due fratelli.\n- lui/lei/Lei → ha → Ha venticinque anni.\n- noi → abbiamo → Abbiamo una macchina.\n- voi → avete → Avete bisogno di aiuto.\n- loro → hanno → Hanno caldo.\n- there is → c'è → C'è un problema.\n- there are → ci sono → Ci sono due problemi.\n- ago → fa → Sono arrivato due ore fa."
+      },
+      "contrast": {
+        "en": "English says 'I am 25'; Italian uses avere for age and needs, and c'è/ci sono for there is/are."
+      },
+      "examples": [
+        {
+          "l1": "I am twenty-five years old.",
+          "l2": "Ho venticinque anni.",
+          "hint": {
+            "en": "avere for age"
+          }
+        },
+        {
+          "l1": "There are two problems, and I am hungry.",
+          "l2": "Ci sono due problemi e ho fame.",
+          "hint": {
+            "en": "ci sono, ho fame"
+          }
+        },
+        {
+          "l1": "I need help, and there is no coffee.",
+          "l2": "Ho bisogno di aiuto e non c'è caffè.",
+          "hint": {
+            "en": "avere bisogno di"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Io sono venticinque anni.",
+        "correct": "Ho venticinque anni.",
+        "why": {
+          "en": "English uses be for age and feelings, so 'Io sono venticinque anni' is wrong; say 'Ho venticinque anni'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say that there are three chairs in the room?"
+        },
+        "solution": "Ci sono tre sedie nella stanza.",
+        "accepted": []
+      },
+      "tags": [
+        "essere_avere",
+        "avere_sono"
+      ]
+    },
+    {
+      "id": "gr_a1_it_vrb_004",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 20,
+      "title": {
+        "en": "Andare and fare: irregular everyday verbs"
+      },
+      "summary": {
+        "en": "Andare (to go) and fare (to do, to make) are irregular in every person and appear in many fixed expressions."
+      },
+      "explanation": {
+        "en": "English go and do change little: I go, he goes, I do, he does. Italian andare and fare are irregular in every person: vado, vai, va, andiamo, andate, vanno and faccio, fai, fa, facciamo, fate, fanno. Fare covers both do and make and sits in phrases where English uses other verbs: fare la colazione (to have breakfast), fare una domanda (to ask a question), fare una foto (to take a picture). Weather uses fare where English uses be: Fa caldo, Fa freddo. Andiamo! is the natural way to say let's go.\n\nPresent tense of andare (to go) and fare (to do, to make):\n- io → vado → faccio\n- tu → vai → fai\n- lui/lei/Lei → va → fa\n- noi → andiamo → facciamo\n- voi → andate → fate\n- loro → vanno → fanno"
+      },
+      "contrast": {
+        "en": "English 'have breakfast'; Italian uses fare in such expressions (fare colazione)."
+      },
+      "examples": [
+        {
+          "l1": "I go to work by train every day.",
+          "l2": "Vado al lavoro in treno ogni giorno.",
+          "hint": {
+            "en": "andare: io vado"
+          }
+        },
+        {
+          "l1": "We have breakfast at seven.",
+          "l2": "Facciamo colazione alle sette.",
+          "hint": {
+            "en": "fare la colazione"
+          }
+        },
+        {
+          "l1": "Today it is hot, so we are going to the beach.",
+          "l2": "Oggi fa caldo, quindi andiamo al mare.",
+          "hint": {
+            "en": "fa caldo, al mare"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "avere colazione",
+        "correct": "fare colazione",
+        "why": {
+          "en": "English says have breakfast, so a word-for-word 'avere colazione' is wrong; Italian uses 'fare colazione'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the noi form of andare?"
+        },
+        "solution": "noi andiamo",
+        "accepted": [
+          "andiamo"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "andare_fare",
+        "irregular_everyday"
+      ]
+    },
+    {
+      "id": "gr_a1_it_vrb_005",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 10,
+      "title": {
+        "en": "Subject pronouns are usually dropped"
+      },
+      "summary": {
+        "en": "Italian normally leaves out the subject pronoun because the verb ending already shows the person."
+      },
+      "explanation": {
+        "en": "English needs a subject in every sentence, even the empty it in it rains. Italian normally drops it because the ending already shows the person: Parlo italiano, Prendi l'autobus, Piove. Keep the pronoun only for emphasis or contrast: Io lavoro, ma tu dormi. A pronoun also helps when the form is ambiguous, since parla can mean he speaks, she speaks, or formal you speak, so Lei parla italiano clears it up. Repeating io in every sentence sounds heavy, not careful.\n\nThe same sentence with and without the subject pronoun:\n- io → io parlo italiano → parlo italiano → I speak Italian\n- tu → tu sei americano → sei americano → you are American\n- lui/lei/Lei → lui lavora qui → lavora qui → he works here\n- noi → noi siamo pronti → siamo pronti → we are ready\n- voi → voi avete ragione → avete ragione → you are right\n- loro → loro dormono → dormono → they sleep"
+      },
+      "contrast": {
+        "en": "English always names the subject; Italian drops the pronoun unless it is stressed."
+      },
+      "examples": [
+        {
+          "l1": "I speak Italian and I live in Rome.",
+          "l2": "Parlo italiano e abito a Roma.",
+          "hint": {
+            "en": "no io needed"
+          }
+        },
+        {
+          "l1": "It is raining, so we are staying home.",
+          "l2": "Piove, quindi restiamo a casa.",
+          "hint": {
+            "en": "no empty it"
+          }
+        },
+        {
+          "l1": "I work, but you sleep.",
+          "l2": "Io lavoro, ma tu dormi.",
+          "hint": {
+            "en": "pronouns for contrast"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Io parlo, io mangio, io dormo. (neutral)",
+        "correct": "Parlo, mangio, dormo. (neutral)",
+        "why": {
+          "en": "Copying the English habit of naming the subject every time ('Io parlo, io mangio, io dormo') sounds heavy and unnatural."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "When does Italian keep the subject pronoun?"
+        },
+        "solution": "Per enfasi: 'Io parlo, tu no.'",
+        "accepted": [
+          "per enfasi"
+        ]
+      },
+      "tags": [
+        "pronouns",
+        "subject_pronouns",
+        "usually_dropped"
+      ]
+    },
+    {
+      "id": "gr_a1_it_vrb_006",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 20,
+      "title": {
+        "en": "Tu, Lei, voi: three ways to say you"
+      },
+      "summary": {
+        "en": "Italian distinguishes informal tu, formal Lei with a third-person verb, and plural voi."
+      },
+      "explanation": {
+        "en": "English has one you for your best friend and for a judge. Italian has three registers. Tu is informal singular and takes the second person singular: Tu parli, Come ti chiami? Lei is formal singular, written with a capital, and takes the third person singular: Lei parla, Come si chiama? Its object pronouns are La and Le and its possessive is Suo. Voi is the plural for two or more people: Voi parlate, Come vi chiamate? An ultraformal plural Loro exists, but it is rare and dated, so use voi.\n\nThe three registers of address with their verb forms and pronouns:\n- tu → informal, one person → second person singular: parli → Tu parli italiano?\n- Lei → formal, one person → third person singular: parla → Lei parla italiano?\n- voi → plural, two or more people → second person plural: parlate → Voi parlate italiano?\n- Lei with pronouns → formal, one person → La (direct), Le (indirect), Suo (possessive) → Le scrivo domani."
+      },
+      "contrast": {
+        "en": "English has only you; Italian splits tu (informal), Lei (formal, third-person verb) and voi (plural)."
+      },
+      "examples": [
+        {
+          "l1": "Do you speak English, Marco?",
+          "l2": "Tu parli inglese, Marco?",
+          "hint": {
+            "en": "tu: informal singular"
+          }
+        },
+        {
+          "l1": "Excuse me, do you speak English?",
+          "l2": "Mi scusi, Lei parla inglese?",
+          "hint": {
+            "en": "Lei: formal, third person"
+          }
+        },
+        {
+          "l1": "Are you guys coming with us?",
+          "l2": "Voi venite con noi?",
+          "hint": {
+            "en": "voi: plural you"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Tu parla. (to a stranger)",
+        "correct": "Lei parla. (to a stranger)",
+        "why": {
+          "en": "English has only you, so learners write 'Tu parla' or address a stranger with 'tu' instead of the polite 'Lei parla'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which form do you use with a doctor you do not know?"
+        },
+        "solution": "Lei",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "lei_voi",
+        "three_ways"
+      ]
+    },
+    {
+      "id": "gr_a1_it_vrb_007",
+      "level": "A1",
+      "category": "modal_verbs",
+      "order": 10,
+      "title": {
+        "en": "Modal verbs plus a bare infinitive"
+      },
+      "summary": {
+        "en": "Potere, dovere, volere, and sapere are followed directly by an infinitive with no preposition in between."
+      },
+      "explanation": {
+        "en": "English modal verbs take a bare infinitive (I can swim) except want, which needs to (I want to go). Italian never inserts a preposition after potere, dovere, volere, or sapere: posso entrare, devo studiare, voglio andare, so nuotare. Sapere plus infinitive means know how to, a skill, while conoscere means be familiar with a person or place. Dovere is must or have to, potere is can or may. All four are irregular: posso, puoi, può, possiamo, potete, possono.\n\nPresent tense of potere (can), dovere (must), volere (want), sapere (know how to):\n- io → posso → devo → voglio → so\n- tu → puoi → devi → vuoi → sai\n- lui/lei/Lei → può → deve → vuole → sa\n- noi → possiamo → dobbiamo → vogliamo → sappiamo\n- voi → potete → dovete → volete → sapete\n- loro → possono → devono → vogliono → sanno"
+      },
+      "contrast": {
+        "en": "English 'want to go' uses to; Italian modal verbs take the infinitive with no preposition."
+      },
+      "examples": [
+        {
+          "l1": "I want to go home.",
+          "l2": "Voglio andare a casa.",
+          "hint": {
+            "en": "no preposition after volere"
+          }
+        },
+        {
+          "l1": "Can we come in?",
+          "l2": "Possiamo entrare?",
+          "hint": {
+            "en": "potere plus infinitive"
+          }
+        },
+        {
+          "l1": "She can swim, but she has to work today.",
+          "l2": "Lei sa nuotare, ma deve lavorare oggi.",
+          "hint": {
+            "en": "sapere means know how to"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "voglio a andare",
+        "correct": "voglio andare",
+        "why": {
+          "en": "English says want to go, so learners add a preposition and write 'voglio a andare' or 'voglio di andare' instead of 'voglio andare'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say that you have to study?"
+        },
+        "solution": "Devo studiare.",
+        "accepted": []
+      },
+      "tags": [
+        "modal_verbs",
+        "plus_bare"
+      ]
+    },
+    {
+      "id": "gr_a1_it_vrb_008",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 30,
+      "title": {
+        "en": "Piacere: saying what you like"
+      },
+      "summary": {
+        "en": "With piacere the thing you like is the subject, and the person who likes it is an indirect pronoun."
+      },
+      "explanation": {
+        "en": "English says I like coffee, with the person as subject. Italian turns it around: Mi piace il caffè, literally coffee is pleasing to me. The thing liked is the subject, so a plural noun needs piacciono: Mi piacciono le mele. Keep the article before the noun, and use singular piace with an infinitive: Mi piace leggere. The person is an indirect pronoun: mi, ti, gli, le, Le, ci, vi; for a loro the standard is a loro piace, while gli is common in speech. Emphasis adds a me: A me piace il mare.\n\nIndirect pronouns with piace (singular) and piacciono (plural):\n- io → mi → Mi piace il caffè.\n- tu → ti → Ti piace il tè?\n- lui → gli → Gli piace la pizza.\n- lei → le → Le piace la pizza.\n- Lei (formal) → Le → Le piace questo vino?\n- noi → ci → Ci piacciono le mele.\n- voi → vi → Vi piace viaggiare.\n- loro → gli (a loro) → A loro piace il mare."
+      },
+      "contrast": {
+        "en": "English says 'I like coffee'; Italian says 'coffee pleases me' and the verb agrees with the thing."
+      },
+      "examples": [
+        {
+          "l1": "I like coffee.",
+          "l2": "Mi piace il caffè.",
+          "hint": {
+            "en": "piace with a singular noun"
+          }
+        },
+        {
+          "l1": "I like apples.",
+          "l2": "Mi piacciono le mele.",
+          "hint": {
+            "en": "piacciono with a plural noun"
+          }
+        },
+        {
+          "l1": "I like the sea, and I like reading.",
+          "l2": "A me piace il mare e mi piace leggere.",
+          "hint": {
+            "en": "a me for emphasis"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Mi piace le mele.",
+        "correct": "Mi piacciono le mele.",
+        "why": {
+          "en": "English makes the person the subject, so 'Io piaccio il caffè' and 'Mi piace le mele' are wrong; say 'Mi piace il caffè' and 'Mi piacciono le mele'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "When do you use piacciono instead of piace?"
+        },
+        "solution": "Mi piacciono le mele.",
+        "accepted": [
+          "con il plurale"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "piacere_you",
+        "like"
+      ]
+    },
+    {
+      "id": "gr_a1_it_vrb_009",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 40,
+      "title": {
+        "en": "Future meaning: present, stare per, futuro"
+      },
+      "summary": {
+        "en": "Italian often uses the present with a time word for the future, stare per for about to, and the futuro semplice for predictions."
+      },
+      "explanation": {
+        "en": "English marks the future with will or going to. Italian often keeps the present and adds a time word: Domani parto, Arrivo tra due ore. For an action about to happen, use stare per plus the infinitive: Sto per uscire, Sta per piovere. The futuro semplice (parlerò, partirò, parleranno) exists and is worth recognizing, but in everyday talk the present with domani or tra due ore is more common than an English-style will in every sentence.\n\nStare per plus infinitive: an action that is about to happen:\n- io → sto per → Sto per uscire.\n- tu → stai per → Stai per perdere l'autobus.\n- lui/lei/Lei → sta per → Sta per piovere.\n- noi → stiamo per → Stiamo per mangiare.\n- voi → state per → State per partire.\n- loro → stanno per → Stanno per arrivare."
+      },
+      "contrast": {
+        "en": "English 'going to' uses be; Italian uses stare per + infinitive without a preposition."
+      },
+      "examples": [
+        {
+          "l1": "Tomorrow I am leaving for Rome.",
+          "l2": "Domani parto per Roma.",
+          "hint": {
+            "en": "present plus a time word"
+          }
+        },
+        {
+          "l1": "I am about to go out.",
+          "l2": "Sto per uscire.",
+          "hint": {
+            "en": "stare per plus infinitive"
+          }
+        },
+        {
+          "l1": "I will arrive in two hours.",
+          "l2": "Arrivo tra due ore.",
+          "hint": {
+            "en": "tra for time from now"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "sto per a uscire",
+        "correct": "sto per uscire",
+        "why": {
+          "en": "English going to tempts learners to write 'sto per a uscire'; Italian says 'sto per uscire' with no preposition."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say that the train is about to leave?"
+        },
+        "solution": "Il treno sta per partire.",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "future_meaning",
+        "present_stare"
+      ]
+    },
+    {
+      "id": "gr_a1_it_vrb_010",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 50,
+      "title": {
+        "en": "Progressive: stare plus the gerund"
+      },
+      "summary": {
+        "en": "Italian forms the progressive with stare plus a gerund in -ando or -endo, never with an infinitive."
+      },
+      "explanation": {
+        "en": "English builds the progressive with be plus -ing: I am speaking. Italian uses stare plus a gerund: -are verbs give -ando (parlando), -ere and -ire verbs give -endo (prendendo, dormendo). So I am speaking is Sto parlando and I am eating is Sto mangiando. The past shifts stare only: Stava dormendo. Never use an infinitive after stare. Italian also uses the progressive less than English, because the simple present Parlo italiano already covers both I speak and I am speaking.\n\nStare plus gerund in the present, with -ando and -endo forms:\n- io → sto → Sto parlando con Marco.\n- tu → stai → Stai prendendo il treno?\n- lui/lei/Lei → sta → Sta dormendo.\n- noi → stiamo → Stiamo mangiando una pizza.\n- voi → state → State leggendo il messaggio?\n- loro → stanno → Stanno uscendo dall'ufficio."
+      },
+      "contrast": {
+        "en": "English progressive is be + -ing; Italian is stare + gerund (-ando / -endo), never an infinitive."
+      },
+      "examples": [
+        {
+          "l1": "I am eating, I will call you back later.",
+          "l2": "Sto mangiando, ti richiamo dopo.",
+          "hint": {
+            "en": "stare plus -ando"
+          }
+        },
+        {
+          "l1": "We are reading the newspaper.",
+          "l2": "Stiamo leggendo il giornale.",
+          "hint": {
+            "en": "stiamo plus -endo"
+          }
+        },
+        {
+          "l1": "She was sleeping when I called.",
+          "l2": "Stava dormendo quando ho chiamato.",
+          "hint": {
+            "en": "past progressive: stava"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "sto parlare",
+        "correct": "sto parlando",
+        "why": {
+          "en": "English am speaking leads to 'sto parlare' or 'sto a parlare'; only 'sto parlando' is correct."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the gerund of dormire?"
+        },
+        "solution": "dormendo",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "progressive_stare",
+        "plus_gerund"
+      ]
+    },
+    {
+      "id": "gr_a1_it_vrb_011",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 60,
+      "title": {
+        "en": "Passato prossimo with avere"
+      },
+      "summary": {
+        "en": "Most Italian verbs form the spoken past with avere plus a past participle in -ato, -uto, or -ito."
+      },
+      "explanation": {
+        "en": "English separates I spoke, I have spoken, and I did speak; Italian covers all three with the passato prossimo: ho parlato. Build it with the present of avere plus a participle: -are gives -ato (parlato), -ere gives -uto (creduto), -ire gives -ito (dormito). Many -ere verbs are irregular, like prendere with preso. With avere the participle never changes for gender or number: Maria ha parlato, Loro hanno parlato is built the same way. There is no helper do: questions keep the normal order, and non comes before the auxiliary: Non ho parlato.\n\nPassato prossimo with avere: parlare, prendere, dormire:\n- io → ho parlato → ho preso → ho dormito\n- tu → hai parlato → hai preso → hai dormito\n- lui/lei/Lei → ha parlato → ha preso → ha dormito\n- noi → abbiamo parlato → abbiamo preso → abbiamo dormito\n- voi → avete parlato → avete preso → avete dormito\n- loro → hanno parlato → hanno preso → hanno dormito"
+      },
+      "contrast": {
+        "en": "English uses did for negatives; Italian puts non first: non ho parlato."
+      },
+      "examples": [
+        {
+          "l1": "I talked to Marco yesterday.",
+          "l2": "Ho parlato con Marco ieri.",
+          "hint": {
+            "en": "avere plus -ato"
+          }
+        },
+        {
+          "l1": "We took the bus this morning.",
+          "l2": "Abbiamo preso l'autobus stamattina.",
+          "hint": {
+            "en": "prendere gives preso"
+          }
+        },
+        {
+          "l1": "She has not slept well.",
+          "l2": "Non ha dormito bene.",
+          "hint": {
+            "en": "non before the auxiliary"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Ho non parlato.",
+        "correct": "Non ho parlato.",
+        "why": {
+          "en": "English uses did for negatives, so 'Ho non parlato' is wrong; the negation comes first: 'Non ho parlato'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which auxiliary does parlare take in the passato prossimo?"
+        },
+        "solution": "avere",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "passato_prossimo",
+        "avere"
+      ]
+    },
+    {
+      "id": "gr_a1_it_vrb_012",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 70,
+      "title": {
+        "en": "Passato prossimo with essere and irregular participles"
+      },
+      "summary": {
+        "en": "Verbs of movement, change of state, and all reflexives use essere, and the participle agrees with the subject."
+      },
+      "explanation": {
+        "en": "English always uses have in the perfect (I have gone). Italian uses essere with verbs of movement, change of state, and staying, and with every reflexive: sono andato, è venuto, siamo stati, mi sono alzato. The participle then agrees like an adjective: sono andata for a woman, siamo andati or siamo andate for a group. Many participles are irregular and must be learned: fatto, detto, visto, preso, letto, scritto, aperto, chiuso, stato, venuto. Verbs like fare and vedere still take avere: Ho fatto colazione.\n\nCommon irregular participles with their auxiliary:\n- andare → andato → essere → Sono andata a Roma.\n- venire → venuto → essere → Marco è venuto con noi.\n- essere → stato → essere → Siamo stati a casa.\n- fare → fatto → avere → Ho fatto colazione.\n- dire → detto → avere → Hai detto la verità.\n- vedere → visto → avere → Abbiamo visto un bel film.\n- prendere → preso → avere → Ho preso il treno.\n- leggere → letto → avere → Hai letto il messaggio?\n- scrivere → scritto → avere → Ho scritto una lettera.\n- aprire → aperto → avere → Hanno aperto il negozio.\n- chiudere → chiuso → avere → Hanno chiuso il museo."
+      },
+      "contrast": {
+        "en": "English always uses have; Italian movement and reflexive verbs take essere and agree the participle."
+      },
+      "examples": [
+        {
+          "l1": "I went to Rome last week.",
+          "l2": "Sono andata a Roma la settimana scorsa.",
+          "hint": {
+            "en": "female speaker: sono andata"
+          }
+        },
+        {
+          "l1": "We got up early this morning.",
+          "l2": "Ci siamo alzati presto stamattina.",
+          "hint": {
+            "en": "reflexive with essere, plural agreement"
+          }
+        },
+        {
+          "l1": "Marco came by train and we made a cake.",
+          "l2": "Marco è venuto in treno e abbiamo fatto una torta.",
+          "hint": {
+            "en": "venuto with essere, fatto with avere"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "ho andato",
+        "correct": "sono andato",
+        "why": {
+          "en": "English always uses have, so 'ho andato', 'ho stato' and 'ho venuto' are wrong; use 'sono andato', 'sono stato', 'sono venuto', and a female speaker says 'sono andata'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How does the participle change when a woman says she went out?"
+        },
+        "solution": "sono andata",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "passato_prossimo",
+        "essere_irregular"
+      ]
+    },
+    {
+      "id": "gr_a1_it_vrb_013",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 80,
+      "title": {
+        "en": "Imperfetto versus passato prossimo"
+      },
+      "summary": {
+        "en": "The imperfetto describes habits and background, while the passato prossimo reports single finished events."
+      },
+      "explanation": {
+        "en": "English separates used to talk, was talking, and talked; Italian splits them differently. The imperfetto covers habits, descriptions, and background: parlavo, parlavamo, and with irregular verbs ero, stavo, avevo, andavo, facevo. The passato prossimo reports one finished event: ho parlato, sono arrivato. The endings are -avo, -evo, -ivo plus the usual person endings. In a combined sentence the background takes the imperfetto and the interruption the passato prossimo: Leggevo quando è arrivato Marco. English I was reading and I read therefore map to two different Italian tenses.\n\nImperfetto of parlare, prendere, dormire, with a contrast to the passato prossimo:\n- io → parlavo → prendevo → dormivo\n- tu → parlavi → prendevi → dormivi\n- lui/lei/Lei → parlava → prendeva → dormiva\n- noi → parlavamo → prendevamo → dormivamo\n- voi → parlavate → prendevate → dormivate\n- loro → parlavano → prendevano → dormivano\n- Habit: used to → parlavo ogni giorno → prendevo il treno → dormivo otto ore\n- Finished event → ho parlato ieri → ho preso il treno → ho dormito bene"
+      },
+      "contrast": {
+        "en": "English 'was -ing' covers the background; Italian uses the imperfetto, not the passato prossimo."
+      },
+      "examples": [
+        {
+          "l1": "When I was a kid, I used to go to the beach every summer.",
+          "l2": "Quando ero bambino, andavo al mare ogni estate.",
+          "hint": {
+            "en": "imperfetto for habits"
+          }
+        },
+        {
+          "l1": "I was reading when Marco arrived.",
+          "l2": "Leggevo quando è arrivato Marco.",
+          "hint": {
+            "en": "background plus finished event"
+          }
+        },
+        {
+          "l1": "Every morning I used to have breakfast at seven, and I was always hungry.",
+          "l2": "Ogni mattina facevo colazione alle sette e avevo sempre fame.",
+          "hint": {
+            "en": "facevo and avevo for habits"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "sto leggendo quando è arrivato Marco. (past scene)",
+        "correct": "leggevo quando è arrivato Marco. (past scene)",
+        "why": {
+          "en": "Learners copy was plus -ing with the present and write 'sto leggendo quando è arrivato Marco' for a past scene; the background needs 'leggevo' or 'stavo leggendo'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which tense describes the background of a past scene?"
+        },
+        "solution": "l'imperfetto",
+        "accepted": [
+          "imperfetto"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "imperfetto_passato",
+        "prossimo"
+      ]
+    },
+    {
+      "id": "gr_a1_it_vrb_014",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 90,
+      "title": {
+        "en": "Reflexive verbs: mi chiamo, mi alzo"
+      },
+      "summary": {
+        "en": "Reflexive verbs put a pronoun before the verb, and in the passato prossimo they use essere with agreement."
+      },
+      "explanation": {
+        "en": "English says my name is Anna and I get up at seven; Italian uses reflexive verbs, literally I call myself and I raise myself. The pronouns mi, ti, si, ci, vi, si stand before the verb: mi chiamo, ti chiami, si chiama, ci chiamiamo, vi chiamate, si chiamano. The same pattern covers alzarsi, svegliarsi, and sentirsi: mi alzo, mi sveglio, mi sento bene. In the passato prossimo reflexives always take essere, and the participle agrees: mi sono alzato for a man, mi sono alzata for a woman, ci siamo alzati for a group. English keeps one form get up in every person.\n\nPresent tense of chiamarsi (to be called) and alzarsi (to get up):\n- io → mi → mi chiamo → mi alzo\n- tu → ti → ti chiami → ti alzi\n- lui/lei/Lei → si → si chiama → si alza\n- noi → ci → ci chiamiamo → ci alziamo\n- voi → vi → vi chiamate → vi alzate\n- loro → si → si chiamano → si alzano"
+      },
+      "contrast": {
+        "en": "English 'my name is' has no reflexive; Italian says mi chiamo and takes essere in the passato prossimo."
+      },
+      "examples": [
+        {
+          "l1": "My name is Anna. And you, what is your name?",
+          "l2": "Mi chiamo Anna. E tu, come ti chiami?",
+          "hint": {
+            "en": "chiamarsi: mi, ti"
+          }
+        },
+        {
+          "l1": "I get up at seven every morning.",
+          "l2": "Mi alzo alle sette ogni mattina.",
+          "hint": {
+            "en": "pronoun before the verb"
+          }
+        },
+        {
+          "l1": "Yesterday I got up late.",
+          "l2": "Ieri mi sono alzata tardi.",
+          "hint": {
+            "en": "female speaker: alzata"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Io chiamo Anna.",
+        "correct": "Mi chiamo Anna.",
+        "why": {
+          "en": "English has no reflexive pronoun here, so learners write 'Io chiamo Anna' for 'Mi chiamo Anna' or 'ho alzato' instead of 'mi sono alzato'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which auxiliary do reflexive verbs take in the passato prossimo?"
+        },
+        "solution": "essere",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "reflexive_verbs",
+        "chiamo_alzo"
+      ]
+    },
+    {
+      "id": "gr_a1_it_vrb_015",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 100,
+      "title": {
+        "en": "Commands and polite requests"
+      },
+      "summary": {
+        "en": "The tu command has its own form, the Lei command looks like the present third person, and a negative tu command uses non plus the infinitive."
+      },
+      "explanation": {
+        "en": "English uses one bare verb for every command: speak, don't speak. Italian changes the form by register. The tu command is parla, prendi, dormi, senti, va' or vai, fa' or fai, di'. The Lei command looks like the present third person: parli, prenda, dorma, senta, vada, faccia, dica. Negatives differ: tu uses non plus the infinitive (non parlare), Lei uses non parli. Pronouns attach to tu forms (dimmi, dammi, guardami) but stand before Lei forms (mi dica). For politeness add per favore or use vorrei, mi piacerebbe, potrebbe aiutarmi.\n\nTu and Lei commands of common verbs:\n- parlare → parla → parli → Parla più lentamente, per favore.\n- prendere → prendi → prenda → Prenda l'autobus numero otto.\n- dormire → dormi → dorma → Dormi bene!\n- sentire → senti → senta → Senta, mi può aiutare?\n- andare → va' / vai → vada → Vada diritto.\n- fare → fa' / fai → faccia → Faccia presto.\n- dire → di' → dica → Mi dica, per favore."
+      },
+      "contrast": {
+        "en": "English uses one negative imperative; Italian negates the tu command with non + infinitive (non parlare)."
+      },
+      "examples": [
+        {
+          "l1": "Don't speak so fast, please.",
+          "l2": "Non parlare così veloce, per favore.",
+          "hint": {
+            "en": "negative tu: non plus infinitive"
+          }
+        },
+        {
+          "l1": "Please, tell me where the bathroom is.",
+          "l2": "Mi dica dov'è il bagno, per favore.",
+          "hint": {
+            "en": "Lei command: mi dica"
+          }
+        },
+        {
+          "l1": "Give me your cell phone and get up!",
+          "l2": "Dammi il tuo cellulare e alzati!",
+          "hint": {
+            "en": "dammi, alzati: attached pronouns"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "non parla (to a friend)",
+        "correct": "non parlare (to a friend)",
+        "why": {
+          "en": "English uses the same form for negative commands, so 'non parla' to a friend is wrong; the tu negative is 'non parlare', while formal 'non parli' is correct."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How does a negative tu command differ from a positive one?"
+        },
+        "solution": "Con non + infinito: 'Non parlare!'",
+        "accepted": [
+          "non + infinito"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "commands_polite",
+        "requests"
+      ]
+    },
+    {
+      "id": "gr_a1_it_dec_001",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 10,
+      "title": {
+        "en": "Two genders, no neuter"
+      },
+      "summary": {
+        "en": "Every Italian noun is masculine or feminine, and the article shows which one it is."
+      },
+      "explanation": {
+        "en": "English nouns have no gender and one article the; every Italian noun is masculine or feminine, and the article shows it. Nouns in -o are usually masculine (il libro), nouns in -a usually feminine (la casa), and nouns in -e can be either (il cane, la notte). Endings help: -zione, -tà, and -tudine are feminine (la stazione, la città), while -tore and -mento are masculine (il dottore, il momento). Some common words break the pattern: il giorno, la mano, il problema. Learn each noun together with its article.\n\nGender, articles, and typical noun endings:\n- masculine before a consonant → il → un → il libro, un libro\n- masculine before s plus consonant, z, gn, ps → lo → uno → lo studente, uno studente\n- masculine before a vowel → l' → un → l'amico, un amico\n- feminine before a consonant → la → una → la casa, una casa\n- feminine before a vowel → l' → un' → l'amica, un'amica\n- feminine endings -zione, -tà → la → una → la stazione, la città\n- masculine endings -tore, -mento → il → un → il dottore, il momento"
+      },
+      "contrast": {
+        "en": "English nouns have no gender; Italian nouns are masculine or feminine and the article shows which."
+      },
+      "examples": [
+        {
+          "l1": "The book is on the table.",
+          "l2": "Il libro è sul tavolo.",
+          "hint": {
+            "en": "il libro is masculine"
+          }
+        },
+        {
+          "l1": "My hand is cold.",
+          "l2": "Ho la mano fredda.",
+          "hint": {
+            "en": "la mano: feminine exception"
+          }
+        },
+        {
+          "l1": "The dog sleeps in the kitchen at night.",
+          "l2": "Il cane dorme in cucina di notte.",
+          "hint": {
+            "en": "nouns in -e vary"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "il mano",
+        "correct": "la mano",
+        "why": {
+          "en": "English has no gender, so learners guess 'il mano' or 'la problema'; the correct forms are 'la mano' and 'il problema'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What gender is a noun ending in -zione?"
+        },
+        "solution": "femminile",
+        "accepted": [
+          "femminile (la lezione)"
+        ]
+      },
+      "tags": [
+        "nouns_articles",
+        "two_genders",
+        "neuter"
+      ]
+    },
+    {
+      "id": "gr_a1_it_dec_002",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 20,
+      "title": {
+        "en": "Plural nouns change their ending"
+      },
+      "summary": {
+        "en": "Italian forms the plural by changing the final vowel and the article, not by adding -s."
+      },
+      "explanation": {
+        "en": "English adds -s to make a plural (book, books); Italian changes the final vowel and the article. Nouns in -o go to -i (il libro, i libri), nouns in -a go to -e (la casa, le case), and nouns in -e go to -i (il cane, i cani; la notte, le notti). Spelling adjusts: -ca and -ga become -che and -ghe (amica, amiche), while -co and -go usually become -chi and -ghi (amico, amici). Nouns in -tà and foreign words do not change: le città, i bar, i computer. One irregular pair is l'uomo, gli uomini.\n\nSingular and plural with the pattern behind the change:\n- il libro → i libri → -o to -i\n- la casa → le case → -a to -e\n- il cane → i cani → -e to -i\n- la notte → le notti → -e to -i\n- l'amica → le amiche → -ca to -che\n- l'amico → gli amici → -co to -chi\n- la città → le città → -tà unchanged\n- il bar → i bar → foreign word unchanged\n- il computer → i computer → foreign word unchanged\n- l'uomo → gli uomini → irregular"
+      },
+      "contrast": {
+        "en": "English adds -s for the plural; Italian changes the final vowel (-o → -i, -a → -e)."
+      },
+      "examples": [
+        {
+          "l1": "I have two books and three pens.",
+          "l2": "Ho due libri e tre penne.",
+          "hint": {
+            "en": "libro to libri, penna to penne"
+          }
+        },
+        {
+          "l1": "The cities in Italy are beautiful.",
+          "l2": "Le città in Italia sono belle.",
+          "hint": {
+            "en": "città does not change"
+          }
+        },
+        {
+          "l1": "My friends are American, and their team is strong.",
+          "l2": "I miei amici sono americani e la loro squadra è forte.",
+          "hint": {
+            "en": "amico to amici"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "libros",
+        "correct": "libri",
+        "why": {
+          "en": "English adds -s, so 'libros' and 'casas' are wrong; Italian says 'libri' and 'case'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the plural of la notte?"
+        },
+        "solution": "le notti",
+        "accepted": [
+          "notti"
+        ]
+      },
+      "tags": [
+        "nouns_articles",
+        "plural_nouns",
+        "change_their"
+      ]
+    },
+    {
+      "id": "gr_a1_it_dec_003",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 30,
+      "title": {
+        "en": "The seven definite articles"
+      },
+      "summary": {
+        "en": "Italian picks the definite article by gender, number, and the first sounds of the following word."
+      },
+      "explanation": {
+        "en": "English has one the; Italian has seven forms and picks them by gender, number, and the first sounds of the next word. Masculine singular uses il before most consonants, lo before s plus a consonant, z, gn, ps, x, or y, and l' before a vowel. Feminine singular uses la, or l' before a vowel. The plurals are i for il, gli for lo and l', and le for every feminine: lo studente, gli studenti; l'amico, gli amici; la casa, le case; l'isola, le isole.\n\nDefinite articles and where each one is used:\n- il → masculine singular before most consonants → il libro\n- lo → masculine singular before s plus consonant, z, gn, ps → lo studente, lo zaino\n- l' → singular before a vowel → l'amico, l'isola\n- la → feminine singular before a consonant → la casa\n- i → masculine plural of il → i libri\n- gli → masculine plural of lo and l' → gli studenti, gli amici\n- le → feminine plural → le case, le isole"
+      },
+      "contrast": {
+        "en": "English has one 'the'; Italian picks il, lo, la, l', i, gli, le by gender and first sound."
+      },
+      "examples": [
+        {
+          "l1": "The students are in the classroom.",
+          "l2": "Gli studenti sono in aula.",
+          "hint": {
+            "en": "lo studente, gli studenti"
+          }
+        },
+        {
+          "l1": "The friends arrive on the train.",
+          "l2": "Gli amici arrivano con il treno.",
+          "hint": {
+            "en": "l'amico, gli amici"
+          }
+        },
+        {
+          "l1": "The islands are beautiful in the fall.",
+          "l2": "Le isole sono belle in autunno.",
+          "hint": {
+            "en": "l'isola, le isole"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "il studente",
+        "correct": "lo studente",
+        "why": {
+          "en": "English uses the everywhere, so learners write 'il studente' or 'i studenti'; the correct forms are 'lo studente' and 'gli studenti'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which plural article belongs to lo studente?"
+        },
+        "solution": "gli",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "seven_definite",
+        "articles"
+      ]
+    },
+    {
+      "id": "gr_a1_it_dec_004",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 10,
+      "title": {
+        "en": "Articulated prepositions: preposition plus article"
+      },
+      "summary": {
+        "en": "Di, a, da, in, and su merge with the definite article into a single word."
+      },
+      "explanation": {
+        "en": "English keeps the words apart: of the, to the, in the, on the. Italian must fuse di, a, da, in, and su with the definite article into one word: del, dello, della, dell', dei, degli, delle; al, allo, alla, all', ai, agli, alle; dal, dalla; nel, nella, negli; sul, sulla. Keeping preposition and article separate is not allowed, so this fusion is a rule and not a style choice. Con plus il gave col, but modern Italian normally writes con il.\n\nPreposition plus definite article: the merged forms:\n- di + il → del → il libro del professore\n- di + lo → dello → lo zaino dello studente\n- di + la → della → la casa della nonna\n- di + l' → dell' → il prezzo dell'acqua\n- di + i → dei → i libri dei ragazzi\n- di + gli → degli → gli amici degli studenti\n- di + le → delle → le chiavi delle ragazze\n- a + il → al → Vado al mare.\n- a + lo → allo → Vado allo stadio.\n- a + la → alla → Ci vediamo alla stazione.\n- a + l' → all' → Arrivo all'una.\n- a + gli → agli → Lo dico agli amici.\n- a + le → alle → Ci vediamo alle otto.\n- da + il → dal → Vado dal medico.\n- da + la → dalla → Vengo dalla Svizzera.\n- in + il → nel → Il latte è nel frigorifero.\n- in + la → nella → Le chiavi sono nella borsa.\n- in + gli → negli → Abito negli Stati Uniti.\n- su + il → sul → Il libro è sul tavolo.\n- su + la → sulla → Il cellulare è sulla sedia.\n- con + il → col (today usually con il) → Parlo con il professore."
+      },
+      "contrast": {
+        "en": "English keeps preposition and article apart; Italian fuses them (a + il → al, in + il → nel)."
+      },
+      "examples": [
+        {
+          "l1": "I am going to the beach with my friends.",
+          "l2": "Vado al mare con gli amici.",
+          "hint": {
+            "en": "a plus il gives al"
+          }
+        },
+        {
+          "l1": "The milk is in the fridge.",
+          "l2": "Il latte è nel frigorifero.",
+          "hint": {
+            "en": "in plus il gives nel"
+          }
+        },
+        {
+          "l1": "The student's backpack is on the chair.",
+          "l2": "Lo zaino dello studente è sulla sedia.",
+          "hint": {
+            "en": "dello and sulla"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "a il mare",
+        "correct": "al mare",
+        "why": {
+          "en": "English keeps the words separate, so 'a il mare' and 'in il frigorifero' are wrong; write 'al mare' and 'nel frigorifero'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What do you get when you combine di and la?"
+        },
+        "solution": "della",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions",
+        "articulated_prepositions",
+        "preposition_plus"
+      ]
+    },
+    {
+      "id": "gr_a1_it_dec_005",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 40,
+      "title": {
+        "en": "Indefinite articles and the partitive"
+      },
+      "summary": {
+        "en": "Italian chooses un, uno, una, or un' by gender and sound, and uses del, della, dei for some."
+      },
+      "explanation": {
+        "en": "English has a/an and some; Italian marks gender and sound. Use un before masculine nouns (un libro, un amico), uno before s plus a consonant, z, gn, ps (uno studente), una before feminine consonants (una casa), and un' only before feminine vowels (un'amica). For some, Italian uses the partitive del, dello, della, dell', dei, degli, delle: Vorrei del pane, Ho comprato dei libri. English often drops some, and Italian can drop the article completely after a verb: Bevo caffè.\n\nIndefinite articles and partitive forms:\n- un → masculine before a consonant or vowel → un libro, un amico\n- uno → masculine before s plus consonant, z, gn, ps → uno studente, uno zaino\n- una → feminine before a consonant → una casa, una ragazza\n- un' → feminine before a vowel → un'amica, un'isola\n- del, dello → partitive, masculine singular → Vorrei del pane.\n- della, dell' → partitive, feminine singular → Vorrei della pasta.\n- dei, degli → partitive, masculine plural → Ho comprato dei libri.\n- delle → partitive, feminine plural → Ho comprato delle mele.\n- no article → plain noun after the verb → Bevo caffè."
+      },
+      "contrast": {
+        "en": "English a/an has no gender; Italian uses un, uno, una, un' and del, della, dei for 'some'."
+      },
+      "examples": [
+        {
+          "l1": "I would like some bread and some water.",
+          "l2": "Vorrei del pane e dell'acqua.",
+          "hint": {
+            "en": "partitive del and dell'"
+          }
+        },
+        {
+          "l1": "I bought some books for a friend.",
+          "l2": "Ho comprato dei libri per un amico.",
+          "hint": {
+            "en": "un amico, no apostrophe"
+          }
+        },
+        {
+          "l1": "A female friend is waiting outside.",
+          "l2": "Un'amica aspetta fuori.",
+          "hint": {
+            "en": "un' only before feminine vowels"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "un amica",
+        "correct": "un'amica",
+        "why": {
+          "en": "English a/an does not mark gender, so 'un'amico' and 'un amica' are wrong; use 'un amico' and 'un'amica'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which indefinite article goes with studentessa?"
+        },
+        "solution": "un'",
+        "accepted": [
+          "un'amica",
+          "una studentessa"
+        ]
+      },
+      "tags": [
+        "nouns_articles",
+        "indefinite_articles",
+        "partitive"
+      ]
+    },
+    {
+      "id": "gr_a1_it_dec_006",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 30,
+      "title": {
+        "en": "Possessives keep the article"
+      },
+      "summary": {
+        "en": "Italian possessives normally take a definite article and agree with the thing owned, not with the owner."
+      },
+      "explanation": {
+        "en": "English my book needs no article; Italian says il mio libro, la mia casa, i miei libri. The possessive agrees with the thing owned, not the owner: la sua macchina is his car or her car, so Italian clarifies with di lui, di lei, or di Marco. Singular family words drop the article: mia madre, mio fratello, tua sorella, but plurals keep it: i miei fratelli, la mia sorellina, and always la loro madre. The form loro never changes. Formal address keeps capitals: il Suo numero. First names take no article: Maria è qui, Giovanni lavora qui; titles keep it: la signora Rossi, il dottor Bianchi.\n\nPossessives with the definite article, plus the family exception:\n- io → il mio libro → la mia casa → i miei libri\n- tu → il tuo libro → la tua casa → i tuoi libri\n- lui, lei → il suo libro → la sua casa → i suoi libri\n- Lei (formal) → il Suo libro → la Sua casa → i Suoi libri\n- noi → il nostro libro → la nostra casa → i nostri libri\n- voi → il vostro libro → la vostra casa → i vostri libri\n- loro → il loro libro → la loro casa → i loro libri\n- family, singular → mio fratello → mia madre → i miei fratelli (article returns)\n- family with loro → il loro padre → la loro madre → i loro fratelli"
+      },
+      "contrast": {
+        "en": "English drops the article before possessives; Italian normally keeps it (il mio libro), except with singular family members."
+      },
+      "examples": [
+        {
+          "l1": "My book is on the table, and my shoes are new.",
+          "l2": "Il mio libro è sul tavolo e le mie scarpe sono nuove.",
+          "hint": {
+            "en": "article plus possessive"
+          }
+        },
+        {
+          "l1": "My mother works here, but my brothers live in Milan.",
+          "l2": "Mia madre lavora qui, ma i miei fratelli abitano a Milano.",
+          "hint": {
+            "en": "family singular without article"
+          }
+        },
+        {
+          "l1": "Maria is here, and Mrs. Rossi is at the office.",
+          "l2": "Maria è qui e la signora Rossi è in ufficio.",
+          "hint": {
+            "en": "no article before first names"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "il mio madre",
+        "correct": "mia madre",
+        "why": {
+          "en": "English drops the article, so 'mio libro' is incomplete and 'il mio madre' is wrong; say 'il mio libro' but 'mia madre'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Why does mia madre have no article?"
+        },
+        "solution": "Con i familiari singolari l'articolo cade: mia madre.",
+        "accepted": [
+          "familiare singolare"
+        ]
+      },
+      "tags": [
+        "pronouns",
+        "possessives_keep",
+        "article"
+      ]
+    },
+    {
+      "id": "gr_a1_it_dec_007",
+      "level": "A1",
+      "category": "adjectives_adverbs",
+      "order": 10,
+      "title": {
+        "en": "Adjectives agree with the noun"
+      },
+      "summary": {
+        "en": "Italian adjectives change their ending for gender and number, while English adjectives never change."
+      },
+      "explanation": {
+        "en": "English adjectives never change: a tall boy, a tall girl, tall boys. Italian adjectives agree with the noun. The -o group has four forms: alto, alta, alti, alte. The -e group has two: grande, grandi; felice, felici. Bello and buono change like articles before the noun: bel libro, bello studente, begli studenti, bei libri, bell'amico, buon libro. A few adjectives never change at all: blu, rosa. Most adjectives follow the noun, so the agreement is easy to hear: due libri nuovi.\n\nAdjective endings in the four gender and number slots:\n- alto → alta → alti → alte\n- bello → bella → belli → belle\n- buono → buona → buoni → buone\n- italiano → italiana → italiani → italiane\n- grande → grande → grandi → grandi\n- felice → felice → felici → felici\n- blu → blu → blu → blu\n- rosa → rosa → rosa → rosa"
+      },
+      "contrast": {
+        "en": "English adjectives never change; Italian adjectives agree in gender and number (alto, alta, alti, alte)."
+      },
+      "examples": [
+        {
+          "l1": "I have a red car and two new books.",
+          "l2": "Ho una macchina rossa e due libri nuovi.",
+          "hint": {
+            "en": "agreement after the noun"
+          }
+        },
+        {
+          "l1": "The Italian students are tall and happy.",
+          "l2": "Gli studenti italiani sono alti e felici.",
+          "hint": {
+            "en": "the -o and -e groups"
+          }
+        },
+        {
+          "l1": "It is a beautiful book and a good idea.",
+          "l2": "È un bel libro e una buona idea.",
+          "hint": {
+            "en": "bel before the noun"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "due libri nuovo",
+        "correct": "due libri nuovi",
+        "why": {
+          "en": "English adjectives never change, so 'due libri nuovo' is wrong; the plural is 'due libri nuovi'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What are the four forms of alto?"
+        },
+        "solution": "alto, alta, alti, alte",
+        "accepted": []
+      },
+      "tags": [
+        "adjectives_adverbs",
+        "adjectives_agree",
+        "noun"
+      ]
+    },
+    {
+      "id": "gr_a1_it_dec_008",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 40,
+      "title": {
+        "en": "Questo and quello: this and that"
+      },
+      "summary": {
+        "en": "Questo points to something near you and quello to something farther away, and both agree with the noun."
+      },
+      "explanation": {
+        "en": "English has only this, that, these, and those. Italian uses questo for things near the speaker and quello for things farther away, and both agree with the noun: questo libro, questa casa, questi libri, queste case; before a vowel questo drops its vowel: quest'anno. Quello follows the same sound rules as the definite articles: quel libro (like il), quello studente (like lo), quell'amico (like l'), quei libri (like i), quegli studenti (like gli), quella casa, quell'isola, quelle case.\n\nForms of questo and quello with their article parallels:\n- questo → masculine singular near you → questo libro\n- questa → feminine singular near you → questa casa\n- questi → masculine plural near you → questi libri\n- queste → feminine plural near you → queste case\n- quest' → before a vowel → quest'anno, quest'amica\n- quel → like il → quel libro\n- quello → like lo → quello studente\n- quell' → like l' → quell'amico, quell'isola\n- quei → like i → quei libri\n- quegli → like gli → quegli studenti, quegli amici\n- quella → like la → quella casa\n- quelle → like le → quelle case"
+      },
+      "contrast": {
+        "en": "English that never changes; Italian quello takes quel, quell', quei, quegli before the noun."
+      },
+      "examples": [
+        {
+          "l1": "This book is mine, and that one is yours.",
+          "l2": "Questo libro è mio e quello è tuo.",
+          "hint": {
+            "en": "questo near, quello far"
+          }
+        },
+        {
+          "l1": "This year I am studying Italian.",
+          "l2": "Quest'anno studio italiano.",
+          "hint": {
+            "en": "quest' before a vowel"
+          }
+        },
+        {
+          "l1": "Those students are waiting for the bus.",
+          "l2": "Quegli studenti aspettano l'autobus.",
+          "hint": {
+            "en": "quegli works like gli"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "quello libro",
+        "correct": "quel libro",
+        "why": {
+          "en": "English that never changes, so 'quello libro' and 'quei studenti' are wrong; say 'quel libro' and 'quegli studenti'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which form of quello goes before amico?"
+        },
+        "solution": "quell'amico",
+        "accepted": [
+          "quell'"
+        ]
+      },
+      "tags": [
+        "pronouns",
+        "questo_quello",
+        "this_that"
+      ]
+    },
+    {
+      "id": "gr_a1_it_dec_009",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 50,
+      "title": {
+        "en": "Stressed pronouns after prepositions"
+      },
+      "summary": {
+        "en": "After a preposition or for emphasis Italian uses the stressed forms me, te, lui, lei, noi, voi, loro, sé."
+      },
+      "explanation": {
+        "en": "English me and you work both as objects and after prepositions. Italian keeps two sets: short pronouns before the verb (mi, ti, lo) and stressed forms after a preposition or for emphasis: me, te, lui, lei, noi, voi, loro, sé. So for me is per me, with you is con te, at his place is da lui, between us is tra noi. Emphasis uses a plus the stressed form: A me piace il mare. Formal address keeps the capital: Questo è per Lei. Sé with an accent means himself or herself.\n\nSubject pronouns and their stressed forms after prepositions:\n- io → me → Questo è per me.\n- tu → te → Vengo con te.\n- lui → lui → Abito da lui.\n- lei → lei → Parlo con lei.\n- Lei (formal) → Lei → Questo è per Lei.\n- noi → noi → Tra noi non ci sono problemi.\n- voi → voi → Lo faccio per voi.\n- loro → loro → Esco senza di loro.\n- si (reflexive) → sé → Pensa solo a sé."
+      },
+      "contrast": {
+        "en": "English uses one pronoun after prepositions; Italian uses stressed forms (con me, a me)."
+      },
+      "examples": [
+        {
+          "l1": "This coffee is for you, and the cake is for me.",
+          "l2": "Questo caffè è per te e la torta è per me.",
+          "hint": {
+            "en": "per plus stressed form"
+          }
+        },
+        {
+          "l1": "I like the sea, but my brother prefers the mountains.",
+          "l2": "A me piace il mare, ma mio fratello preferisce la montagna.",
+          "hint": {
+            "en": "a me for emphasis"
+          }
+        },
+        {
+          "l1": "Are you coming to the movies with us?",
+          "l2": "Vieni al cinema con noi?",
+          "hint": {
+            "en": "con noi, not con ci"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "con mi",
+        "correct": "con me",
+        "why": {
+          "en": "English uses me as object and after prepositions, so learners write 'con mi' or double up in 'a me mi piace'; say 'con me' and 'a me piace'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which form do you use after con for the first person?"
+        },
+        "solution": "me",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "stressed_pronouns",
+        "after_prepositions"
+      ]
+    },
+    {
+      "id": "gr_a1_it_dec_010",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 60,
+      "title": {
+        "en": "Direct and indirect object pronouns"
+      },
+      "summary": {
+        "en": "Italian replaces objects with short pronouns before the verb, and the direct and indirect sets differ in the third person."
+      },
+      "explanation": {
+        "en": "English keeps the object after the verb: I see him, I talk to him. Italian puts a short pronoun before the verb: Lo vedo, Gli parlo. Direct forms are mi, ti, lo, la, La (formal), ci, vi, li, le; indirect forms are mi, ti, gli (to him), le (to her), Le (formal), ci, vi, and a loro, with gli common in speech. Formal direct object: La chiamo domani. Two pronouns combine into me lo, te lo, glielo, ce lo, ve lo. Also recognize ne (Ne ho due) and ci (Ci vado domani) without drilling them yet.\n\nDirect and indirect object pronouns by person:\n- io → mi → mi\n- tu → ti → ti\n- lui → lo → gli\n- lei → la → le\n- Lei (formal) → La → Le\n- noi → ci → ci\n- voi → vi → vi\n- loro → li, le → gli (a loro), colloquial; standard a loro"
+      },
+      "contrast": {
+        "en": "English object pronouns follow the verb; Italian puts them before it and separates direct (lo, la) from indirect (gli, le)."
+      },
+      "examples": [
+        {
+          "l1": "I see him every day.",
+          "l2": "Lo vedo ogni giorno.",
+          "hint": {
+            "en": "lo before the verb"
+          }
+        },
+        {
+          "l1": "Anna is nice: I am writing to her tonight.",
+          "l2": "Anna è simpatica: le scrivo stasera.",
+          "hint": {
+            "en": "le means to her"
+          }
+        },
+        {
+          "l1": "The book? Can you give it to me?",
+          "l2": "Il libro? Me lo dai?",
+          "hint": {
+            "en": "me lo: two pronouns together"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Vedo lo.",
+        "correct": "Lo vedo.",
+        "why": {
+          "en": "English puts the object after the verb, so 'Vedo lo' is wrong, and 'gli' for to her is wrong in standard Italian; say 'Lo vedo' and 'Le parlo'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which indirect pronoun means to her?"
+        },
+        "solution": "le",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "direct_indirect",
+        "object_pronouns"
+      ]
+    },
+    {
+      "id": "gr_a1_it_prp_001",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 20,
+      "title": {
+        "en": "A, in, da with places"
+      },
+      "summary": {
+        "en": "Italian uses a with cities, in with countries and regions, and da with people or professionals."
+      },
+      "explanation": {
+        "en": "English at, in, and to cover almost every place. Italian splits them: a with cities (a Roma, a Milano), in with countries and regions (in Italia, in Toscana). Many phrases are fixed: a casa, a scuola, a letto, al mare, in montagna, in ufficio, in banca, in centro. Da points to a person or a professional: Vado dal medico, Sono da Marco. Movement and position use the same preposition, so I go to Rome and I am in Rome both use a Roma.\n\nWhich preposition goes with which kind of place:\n- city → a → Abito a Roma.\n- country or region → in → Abito in Italia, in Toscana.\n- home → a → Sono a casa.\n- school, bed → a → Vado a scuola, sono a letto.\n- beach → al → Vado al mare.\n- mountains → in → Vado in montagna.\n- office, bank, downtown → in → Sono in ufficio, in banca, in centro.\n- person or professional → da → Vado dal medico, sono da Marco.\n- inside something → nel, nella → Il latte è nel frigorifero."
+      },
+      "contrast": {
+        "en": "English 'in' covers cities and countries; Italian uses a for cities and in for countries."
+      },
+      "examples": [
+        {
+          "l1": "I live in Rome, but I work in Milan.",
+          "l2": "Abito a Roma, ma lavoro a Milano.",
+          "hint": {
+            "en": "a with cities"
+          }
+        },
+        {
+          "l1": "We are going to the beach and then home.",
+          "l2": "Andiamo al mare e poi a casa.",
+          "hint": {
+            "en": "al mare, a casa"
+          }
+        },
+        {
+          "l1": "Tomorrow I am going to the doctor, and then I am at Marco's place.",
+          "l2": "Domani vado dal medico e poi sono da Marco.",
+          "hint": {
+            "en": "da plus a person"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "in Roma",
+        "correct": "a Roma",
+        "why": {
+          "en": "English uses in for cities and countries alike, so 'in Roma' and 'a Italia' are wrong; say 'a Roma' and 'in Italia'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which preposition goes before a country name?"
+        },
+        "solution": "in",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions",
+        "places"
+      ]
+    },
+    {
+      "id": "gr_a1_it_prp_002",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 30,
+      "title": {
+        "en": "Di: origin, possession, material, verb patterns"
+      },
+      "summary": {
+        "en": "Di marks origin, possession, material, and topic, and it links many verbs to a following infinitive."
+      },
+      "explanation": {
+        "en": "English of, from, the possessive 's, and to all map onto Italian di in different jobs: Sono di Roma (origin), il libro di Marco (possession), un tavolo di legno (material), parliamo di musica (topic). Many verbs need di before an infinitive: cercare di, finire di, smettere di, decidere di, plus avere bisogno di and prima di. Others take a instead: pensare a, cominciare a. English gives no clue, so learn the preposition together with the verb: Ho bisogno di aiuto.\n\nCommon patterns with di and the two verbs that take a:\n- essere di plus city → origin → Sono di Roma.\n- noun plus di plus name → possession → il libro di Marco\n- noun plus di plus material → material → un tavolo di legno\n- parlare di → talk about → Parliamo di musica.\n- cercare di plus infinitive → try to → Cerco di dormire.\n- finire di plus infinitive → finish doing → Ho finito di lavorare.\n- smettere di plus infinitive → stop doing → Devo smettere di fumare.\n- decidere di plus infinitive → decide to → Ho deciso di partire.\n- avere bisogno di → need → Ho bisogno di aiuto.\n- prima di plus infinitive → before doing → Prima di uscire, mangio.\n- pensare a → think about → Penso a te.\n- cominciare a plus infinitive → start doing → Comincio a studiare."
+      },
+      "contrast": {
+        "en": "English 'to' before an infinitive; Italian uses di or a depending on the verb (cerco di dormire)."
+      },
+      "examples": [
+        {
+          "l1": "I am from Rome, and this is Marco's book.",
+          "l2": "Sono di Roma e questo è il libro di Marco.",
+          "hint": {
+            "en": "di for origin and possession"
+          }
+        },
+        {
+          "l1": "I need help, and I have to stop smoking.",
+          "l2": "Ho bisogno di aiuto e devo smettere di fumare.",
+          "hint": {
+            "en": "avere bisogno di, smettere di"
+          }
+        },
+        {
+          "l1": "We talk about music, and I think about you.",
+          "l2": "Parliamo di musica e penso a te.",
+          "hint": {
+            "en": "parlare di versus pensare a"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "cerco a dormire",
+        "correct": "cerco di dormire",
+        "why": {
+          "en": "English uses to after try, so 'cerco a dormire' is wrong; the pattern is 'cerco di dormire', while cominciare takes a: 'comincio a studiare'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which preposition follows avere bisogno?"
+        },
+        "solution": "di",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions",
+        "origin_possession",
+        "material_verb"
+      ]
+    },
+    {
+      "id": "gr_a1_it_prp_003",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 40,
+      "title": {
+        "en": "Per versus da: two words for for"
+      },
+      "summary": {
+        "en": "Per covers purpose, destination, recipient, and finished duration, while da covers ongoing duration, authorship, function, and places at a person's."
+      },
+      "explanation": {
+        "en": "English for covers two Italian prepositions. Per marks purpose, reason, destination, recipient, deadline, and finished duration: Grazie per l'aiuto, Parto per Roma, Questo è per te, Il lavoro è per venerdì, Ho studiato per due ore. Da marks time still running and goes with the present: Vivo qui da due anni. Da also marks the author (scritto da Dante), the function of a thing (occhiali da sole, camera da letto), something to do (qualcosa da bere), and a place at a person's (Vado dal dentista).\n\nFunctions of per and da side by side:\n- purpose or reason → per → Grazie per l'aiuto.\n- destination → per → Parto per Roma.\n- recipient → per → Questo è per te.\n- finished duration → per → Ho studiato per due ore.\n- deadline → per → Il lavoro è per venerdì.\n- ongoing duration, since → da → Vivo qui da due anni.\n- author or agent → da → È un libro scritto da Dante.\n- function of a thing → da → occhiali da sole, camera da letto\n- something to do → da → Vorrei qualcosa da bere.\n- place at a person's → da → Vado dal dentista.\n- starting point in time → da → Lavoro dal lunedì al venerdì."
+      },
+      "contrast": {
+        "en": "English 'for' covers both senses; Italian splits per (purpose) from da (ongoing duration)."
+      },
+      "examples": [
+        {
+          "l1": "Thanks for the help, this gift is for you.",
+          "l2": "Grazie per l'aiuto, questo regalo è per te.",
+          "hint": {
+            "en": "per for reason and recipient"
+          }
+        },
+        {
+          "l1": "I have lived here for two years.",
+          "l2": "Vivo qui da due anni.",
+          "hint": {
+            "en": "da plus present for ongoing time"
+          }
+        },
+        {
+          "l1": "I studied for two hours, and now I need something to drink.",
+          "l2": "Ho studiato per due ore e ora ho bisogno di qualcosa da bere.",
+          "hint": {
+            "en": "per finished, da for something"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Sono qui per due anni. (staying now)",
+        "correct": "Sono qui da due anni. (staying now)",
+        "why": {
+          "en": "English uses for with a perfect tense for time still running, so 'Sono qui per due anni' is wrong for an ongoing stay; say 'Sono qui da due anni'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which preposition do you use for a stay that is still going on?"
+        },
+        "solution": "da",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions",
+        "per_two",
+        "words"
+      ]
+    },
+    {
+      "id": "gr_a1_it_prp_004",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 50,
+      "title": {
+        "en": "Time expressions and the right tense"
+      },
+      "summary": {
+        "en": "Da takes the present for time still running, fa takes a past for ago, and tra or fra points forward from now."
+      },
+      "explanation": {
+        "en": "English I have been living here for two years uses a perfect tense; Italian uses the present with da: Vivo qui da due anni. For ago, fa comes after the time expression and the verb is past: Sono arrivato due ore fa. For in from now, use tra or fra: Arrivo tra due ore. Clock time uses le: Sono le otto, Ci vediamo alle otto. Ranges use dal lunedì al venerdì, finished duration uses per due ore, and parts of the day use di mattina or la sera.\n\nTime expressions, their meaning, and the tense they need:\n- da plus time → since, still going → present → Vivo qui da due anni.\n- time plus fa → ago → passato prossimo → Sono arrivato due ore fa.\n- tra or fra plus time → in, from now → present or future → Arrivo tra due ore.\n- alle plus hour → at a clock time → any tense → Ci vediamo alle otto.\n- sono le plus hour → telling the time → present → Sono le otto.\n- dal ... al ... → from ... to ... → any tense → Lavoro dal lunedì al venerdì.\n- per plus time → finished duration → passato prossimo → Ho studiato per due ore.\n- di mattina, la sera → in the morning, in the evening → any tense → Di mattina bevo caffè, la sera leggo."
+      },
+      "contrast": {
+        "en": "English 'I have lived here for two years'; Italian uses the present with da (vivo qui da due anni)."
+      },
+      "examples": [
+        {
+          "l1": "I have been studying Italian for three months.",
+          "l2": "Studio italiano da tre mesi.",
+          "hint": {
+            "en": "da plus present"
+          }
+        },
+        {
+          "l1": "I arrived two hours ago, and the train leaves in two hours.",
+          "l2": "Sono arrivato due ore fa e il treno parte tra due ore.",
+          "hint": {
+            "en": "fa for ago, tra for later"
+          }
+        },
+        {
+          "l1": "It is eight o'clock; see you at the station at nine.",
+          "l2": "Sono le otto; ci vediamo alla stazione alle nove.",
+          "hint": {
+            "en": "sono le and alle for hours"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Sono qui per due anni. (stay ongoing)",
+        "correct": "Vivo qui da due anni.",
+        "why": {
+          "en": "English says I have lived here for two years, so 'Sono qui per due anni' is wrong while the stay continues; Italian uses the present with da: 'Vivo qui da due anni'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Where does fa go in relation to the time expression?"
+        },
+        "solution": "Dopo l'espressione di tempo: 'due anni fa'",
+        "accepted": [
+          "dopo il tempo"
+        ]
+      },
+      "tags": [
+        "prepositions",
+        "time_expressions",
+        "right_tense"
+      ]
+    },
+    {
+      "id": "gr_a1_it_syn_001",
+      "level": "A1",
+      "category": "sentence_structure",
+      "order": 10,
+      "title": {
+        "en": "Basic word order in the sentence"
+      },
+      "summary": {
+        "en": "Italian keeps subject, verb, object, usually drops the subject pronoun, and puts short object pronouns before the verb."
+      },
+      "explanation": {
+        "en": "English keeps subject, verb, object in a fixed order and always needs the subject. Italian is also subject, verb, object, but the subject pronoun usually disappears: Ho comprato il pane. A time or place phrase can open the sentence without changing the order of verb and subject: Oggi vado a Roma. Short object pronouns move in front of the verb: Lo compro, where English says I buy it. Descriptive adjectives usually follow the noun: una macchina rossa.\n\nWhere each element normally stands:\n- subject → first, usually dropped → Ho comprato il pane.\n- verb → after the subject → Marco mangia una pizza.\n- object → after the verb → Bevo un caffè.\n- short object pronoun → before the verb → Lo compro.\n- time or place phrase → start or end of the sentence → Oggi vado a Roma.\n- adjective → usually after the noun → una macchina rossa\n- negation → before the verb → Non capisco."
+      },
+      "contrast": {
+        "en": "English keeps the object after the verb; Italian puts short object pronouns before it."
+      },
+      "examples": [
+        {
+          "l1": "Today I am going to Rome with my brother.",
+          "l2": "Oggi vado a Roma con mio fratello.",
+          "hint": {
+            "en": "no inversion after oggi"
+          }
+        },
+        {
+          "l1": "I bought the bread, and I am eating it now.",
+          "l2": "Ho comprato il pane e lo mangio adesso.",
+          "hint": {
+            "en": "lo before the verb"
+          }
+        },
+        {
+          "l1": "The car is red, and the apartment is small.",
+          "l2": "La macchina è rossa e l'appartamento è piccolo.",
+          "hint": {
+            "en": "adjective after the noun"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Compro lo.",
+        "correct": "Lo compro.",
+        "why": {
+          "en": "English keeps the object after the verb, so 'Compro lo' is wrong; the pronoun goes first: 'Lo compro'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Where does the short object pronoun stand?"
+        },
+        "solution": "Prima del verbo: 'Lo compro.'",
+        "accepted": [
+          "prima del verbo"
+        ]
+      },
+      "tags": [
+        "sentence_structure",
+        "word_order",
+        "sentence"
+      ]
+    },
+    {
+      "id": "gr_a1_it_syn_002",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 10,
+      "title": {
+        "en": "Negation: non and double negation"
+      },
+      "summary": {
+        "en": "Non stands before the verb, and a negative word after the verb needs non as well."
+      },
+      "explanation": {
+        "en": "English allows only one negative word: I didn't see anything. Italian needs non before the verb plus a second negative word after it: Non ho visto niente, Non c'è nessuno, Non lo faccio mai, Non ho più tempo. The second word can be niente or nulla, nessuno, mai, più, or neanche, nemmeno, neppure (not even). A short pronoun stands between non and the verb: Non mi chiamo Anna. If a negative word is the subject, it comes first and non disappears: Nessuno risponde.\n\nNegative patterns and where each word goes:\n- non plus verb → non before the verb → Non capisco.\n- non ... niente or nulla → niente after the verb → Non ho visto niente.\n- non ... nessuno → nessuno after the verb → Non c'è nessuno.\n- non ... mai → mai after the verb → Non lo faccio mai.\n- non ... più → più after the verb → Non ho più tempo.\n- non ... neanche → neanche after the verb → Non viene neanche lui.\n- non plus pronoun plus verb → pronoun between non and verb → Non mi chiamo Anna.\n- negative subject → first, without non → Nessuno risponde."
+      },
+      "contrast": {
+        "en": "English allows one negative; Italian needs non before the verb plus the negative word after it."
+      },
+      "examples": [
+        {
+          "l1": "I did not see anything.",
+          "l2": "Non ho visto niente.",
+          "hint": {
+            "en": "two negatives are required"
+          }
+        },
+        {
+          "l1": "There is nobody at home.",
+          "l2": "Non c'è nessuno a casa.",
+          "hint": {
+            "en": "non plus nessuno"
+          }
+        },
+        {
+          "l1": "My name is not Anna, and I do not drink coffee anymore.",
+          "l2": "Non mi chiamo Anna e non bevo più caffè.",
+          "hint": {
+            "en": "non mi chiamo, non plus più"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Ho visto niente.",
+        "correct": "Non ho visto niente.",
+        "why": {
+          "en": "English allows only one negative, so 'Ho visto niente' is wrong; Italian needs 'Non ho visto niente'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Where do you put non when a pronoun is present?"
+        },
+        "solution": "Prima del verbo: 'Non lo vedo.'",
+        "accepted": [
+          "prima del verbo"
+        ]
+      },
+      "tags": [
+        "questions_negation",
+        "negation_non",
+        "double_negation"
+      ]
+    },
+    {
+      "id": "gr_a1_it_syn_003",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 20,
+      "title": {
+        "en": "Questions without the helper do"
+      },
+      "summary": {
+        "en": "Italian forms questions with rising intonation or a question word, without an auxiliary like do."
+      },
+      "explanation": {
+        "en": "English needs the helper do: Do you speak Italian? Does he work here? Italian simply raises the voice at the end: Parli italiano?, Lavora qui? The order stays the same, with no inversion and no helper. Question words come first: che cosa (also che or cosa), chi, dove, quando, come, perché, quanto: Che cosa fai?, Dove abiti?, Quanto costa? Perché? works as a one-word question, and the same word means because in an answer. For the time, ask Che ore sono?\n\nQuestion patterns and question words:\n- statement plus rising intonation → neutral, very common → Parli inglese?\n- che cosa, che, cosa → neutral; che cosa is the full form → Che cosa fai?\n- chi → neutral → Chi è?\n- dove → neutral → Dove abiti?\n- quando → neutral → Quando parti?\n- come → neutral → Come stai?\n- perché → neutral; means why and because → Perché studi italiano?\n- quanto → neutral → Quanto costa?\n- che ore sono → asking the time → Che ore sono?"
+      },
+      "contrast": {
+        "en": "English adds do for questions; Italian uses intonation or a question word only."
+      },
+      "examples": [
+        {
+          "l1": "Do you speak Italian?",
+          "l2": "Parli italiano?",
+          "hint": {
+            "en": "no auxiliary do"
+          }
+        },
+        {
+          "l1": "Where do you live?",
+          "l2": "Dove abiti?",
+          "hint": {
+            "en": "question word, no inversion"
+          }
+        },
+        {
+          "l1": "What are you doing tonight, and why?",
+          "l2": "Che cosa fai stasera, e perché?",
+          "hint": {
+            "en": "che cosa and perché"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Fai tu parli italiano?",
+        "correct": "Parli italiano?",
+        "why": {
+          "en": "Learners copy the English helper and write 'Fai tu parli italiano?'; Italian needs no helper at all: 'Parli italiano?'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you ask the time in Italian?"
+        },
+        "solution": "Che ore sono?",
+        "accepted": [
+          "Che ora è?"
+        ]
+      },
+      "tags": [
+        "questions_negation",
+        "questions_without",
+        "helper"
+      ]
+    },
+    {
+      "id": "gr_a1_it_syn_004",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 70,
+      "title": {
+        "en": "Where object pronouns go"
+      },
+      "summary": {
+        "en": "Short object pronouns normally stand before the conjugated verb, but they attach to infinitives and to tu commands."
+      },
+      "explanation": {
+        "en": "English keeps the object after the verb (I see him, tell me); Italian puts it before: Lo vedo, Ti parlo, Non lo so. With an infinitive the pronoun attaches: vederlo, parlarti; with a modal both positions work: Lo voglio vedere or Voglio vederlo. Tu commands attach the pronoun: dimmi, dammi, guardami, alzati; Lei commands put it first: mi dica, si accomodi. Two pronouns combine with the indirect one first: Me lo dai?, Glielo dico. English has no equivalent movement.\n\nPronoun placement by trigger:\n- conjugated verb → before the verb → Lo vedo.\n- negation → between non and the verb → Non lo so.\n- infinitive → attached to the infinitive → Vorrei vederlo. / Voglio parlarti.\n- modal plus infinitive → before the modal or attached → Lo voglio vedere. / Voglio vederlo.\n- tu command → attached to the command → Dimmi, dammi, guardami, alzati.\n- Lei command → before the command → Mi dica, per favore. / Si accomodi.\n- two pronouns together → indirect first, one cluster → Me lo dai? / Glielo dico.\n- passato prossimo → before the auxiliary → L'ho visto. / Ti ho chiamato."
+      },
+      "contrast": {
+        "en": "English keeps the pronoun after the verb; Italian puts it before a Lei command and attaches it to infinitives and tu commands."
+      },
+      "examples": [
+        {
+          "l1": "I don't know.",
+          "l2": "Non lo so.",
+          "hint": {
+            "en": "non, pronoun, verb"
+          }
+        },
+        {
+          "l1": "Can you give it to me? I want to tell you something.",
+          "l2": "Me lo dai? Voglio dirti una cosa.",
+          "hint": {
+            "en": "me lo and attached dirti"
+          }
+        },
+        {
+          "l1": "Tell me, please: where is the bathroom?",
+          "l2": "Mi dica, per favore: dov'è il bagno?",
+          "hint": {
+            "en": "Lei command: mi dica"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Dai me lo.",
+        "correct": "Me lo dai.",
+        "why": {
+          "en": "English keeps the object after the verb, so 'Vedo lo' and 'Dai me lo' are wrong; say 'Lo vedo' and 'Me lo dai'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Where does the pronoun go with a Lei command?"
+        },
+        "solution": "Prima del verbo: 'Me lo dia.'",
+        "accepted": [
+          "prima del verbo"
+        ]
+      },
+      "tags": [
+        "pronouns",
+        "object_pronouns"
+      ]
+    },
+    {
+      "id": "gr_a1_it_syn_005",
+      "level": "A1",
+      "category": "adjectives_adverbs",
+      "order": 20,
+      "title": {
+        "en": "Adjective position and meaning changes"
+      },
+      "summary": {
+        "en": "Most adjectives follow the noun, but a small common group usually comes first and can change meaning."
+      },
+      "explanation": {
+        "en": "English always puts adjectives before the noun (a red car); Italian normally puts them after: una macchina rossa, un ragazzo italiano, un libro interessante. A small set usually precedes: bello, buono, grande, piccolo, nuovo, vecchio, brutto, giovane. Position can shift the meaning: un grand'uomo is a great man, un uomo grande is a big man; una vecchia amica is a long-time friend, un'amica vecchia is an elderly friend; un pover'uomo is a pitiful man, un uomo povero is a man without money.\n\nAdjective groups and the meaning shifts caused by position:\n- after the noun: color and nationality → rosso, italiano → una macchina rossa, un ragazzo italiano\n- after the noun: most descriptive adjectives → interessante, difficile, moderno → un libro interessante\n- before the noun: common short adjectives → bello, buono, grande, piccolo → una bella casa, un piccolo appartamento\n- before the noun: age and quality → nuovo, vecchio, giovane, brutto → un nuovo cellulare, una vecchia amica\n- meaning change: grande → grand'uomo versus uomo grande → un grand'uomo (great), un uomo grande (big)\n- meaning change: vecchio → vecchia amica versus amica vecchia → una vecchia amica (long-time), un'amica vecchia (elderly)\n- meaning change: povero → pover'uomo versus uomo povero → un pover'uomo (unfortunate), un uomo povero (without money)"
+      },
+      "contrast": {
+        "en": "English always puts the adjective first; Italian usually puts it after the noun, and a small group changes meaning before it."
+      },
+      "examples": [
+        {
+          "l1": "She has a red car and an interesting book.",
+          "l2": "Ha una macchina rossa e un libro interessante.",
+          "hint": {
+            "en": "descriptive adjectives follow"
+          }
+        },
+        {
+          "l1": "We bought a new cell phone in a small store.",
+          "l2": "Abbiamo comprato un nuovo cellulare in un piccolo negozio.",
+          "hint": {
+            "en": "nuovo and piccolo come first"
+          }
+        },
+        {
+          "l1": "Marco is a great man, not just a big man.",
+          "l2": "Marco è un grand'uomo, non solo un uomo grande.",
+          "hint": {
+            "en": "position changes the meaning"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "una rossa macchina",
+        "correct": "una macchina rossa",
+        "why": {
+          "en": "English always puts the adjective first, so 'una rossa macchina' is wrong; say 'una macchina rossa', and remember that 'un uomo grande' means big, not great."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the difference between una vecchia amica and un'amica vecchia?"
+        },
+        "solution": "'Una vecchia amica' = a long-known friend; 'un'amica vecchia' = an elderly friend.",
+        "accepted": []
+      },
+      "tags": [
+        "adjectives_adverbs",
+        "adjective_position",
+        "meaning_changes"
+      ]
+    },
+    {
+      "id": "gr_a1_it_syn_006",
+      "level": "A1",
+      "category": "adjectives_adverbs",
+      "order": 30,
+      "title": {
+        "en": "Where adverbs go"
+      },
+      "summary": {
+        "en": "Già and ancora sit between the auxiliary and the participle, while sempre, mai, and manner adverbs follow the verb."
+      },
+      "explanation": {
+        "en": "English I have already eaten puts already before the participle, and Italian matches: Ho già mangiato, Non ho ancora finito. But English I always go places always before the verb, while Italian says Vado sempre al mare and Non vado mai al cinema. Spesso is flexible: Spesso vado al cinema or Vado spesso al cinema. Anche precedes the stressed element: Anch'io. Bene and male follow the verb: Parlo bene italiano. Molto comes before an adjective (molto bello) but after a verb (Lavoro molto); as an adjective it agrees: molti libri.\n\nAdverb types and their normal position:\n- già, ancora → between auxiliary and participle → Ho già mangiato. / Non ho ancora finito.\n- sempre, mai → after the verb → Vado sempre al mare. / Non vado mai al cinema.\n- spesso → before or after the verb → Spesso vado al cinema. / Vado spesso al cinema.\n- anche → before the stressed element → Anch'io studio italiano.\n- bene, male → after the verb → Parlo bene italiano.\n- molto with an adjective → before the adjective → Il libro è molto bello.\n- molto with a verb → after the verb → Lavoro molto.\n- molto as an adjective → before the noun, with agreement → Ho molti libri."
+      },
+      "contrast": {
+        "en": "English puts always before the verb; Italian puts già and ancora between auxiliary and participle and sempre, mai after the verb."
+      },
+      "examples": [
+        {
+          "l1": "I have already eaten.",
+          "l2": "Ho già mangiato.",
+          "hint": {
+            "en": "già between auxiliary and participle"
+          }
+        },
+        {
+          "l1": "I always go to the beach, and I never go to the movies.",
+          "l2": "Vado sempre al mare e non vado mai al cinema.",
+          "hint": {
+            "en": "sempre and mai after the verb"
+          }
+        },
+        {
+          "l1": "I often talk with him, and I speak Italian well.",
+          "l2": "Parlo spesso con lui e parlo bene italiano.",
+          "hint": {
+            "en": "spesso flexible, bene after verb"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Io sempre vado al mare.",
+        "correct": "Vado sempre al mare.",
+        "why": {
+          "en": "English puts always before the verb, so 'Io sempre vado al mare' is wrong; Italian says 'Vado sempre al mare'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Where do già and ancora stand in a compound tense?"
+        },
+        "solution": "Tra l'ausiliare e il participio: 'Ho già mangiato.'",
+        "accepted": [
+          "tra l'ausiliare e il participio"
+        ]
+      },
+      "tags": [
+        "adjectives_adverbs",
+        "adverbs"
+      ]
+    }
+  ]
+}

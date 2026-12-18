@@ -1,0 +1,2379 @@
+{
+  "schema_version": "2.0.0",
+  "content_version": "0.1.0",
+  "generated": "2026-12-18",
+  "framework": "CEFR",
+  "direction": {
+    "l1": "en",
+    "l2": "ru"
+  },
+  "ui_languages": [
+    "en"
+  ],
+  "l1_variant": "en-GB",
+  "l2_variant": "ru-RU",
+  "content_status": "draft",
+  "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "sources": [
+      "CEFR A1 descriptors",
+      "telc Russisch A1",
+      "TORFL Elementary (TEL/A1)"
+    ]
+  },
+  "field_docs": {
+    "id": "stable, unique, never reuse. Recommendation: L2 prefix, e.g. gr_a1_de_vrb_001 (progress key)",
+    "level": "CEFR level, e.g. A1",
+    "category": "ID of a category from categories",
+    "order": "sort order within the category, in steps of 10",
+    "title": "UI title, keyed by ui_languages",
+    "summary": "one sentence for the list view, keyed by ui_languages",
+    "explanation": "detailed explanation, keyed by ui_languages",
+    "contrast": "core difference L1 - L2, keyed by ui_languages",
+    "examples": "list of {l1, l2, hint?}; hint keyed by ui_languages",
+    "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+    "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+    "prerequisites": "optional, IDs of blocks that should be read first",
+    "exam_focus": "optional, exam hint, keyed by ui_languages",
+    "tags": "free keywords for filter/search"
+  },
+  "levels": [
+    "A1"
+  ],
+  "levels_info": [
+    {
+      "level": "A1",
+      "title": {
+        "en": "Beginner"
+      },
+      "can_do": {
+        "en": "Understand and build simple sentences about yourself and everyday life."
+      },
+      "exams": [
+        "telc Russisch A1",
+        "TORFL Elementary (TEL/A1)"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "sentence_structure",
+      "order": 1,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Sentence structure and word order"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "questions_negation",
+      "order": 2,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Questions and negation"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "verbs_tenses",
+      "order": 3,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Verbs and tenses"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "nouns_articles",
+      "order": 4,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Nouns and articles"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "determiners_quantifiers",
+      "order": 5,
+      "scope": "shared",
+      "parent": "nouns_articles",
+      "title": {
+        "en": "Determiners and quantifiers"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "pronouns",
+      "order": 6,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Pronouns"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "adjectives_adverbs",
+      "order": 7,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Adjectives, adverbs, comparison"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "prepositions",
+      "order": 8,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "en": "Prepositions"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "conjunctions",
+      "order": 9,
+      "scope": "shared",
+      "parent": "sentence_structure",
+      "title": {
+        "en": "Conjunctions"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "cases",
+      "order": 10,
+      "scope": "ru",
+      "parent": "nouns_articles",
+      "title": {
+        "en": "The six cases and their A1 use"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "verb_aspect",
+      "order": 11,
+      "scope": "ru",
+      "parent": "verbs_tenses",
+      "title": {
+        "en": "Imperfective and perfective"
+      },
+      "levels": [
+        "A1"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "gr_a1_ru_vrb_001",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 10,
+      "title": {
+        "en": "Present tense: first and second conjugation"
+      },
+      "summary": {
+        "en": "Russian verbs follow two conjugation patterns, and the ending shows the person."
+      },
+      "explanation": {
+        "en": "English keeps almost one form (I read, you read, we read) and adds -s only for he reads. Russian changes the ending for every person, so the verb itself tells you who acts. In the first conjugation читать (to read) gives читаю, читаешь, читает, читаем, читаете, читают. In the second conjugation говорить (to speak) gives говорю, говоришь, говорит, говорим, говорите, говорят. The ты form ends in -ешь or -ишь, the мы form in -ем or -им, and the они form in -ют or -ят. Russian has only one present tense, so I read and I am reading are both я читаю.\n\nPresent tense of читать (to read, first conjugation) and говорить (to speak, second conjugation):\n- я → читаю → говорю\n- ты → читаешь → говоришь\n- он/она/оно → читает → говорит\n- мы → читаем → говорим\n- вы → читаете → говорите\n- они → читают → говорят"
+      },
+      "contrast": {
+        "en": "English has one present pattern; Russian has two conjugations with their own endings."
+      },
+      "examples": [
+        {
+          "l1": "I read a little every evening.",
+          "l2": "Я читаю немного каждый вечер.",
+          "hint": {
+            "en": "читать: я читаю"
+          }
+        },
+        {
+          "l1": "Do you speak Russian?",
+          "l2": "Ты говоришь по-русски?",
+          "hint": {
+            "en": "говорить: ты говоришь"
+          }
+        },
+        {
+          "l1": "We speak Italian at home.",
+          "l2": "Мы говорим по-итальянски дома.",
+          "hint": {
+            "en": "говорить: мы говорим"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "я говорит",
+        "correct": "я говорю",
+        "why": {
+          "en": "Copying the English habit of one flat form gives 'я говорит'; the correct я form is 'я говорю'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the ты form of читать?"
+        },
+        "solution": "ты читаешь",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "present_tense",
+        "first_second"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_vrb_002",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 20,
+      "title": {
+        "en": "Stem changes and irregular present forms"
+      },
+      "summary": {
+        "en": "Many common verbs change their stem or mix endings in the present tense."
+      },
+      "explanation": {
+        "en": "English keeps one stem: read, reads. Russian often changes the stem in the present: писать (to write) gives пишу, пишешь, пишут, with с shifting to ш; любить (to love) inserts бл: люблю, любишь, любят. Хотеть (to want) mixes the two patterns: хочу, хочешь, хочет, хотим, хотите, хотят. Есть (to eat) is irregular: ем, ешь, ест, едим, едите, едят. Жить (to live) shifts to жив-: живу, живёшь, живут, and дать (to give, perfective) uses a special set: дам, дашь, даст, дадим, дадите, дадут. Learn these present forms as whole words, because English regularity gives no clue.\n\nPresent tense of писать (to write), любить (to love), хотеть (to want), and есть (to eat):\n- я → пишу → люблю → хочу → ем\n- ты → пишешь → любишь → хочешь → ешь\n- он/она/оно → пишет → любит → хочет → ест\n- мы → пишем → любим → хотим → едим\n- вы → пишете → любите → хотите → едите\n- они → пишут → любят → хотят → едят"
+      },
+      "contrast": {
+        "en": "English stems rarely change; Russian common verbs insert or swap letters in the present (люблю)."
+      },
+      "examples": [
+        {
+          "l1": "I write a letter every day.",
+          "l2": "Я пишу письмо каждый день.",
+          "hint": {
+            "en": "писать: я пишу"
+          }
+        },
+        {
+          "l1": "She loves music.",
+          "l2": "Она любит музыку.",
+          "hint": {
+            "en": "любить: она любит"
+          }
+        },
+        {
+          "l1": "We want to eat.",
+          "l2": "Мы хотим есть.",
+          "hint": {
+            "en": "хотеть: мы хотим"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "я любю",
+        "correct": "я люблю",
+        "why": {
+          "en": "Keeping the infinitive stem like English gives 'я любю'; the correct я form inserts л: 'я люблю'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the я form of любить?"
+        },
+        "solution": "я люблю",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "stem_changes",
+        "irregular_present"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_vrb_003",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 30,
+      "title": {
+        "en": "Be: no verb in the present"
+      },
+      "summary": {
+        "en": "Russian drops the verb be in the present but brings it back in the past and future."
+      },
+      "explanation": {
+        "en": "English always needs be: I am a student, he is at home. Russian drops be in the present: Я студент (I am a student), Он дома (he is at home), Это книга (this is a book). Between two nouns Russian writes a dash: Москва — столица России (Moscow is the capital of Russia). The past brings be back and agrees with gender, not person: был, была, было, были (was, were). The future conjugates быть (to be): буду, будешь, будет, будем, будете, будут (will be). A woman says Я студентка (I am a student, female form), so even the profession can show gender.\n\nNo be in the present; был (was) in the past and буду (will be) in the future:\n- я → Я дома. → Я был дома. / Я была дома. → Я буду дома.\n- ты → Ты дома. → Ты был дома. / Ты была дома. → Ты будешь дома.\n- он/она/оно → Он дома. → Он был дома. / Она была дома. / Оно было дома. → Он будет дома.\n- мы → Мы дома. → Мы были дома. → Мы будем дома.\n- вы → Вы дома. → Вы были дома. → Вы будете дома.\n- они → Они дома. → Они были дома. → Они будут дома."
+      },
+      "contrast": {
+        "en": "English always needs 'be'; Russian drops it in the present (Я студент) and uses it in past and future."
+      },
+      "examples": [
+        {
+          "l1": "I am a student.",
+          "l2": "Я студент.",
+          "hint": {
+            "en": "no verb in the present"
+          }
+        },
+        {
+          "l1": "Moscow is the capital of Russia.",
+          "l2": "Москва — столица России.",
+          "hint": {
+            "en": "dash between two nouns"
+          }
+        },
+        {
+          "l1": "She was at home yesterday.",
+          "l2": "Она была дома вчера.",
+          "hint": {
+            "en": "past: была, feminine"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Я есть студент.",
+        "correct": "Я студент.",
+        "why": {
+          "en": "Adding be as in English gives 'Я есть студент' or 'Он есть дома'; the present needs no verb: 'Я студент', 'Он дома'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which past form of быть fits она?"
+        },
+        "solution": "была",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "verb_present"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_vrb_004",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 40,
+      "title": {
+        "en": "Having: possession without the verb have"
+      },
+      "summary": {
+        "en": "Russian expresses having as 'at me there is' and negates it with the genitive."
+      },
+      "explanation": {
+        "en": "English says I have a book with the verb have. Russian says У меня есть книга (at me there is a book): у (at) plus the genitive of the person, then есть (there is) plus the thing in the nominative. After у, third-person pronouns add н-: у него, у неё, у них (at his, her, their place); the full set is у меня, у тебя, у него, у неё, у нас, у вас, у них. Negation replaces есть with нет (there is no) and puts the thing in the genitive: У меня нет книги (I have no book). The same pattern states existence: В городе есть музей (there is a museum in town), В городе нет музея (there is no museum in town).\n\nPossession with у (at) plus the genitive, есть (there is) and нет (there is no):\n- я → у меня → У меня есть книга. → У меня нет книги.\n- ты → у тебя → У тебя есть время. → У тебя нет времени.\n- он/она/оно → у него, у неё → У него есть машина. → У него нет машины.\n- мы → у нас → У нас есть время. → У нас нет времени.\n- вы → у вас → У вас есть дети. → У вас нет детей.\n- они → у них → У них есть квартира. → У них нет детей."
+      },
+      "contrast": {
+        "en": "English 'I have a book'; Russian says 'at me there is' (У меня есть книга) and negates with the genitive."
+      },
+      "examples": [
+        {
+          "l1": "I have a book.",
+          "l2": "У меня есть книга.",
+          "hint": {
+            "en": "у меня есть: possession"
+          }
+        },
+        {
+          "l1": "Is there a pharmacy here?",
+          "l2": "Здесь есть аптека?",
+          "hint": {
+            "en": "existence: есть"
+          }
+        },
+        {
+          "l1": "There is a museum in town.",
+          "l2": "В городе есть музей.",
+          "hint": {
+            "en": "В городе есть: existence"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Я имею книгу.",
+        "correct": "У меня есть книга.",
+        "why": {
+          "en": "Translating have word for word gives 'Я имею книгу' or 'Я имею машину'; Russian says 'У меня есть книга'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which case follows нет in a possession sentence?"
+        },
+        "solution": "genitive (родительный)",
+        "accepted": [
+          "родительный"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "having_possession",
+        "without_verb"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_vrb_005",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 50,
+      "title": {
+        "en": "Dative sentences: age, feelings, need"
+      },
+      "summary": {
+        "en": "Age, feelings, and need put the person in the dative with no nominative subject."
+      },
+      "explanation": {
+        "en": "English says I am twenty-five years old, I am cold, I need help, always with a subject and be. Russian puts the person in the dative and drops be: Мне двадцать пять лет (to me twenty-five years), Мне холодно (to me cold), Мне жарко (to me hot), Мне нужно and Мне надо (to me necessary), Мне трудно (to me difficult). The dative pronouns are мне, тебе, ему, ей, нам, вам, им (to me, you, him, her, us, you, them). There is no nominative subject at all. Need plus a verb works the same way: Нам надо идти (we have to go).\n\nDative pronouns for age, feelings, and need:\n- я → мне → Мне двадцать пять лет.\n- ты → тебе → Сколько тебе лет?\n- он/она/оно → ему, ей → Ему холодно.\n- мы → нам → Нам надо идти.\n- вы → вам → Вам нужно работать.\n- они → им → Им трудно."
+      },
+      "contrast": {
+        "en": "English says 'I am 25' and 'I am cold'; Russian puts the person in the dative with no subject (Мне 25 лет)."
+      },
+      "examples": [
+        {
+          "l1": "I am twenty-five years old.",
+          "l2": "Мне двадцать пять лет.",
+          "hint": {
+            "en": "dative plus лет"
+          }
+        },
+        {
+          "l1": "I am cold.",
+          "l2": "Мне холодно.",
+          "hint": {
+            "en": "мне plus state word"
+          }
+        },
+        {
+          "l1": "We have to go.",
+          "l2": "Нам надо идти.",
+          "hint": {
+            "en": "нам надо plus infinitive"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Мне есть двадцать пять лет.",
+        "correct": "Мне двадцать пять лет.",
+        "why": {
+          "en": "Copying English I am gives 'Я есть двадцать пять лет' or 'Мне есть двадцать пять лет'; the correct pattern is 'Мне двадцать пять лет'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What case is мне in 'Мне холодно'?"
+        },
+        "solution": "dative (дательный)",
+        "accepted": [
+          "дательный"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "dative_sentences",
+        "age_feelings"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_vrb_006",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 60,
+      "title": {
+        "en": "Saying what you like with the dative"
+      },
+      "summary": {
+        "en": "The thing you like is the subject, and the person stands in the dative."
+      },
+      "explanation": {
+        "en": "English I like coffee makes the person the subject. Russian reverses it: Мне нравится кофе (I like coffee), literally to me pleases coffee; the person stands in the dative and the thing liked is the subject, so the verb agrees with it: нравится (pleases) for one thing, нравятся (pleases, plural) for several, as in Мне нравятся яблоки (I like apples). An infinitive stays singular: Мне нравится читать (I like to read). Past and future use понравиться (to come to please): Мне понравилось (I liked it), Мне понравится (I will like it). Emphasis can move the thing: Мне нравится именно этот город (I like exactly this city).\n\nThe person in the dative with нравится (pleases) or нравятся (pleases, plural):\n- я → мне → Мне нравится кофе.\n- ты → тебе → Тебе нравится музыка?\n- он → ему → Ему нравится этот город.\n- она → ей → Ей нравятся яблоки.\n- мы → нам → Нам нравится школа.\n- вы → вам → Вам нравятся книги?\n- они → им → Им нравится работа."
+      },
+      "contrast": {
+        "en": "English 'I like coffee' makes me the subject; Russian says 'to me is pleasing coffee' and the verb agrees with the thing."
+      },
+      "examples": [
+        {
+          "l1": "I like coffee.",
+          "l2": "Мне нравится кофе.",
+          "hint": {
+            "en": "dative plus нравится"
+          }
+        },
+        {
+          "l1": "I like apples.",
+          "l2": "Мне нравятся яблоки.",
+          "hint": {
+            "en": "plural subject: нравятся"
+          }
+        },
+        {
+          "l1": "Do you like music?",
+          "l2": "Тебе нравится музыка?",
+          "hint": {
+            "en": "тебе: dative question"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Мне нравится яблоки.",
+        "correct": "Мне нравятся яблоки.",
+        "why": {
+          "en": "Making yourself the subject gives 'Я нравлюсь кофе', and a plural thing needs the plural verb, not 'Мне нравится яблоки'; say 'Мне нравится кофе' and 'Мне нравятся яблоки'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Why does 'Мне нравятся яблоки' use нравятся instead of нравится?"
+        },
+        "solution": "Because яблоки is plural: 'Мне нравятся яблоки.'",
+        "accepted": [
+          "plural"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "you_like",
+        "dative"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_vrb_007",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 70,
+      "title": {
+        "en": "Past tense: gender and number, not person"
+      },
+      "summary": {
+        "en": "The Russian past agrees with gender and number, never with person."
+      },
+      "explanation": {
+        "en": "English keeps one past form: I read, she read, they read. Russian builds the past on -л and agrees with gender and number, never with person: он читал (he read), она читала (she read), оно читало (it read), они читали (they read); a man says я читал (I read), a woman я читала (I read, female speaker). Some verbs drop the -л in the masculine: шёл, шла, шло, шли (went: he, she, it, they); мог, могла, могли (could); взял, взяла, взяли (took). Reflexives keep gender too: учился, училась, учились (studied). There is no have/be choice as in the English perfect; one past form covers I read and I have read.\n\nPast forms of читать (to read), быть (to be), and идти (to go on foot) by gender and number:\n- masculine (он) → -л → читал → был → шёл\n- feminine (она) → -ла → читала → была → шла\n- neuter (оно) → -ло → читало → было → шло\n- plural (они) → -ли → читали → были → шли"
+      },
+      "contrast": {
+        "en": "English past adds -ed; Russian past agrees with gender and number (читал / читала)."
+      },
+      "examples": [
+        {
+          "l1": "He read this book yesterday.",
+          "l2": "Он читал эту книгу вчера.",
+          "hint": {
+            "en": "он: читал"
+          }
+        },
+        {
+          "l1": "She could not come.",
+          "l2": "Она не могла прийти.",
+          "hint": {
+            "en": "она: могла"
+          }
+        },
+        {
+          "l1": "They took the bus.",
+          "l2": "Они взяли автобус.",
+          "hint": {
+            "en": "они: взяли"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "она читал",
+        "correct": "она читала",
+        "why": {
+          "en": "Using one flat past like English read gives 'она читал'; the feminine needs 'она читала'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which past ending fits она with читать?"
+        },
+        "solution": "читала",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "past_tense",
+        "gender_number"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_vrb_008",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 80,
+      "title": {
+        "en": "Two futures: process versus finished result"
+      },
+      "summary": {
+        "en": "The process future uses a conjugated form of be plus the imperfective infinitive, while the perfective present gives a finished-result future."
+      },
+      "explanation": {
+        "en": "English says I will read and I will have read with will plus a verb. Russian has two futures. For a process or a habit, use буду (I will be) plus the imperfective infinitive: Я буду читать (I will read, will be reading); the forms are буду, будешь, будет, будем, будете, будут. For a finished result, the perfective verb simply takes present endings: Я прочитаю завтра (I will read it through tomorrow). Never combine буду with a perfective infinitive. Time words like завтра (tomorrow) and через два дня (in two days) help, and motion gives пойду (I will go on foot) and поеду (I will go by vehicle).\n\nProcess future with буду (will be) plus читать (to read) versus perfective прочитать (to read through):\n- я → буду читать → прочитаю\n- ты → будешь читать → прочитаешь\n- он/она/оно → будет читать → прочитает\n- мы → будем читать → прочитаем\n- вы → будете читать → прочитаете\n- они → будут читать → прочитают"
+      },
+      "contrast": {
+        "en": "English has several future forms; Russian uses буду + imperfective for process and the perfective present for result."
+      },
+      "examples": [
+        {
+          "l1": "I will read in the evening.",
+          "l2": "Я буду читать вечером.",
+          "hint": {
+            "en": "буду plus imperfective"
+          }
+        },
+        {
+          "l1": "I will read this book tomorrow.",
+          "l2": "Я прочитаю эту книгу завтра.",
+          "hint": {
+            "en": "perfective present: прочитаю"
+          }
+        },
+        {
+          "l1": "In two days we will go to Moscow.",
+          "l2": "Через два дня мы поедем в Москву.",
+          "hint": {
+            "en": "поедем: future of ехать"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Я буду прочитать.",
+        "correct": "Я прочитаю.",
+        "why": {
+          "en": "Combining буду with a perfective gives 'Я буду прочитать' or 'Я буду прочитаю'; say 'Я буду читать' or 'Я прочитаю'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which future says that you will finish reading the book tomorrow?"
+        },
+        "solution": "Я прочитаю книгу завтра.",
+        "accepted": [
+          "прочитаю"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "two_futures",
+        "process_finished"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_vrb_009",
+      "level": "A1",
+      "category": "verb_aspect",
+      "order": 10,
+      "title": {
+        "en": "Aspect: imperfective and perfective pairs"
+      },
+      "summary": {
+        "en": "Almost every Russian verb comes in an aspect pair: one form for the process, one for the result."
+      },
+      "explanation": {
+        "en": "English has one verb read for the process and the result. Russian splits almost every verb into an aspect pair: читать (to read, process) and прочитать (to read through, result). Habits and duration take the imperfective: Я ещё читаю книгу (I am still reading the book). A single completed result takes the perfective: Я уже прочитал книгу (I have already finished the book). Pairs often add a prefix: писать / написать (to write / to write through), делать / сделать (to do / to get done), or change the stem: покупать / купить (to buy). Negation does not automatically choose the perfective; learn each pair together, as the table shows.\n\nCommon aspect pairs: imperfective process versus perfective result:\n- читать → прочитать → to read → Я прочитаю книгу завтра.\n- писать → написать → to write → Я напишу письмо.\n- делать → сделать → to do → Я сделаю это сегодня.\n- говорить → сказать → to say → Я скажу тебе завтра.\n- покупать → купить → to buy → Я куплю хлеб.\n- брать → взять → to take → Я возьму словарь.\n- есть → съесть → to eat → Я съем завтрак.\n- пить → выпить → to drink → Я выпью кофе.\n- смотреть → посмотреть → to watch → Я посмотрю новый фильм.\n- звонить → позвонить → to call → Я позвоню маме."
+      },
+      "contrast": {
+        "en": "English 'I read' covers process and result; Russian needs the aspect pair читать / прочитать."
+      },
+      "examples": [
+        {
+          "l1": "I read every evening.",
+          "l2": "Я читаю каждый вечер.",
+          "hint": {
+            "en": "habit: imperfective читаю"
+          }
+        },
+        {
+          "l1": "I will write a letter tomorrow.",
+          "l2": "Я напишу письмо завтра.",
+          "hint": {
+            "en": "result: perfective напишу"
+          }
+        },
+        {
+          "l1": "She bought bread at the store.",
+          "l2": "Она купила хлеб в магазине.",
+          "hint": {
+            "en": "one-time result: купила"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Я читаю книгу вчера. (finished action)",
+        "correct": "Я прочитал книгу вчера. (finished action)",
+        "why": {
+          "en": "English-style one-verb thinking produces 'Я читаю книгу вчера' for a finished action; the completed result needs 'Я прочитал книгу вчера'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which verb of the pair читать / прочитать fits a finished result?"
+        },
+        "solution": "прочитать",
+        "accepted": []
+      },
+      "tags": [
+        "verb_aspect",
+        "aspect_imperfective",
+        "perfective_pairs"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_vrb_010",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 90,
+      "title": {
+        "en": "Can, must, want: modal words plus infinitive"
+      },
+      "summary": {
+        "en": "Modal words conjugate or agree with the subject and combine with an infinitive."
+      },
+      "explanation": {
+        "en": "English can and must never change form. Russian conjugates мочь (to be able, when circumstances allow): могу, можешь, может, можем, можете, могут, and уметь (to know how, a learned skill): умею, умеешь, умеет. Want is хотеть (to want), conjugated with a stem change. Must is often должен (obliged), a short form that agrees with the subject: должен, должна, должны (masculine, feminine, plural). Impersonal options take the dative plus an infinitive: мне нужно (I need), мне надо (I must), while можно (it is allowed) and нельзя (it is forbidden) plus an infinitive express permission and prohibition for anyone.\n\nModal words: мочь (can, circumstances), уметь (know how), and должен (obliged):\n- я → могу → умею → должен / должна\n- ты → можешь → умеешь → должен / должна\n- он/она/оно → может → умеет → должен / должна / должно\n- мы → можем → умеем → должны\n- вы → можете → умеете → должны\n- они → могут → умеют → должны"
+      },
+      "contrast": {
+        "en": "English 'I must' is one form; Russian должен, должна, должны agree with the subject."
+      },
+      "examples": [
+        {
+          "l1": "I can swim.",
+          "l2": "Я умею плавать.",
+          "hint": {
+            "en": "learned skill: умею"
+          }
+        },
+        {
+          "l1": "Can I open the window?",
+          "l2": "Можно открыть окно?",
+          "hint": {
+            "en": "можно plus infinitive"
+          }
+        },
+        {
+          "l1": "I need to work today.",
+          "l2": "Мне нужно работать сегодня.",
+          "hint": {
+            "en": "мне нужно plus infinitive"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "я должен. (said by a woman)",
+        "correct": "я должна. (said by a woman)",
+        "why": {
+          "en": "Treating must as unchangeable gives 'я должен' for a woman; she says 'я должна', and a group says 'мы должны'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the difference between мочь and уметь?"
+        },
+        "solution": "мочь — возможность, уметь — умение",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "can_must",
+        "want_modal"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_vrb_011",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 100,
+      "title": {
+        "en": "Reflexive verbs and saying your name"
+      },
+      "summary": {
+        "en": "Reflexive verbs carry an ending that English lacks, and names are told with 'they call me'."
+      },
+      "explanation": {
+        "en": "English says my name is Anna with the verb be; Russian says Меня зовут Анна (they call me Anna), literally they call me. Many Russian verbs carry the ending -ся, which English lacks: учиться (to study), заниматься (to do, to practice), мыться (to wash oneself), встречаться (to meet), называться (to be called). After a vowel the ending shortens to -сь: учусь, but учишься. The past keeps gender: учился, училась, учились (studied: he, she, they). To ask a name, Russians say Как вас зовут? (what do they call you?). The reflexive pronoun себя (oneself) has no nominative and gives себе (to oneself) and собой (by oneself).\n\nReflexive present of учиться (to study) and заниматься (to practice):\n- я → учусь → занимаюсь\n- ты → учишься → занимаешься\n- он/она/оно → учится → занимается\n- мы → учимся → занимаемся\n- вы → учитесь → занимаетесь\n- они → учатся → занимаются"
+      },
+      "contrast": {
+        "en": "English asks 'what is your name'; Russian says 'how do they call you' and puts the person in the accusative."
+      },
+      "examples": [
+        {
+          "l1": "My name is Anna.",
+          "l2": "Меня зовут Анна.",
+          "hint": {
+            "en": "зовут: they call me"
+          }
+        },
+        {
+          "l1": "What is your name?",
+          "l2": "Как вас зовут?",
+          "hint": {
+            "en": "вас, not вы"
+          }
+        },
+        {
+          "l1": "She studies at school.",
+          "l2": "Она учится в школе.",
+          "hint": {
+            "en": "учиться: она учится"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Как ты зовут?",
+        "correct": "Как тебя зовут?",
+        "why": {
+          "en": "Asking a name with English word order gives 'Как ты зовут?'; the person is the object: 'Как тебя зовут?' or 'Как вас зовут?'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you ask someone's name politely with вас?"
+        },
+        "solution": "Как вас зовут?",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "reflexive_verbs",
+        "your_name"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_vrb_012",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 110,
+      "title": {
+        "en": "Commands and polite requests"
+      },
+      "summary": {
+        "en": "Commands have an informal and a polite form, and negation keeps the imperative."
+      },
+      "explanation": {
+        "en": "English uses the bare verb for commands: read!, open! Russian builds two imperatives. The ты form ends in -й, -и or -ь: читай (read), говори (speak), скажи (say), дай (give), иди (go), будь (be), открой (open), повтори (repeat). The вы form adds -те: читайте, говорите, скажите, дайте, идите, будьте, откройте, повторите (the same commands, polite or plural); it is also the polite form for one person, usually with пожалуйста (please): Скажите, пожалуйста (tell me, please), or Извините (excuse me). Negation keeps the imperative, not the infinitive: не говори, не говорите (do not speak). Ехать (to go by vehicle) has the special imperative поезжай, поезжайте (go by vehicle).\n\nImperatives: informal ты form and polite or plural вы form:\n- читать → читай → читайте → Читай книгу.\n- говорить → говори → говорите → Говори по-русски.\n- сказать → скажи → скажите → Скажите, пожалуйста.\n- дать → дай → дайте → Дай мне книгу.\n- идти → иди → идите → Иди домой.\n- быть → будь → будьте → Будь дома в восемь.\n- открыть → открой → откройте → Откройте окно.\n- повторить → повтори → повторите → Повторите, пожалуйста.\n- ехать → поезжай → поезжайте → Поезжайте прямо."
+      },
+      "contrast": {
+        "en": "English 'don't speak' uses the same imperative; Russian keeps the imperative under negation (не говори)."
+      },
+      "examples": [
+        {
+          "l1": "Open the window, please.",
+          "l2": "Откройте окно, пожалуйста.",
+          "hint": {
+            "en": "polite вы form: откройте"
+          }
+        },
+        {
+          "l1": "Don't speak English.",
+          "l2": "Не говори по-английски.",
+          "hint": {
+            "en": "не plus imperative"
+          }
+        },
+        {
+          "l1": "Tell me, please, where the pharmacy is.",
+          "l2": "Скажите, пожалуйста, где аптека.",
+          "hint": {
+            "en": "Скажите, пожалуйста"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "не говорить (command)",
+        "correct": "не говори",
+        "why": {
+          "en": "Negating with the infinitive gives 'не говорить'; commands keep the imperative: 'не говори' or 'не говорите'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the polite вы command of открыть?"
+        },
+        "solution": "откройте",
+        "accepted": []
+      },
+      "tags": [
+        "verbs_tenses",
+        "commands_polite",
+        "requests"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_vrb_013",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 120,
+      "title": {
+        "en": "Motion verbs: going now versus going regularly"
+      },
+      "summary": {
+        "en": "Russian splits go into four verbs by foot versus vehicle and right now versus regularly."
+      },
+      "explanation": {
+        "en": "English uses one verb go for every situation. Russian splits motion four ways: идти (to go on foot, right now, one direction) versus ходить (to go on foot, regularly or round trips), and ехать (to go by vehicle, right now) versus ездить (to go by vehicle, regularly). Я иду в школу сейчас (I am walking to school now) but Я хожу в школу каждый день (I walk to school every day); Я еду в Москву (I am riding to Moscow) but Я езжу в Москву каждую неделю (I go to Moscow every week). Direction uses в (into) or на (to) plus the accusative. The future forms are пойду (I will go on foot) and поеду (I will go by vehicle).\n\nMotion verbs: идти (go on foot now), ходить (go on foot regularly), ехать (go by vehicle now), ездить (go by vehicle regularly):\n- я → иду → хожу → еду → езжу\n- ты → идёшь → ходишь → едешь → ездишь\n- он/она/оно → идёт → ходит → едет → ездит\n- мы → идём → ходим → едем → ездим\n- вы → идёте → ходите → едете → ездите\n- они → идут → ходят → едут → ездят"
+      },
+      "contrast": {
+        "en": "English 'go' is one verb; Russian splits идти (right now) from ходить (regularly)."
+      },
+      "examples": [
+        {
+          "l1": "I am going to school right now.",
+          "l2": "Я иду в школу сейчас.",
+          "hint": {
+            "en": "иду: right now, on foot"
+          }
+        },
+        {
+          "l1": "I go to school every day.",
+          "l2": "Я хожу в школу каждый день.",
+          "hint": {
+            "en": "хожу: habit, on foot"
+          }
+        },
+        {
+          "l1": "I go to Moscow every week.",
+          "l2": "Я езжу в Москву каждую неделю.",
+          "hint": {
+            "en": "езджу: habit, by vehicle"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Я хожу в школу сейчас.",
+        "correct": "Я иду в школу сейчас.",
+        "why": {
+          "en": "Using the habitual verb for right now gives 'Я хожу в школу сейчас'; the one-time motion needs 'Я иду в школу сейчас'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which verb fits 'I go to school every day' on foot?"
+        },
+        "solution": "ходить",
+        "accepted": [
+          "я хожу в школу каждый день"
+        ]
+      },
+      "tags": [
+        "verbs_tenses",
+        "motion_verbs",
+        "going_now"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_dec_001",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 10,
+      "title": {
+        "en": "Three genders and no articles"
+      },
+      "summary": {
+        "en": "Russian has no articles and sorts every noun into one of three genders."
+      },
+      "explanation": {
+        "en": "English marks nouns with a or the and has no grammatical gender. Russian has no articles at all, so книга (book) means book, a book, or the book, but every noun has one of three genders. A final consonant usually means masculine: стол (table); -а or -я means feminine: книга, семья (family); -о or -е means neuter: окно (window), море (sea). Soft sign -ь can be either: словарь (dictionary) is masculine, тетрадь (notebook) is feminine. Exceptions follow meaning or tradition: папа (dad), дядя (uncle) and мужчина (man) are masculine despite -а, and кофе (coffee) stays masculine. Learn the gender with each word, because adjectives and past verbs agree with it.\n\nGender by ending, with the main exceptions:\n- Masculine → consonant or -й → стол (table), музей (museum) → most consonant-ending nouns are masculine\n- Masculine (soft) → -ь → словарь (dictionary) → -ь can be masculine or feminine; learn it with the word\n- Feminine → -а or -я → книга (book), семья (family) → the largest gender group\n- Feminine (soft) → -ь → тетрадь (notebook) → same ending as словарь, different gender\n- Neuter → -о or -е → окно (window), море (sea) → soft -е nouns like море decline like soft stems\n- Masculine exceptions → -а or -я for male people → папа (dad), дядя (uncle), мужчина (man) → natural gender wins over the ending\n- Masculine exception → indeclinable borrowing → кофе (coffee) → standard Russian keeps кофе masculine"
+      },
+      "contrast": {
+        "en": "English has no gender and keeps articles; Russian has no articles but three genders shown by the endings."
+      },
+      "examples": [
+        {
+          "l1": "This is a book.",
+          "l2": "Это книга.",
+          "hint": {
+            "en": "no article: книга"
+          }
+        },
+        {
+          "l1": "The dictionary is on the table.",
+          "l2": "Словарь на столе.",
+          "hint": {
+            "en": "словарь is masculine"
+          }
+        },
+        {
+          "l1": "My dad is at home.",
+          "l2": "Мой папа дома.",
+          "hint": {
+            "en": "папа: masculine despite -а"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "красивая стол",
+        "correct": "красивый стол",
+        "why": {
+          "en": "Ignoring gender gives 'красивая стол'; стол is masculine, so the adjective must be 'красивый стол'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Is тетрадь masculine or feminine?"
+        },
+        "solution": "feminine (женский род)",
+        "accepted": [
+          "женский род"
+        ]
+      },
+      "tags": [
+        "nouns_articles",
+        "three_genders",
+        "articles"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_dec_002",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 20,
+      "title": {
+        "en": "Plural of nouns"
+      },
+      "summary": {
+        "en": "The plural changes the noun ending by gender and softness instead of adding one -s."
+      },
+      "explanation": {
+        "en": "English almost always adds -s: book, books. Russian changes the ending by gender and softness: стол (table) gives столы (tables), книга (book) gives книги (books), окно (window) gives окна (windows), словарь (dictionary) gives словари (dictionaries), тетрадь (notebook) gives тетради (notebooks). After г, к, х, ж, ч, ш, щ Russian writes и, never ы: книги, врачи (doctors). Several common nouns are irregular: дом (house) gives дома (houses), город (city) gives города (cities), брат (brother) gives братья (brothers), друг (friend) gives друзья (friends), человек (person) gives люди (people), ребёнок (child) gives дети (children). These plurals must be learned as pairs, because English -s gives no clue.\n\nCommon plurals, including the spelling rule and irregulars:\n- стол → столы → consonant plus -ы\n- книга → книги → -а to -и after к (spelling rule)\n- окно → окна → -о to -а\n- словарь → словари → soft -ь to -и\n- тетрадь → тетради → feminine -ь to -и\n- врач → врачи → -и after ч (spelling rule)\n- дом → дома → irregular stressed -а\n- город → города → irregular stressed -а\n- брат → братья → irregular -ья\n- друг → друзья → irregular -ья with stem change\n- человек → люди → suppletive plural (people)\n- ребёнок → дети → suppletive plural (children)"
+      },
+      "contrast": {
+        "en": "English adds -s; Russian changes the ending and writes -и after г, к, х, ж, ч, ш, щ."
+      },
+      "examples": [
+        {
+          "l1": "The books are on the table.",
+          "l2": "Книги на столе.",
+          "hint": {
+            "en": "книга: книги"
+          }
+        },
+        {
+          "l1": "My friends live in Bern.",
+          "l2": "Мои друзья живут в Берне.",
+          "hint": {
+            "en": "друг: друзья"
+          }
+        },
+        {
+          "l1": "The children are at home.",
+          "l2": "Дети дома.",
+          "hint": {
+            "en": "ребёнок: дети"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "книгы",
+        "correct": "книги",
+        "why": {
+          "en": "Adding -ы everywhere gives 'книгы' or 'врачы'; after г, к, х, ж, ч, ш, щ the plural ends in -и: 'книги', 'врачи'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the plural of друг?"
+        },
+        "solution": "друзья",
+        "accepted": []
+      },
+      "tags": [
+        "nouns_articles",
+        "plural_nouns"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_dec_003",
+      "level": "A1",
+      "category": "cases",
+      "order": 10,
+      "title": {
+        "en": "The six cases at a glance"
+      },
+      "summary": {
+        "en": "Six cases mark the role of a noun with endings, which frees up word order."
+      },
+      "explanation": {
+        "en": "English shows who does what by position: the dog bites the man is not the man bites the dog. Russian marks the role with a case ending, so the order can move. There are six cases, each with a question: nominative (кто? что? — who? what?) names the subject, accusative (кого? что?) the direct object, genitive (кого? чего?) possession, origin and absence, dative (кому? чему?) the recipient, instrumental (кем? чем?) the tool or companion, and prepositional (о ком? о чём?) place or topic after prepositions. The table shows the singular of стол (table), книга (book) and окно (window). Because endings carry the roles, Russian word order is much freer than English.\n\nThe six cases of стол (table), книга (book), and окно (window) in the singular:\n- Nominative → кто? что? → стол → книга → окно\n- Accusative → кого? что? → стол → книгу → окно\n- Genitive → кого? чего? → стола → книги → окна\n- Dative → кому? чему? → столу → книге → окну\n- Instrumental → кем? чем? → столом → книгой → окном\n- Prepositional → о ком? о чём? → о столе → о книге → об окне"
+      },
+      "contrast": {
+        "en": "English marks roles by word order; Russian marks them with six case endings."
+      },
+      "examples": [
+        {
+          "l1": "The student reads a book.",
+          "l2": "Студент читает книгу.",
+          "hint": {
+            "en": "книгу: accusative object"
+          }
+        },
+        {
+          "l1": "This is a letter from my sister.",
+          "l2": "Это письмо от сестры.",
+          "hint": {
+            "en": "от сестры: genitive"
+          }
+        },
+        {
+          "l1": "We talk about the book.",
+          "l2": "Мы говорим о книге.",
+          "hint": {
+            "en": "о книге: prepositional"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Я вижу брат.",
+        "correct": "Я вижу брата.",
+        "why": {
+          "en": "Relying on English position instead of endings gives 'Я вижу брат'; the object needs the accusative 'Я вижу брата'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which case answers the question кому? чему?"
+        },
+        "solution": "dative (дательный)",
+        "accepted": [
+          "дательный"
+        ]
+      },
+      "tags": [
+        "cases",
+        "six_cases",
+        "glance"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_dec_004",
+      "level": "A1",
+      "category": "cases",
+      "order": 20,
+      "title": {
+        "en": "Nominative and accusative: who acts, who is affected"
+      },
+      "summary": {
+        "en": "The accusative marks the direct object, and animacy decides whether it copies the genitive."
+      },
+      "explanation": {
+        "en": "English fixes the object after the verb: I see the table. Russian marks the direct object with the accusative case. Inanimate masculine nouns and all neuters look unchanged: Я вижу стол (I see the table), Я открываю окно (I open the window). Animate masculine nouns copy the genitive: Я вижу брата (I see my brother). Feminine -а changes to -у and -я to -ю: книга (book) gives книгу (book as object), неделя (week) gives неделю (week as object); feminine -ь stays: тетрадь (notebook). In the plural, animate nouns of any gender copy the genitive: Я вижу студентов (I see students), while inanimates copy the nominative. After это (this is) the noun stays nominative: Это мой брат (this is my brother).\n\nNominative (кто? что? — who? what?) versus accusative (кого? что? — whom? what?):\n- Masculine inanimate → стол → стол → Я вижу стол.\n- Masculine animate → брат → брата → Я вижу брата.\n- Feminine in -а → книга → книгу → Я читаю книгу.\n- Feminine in -а (person) → сестра → сестру → Я знаю сестру.\n- Feminine in -я → неделя → неделю → Я жду неделю.\n- Feminine in -ь → тетрадь → тетрадь → Я беру тетрадь.\n- Neuter → окно → окно → Я открываю окно.\n- Animate plural → студенты → студентов → Я вижу студентов.\n- Inanimate plural → книги → книги → Я читаю книги."
+      },
+      "contrast": {
+        "en": "English keeps 'I see the brother' unchanged; Russian animacy copies the genitive into the accusative (брата)."
+      },
+      "examples": [
+        {
+          "l1": "I see the table.",
+          "l2": "Я вижу стол.",
+          "hint": {
+            "en": "inanimate: стол unchanged"
+          }
+        },
+        {
+          "l1": "I know my sister.",
+          "l2": "Я знаю сестру.",
+          "hint": {
+            "en": "feminine: сестру"
+          }
+        },
+        {
+          "l1": "This is my brother.",
+          "l2": "Это мой брат.",
+          "hint": {
+            "en": "nominative after это"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Я вижу брат.",
+        "correct": "Я вижу брата.",
+        "why": {
+          "en": "Leaving the object unchanged like English gives 'Я вижу брат' or 'Я знаю сестра'; say 'Я вижу брата' and 'Я знаю сестру'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the accusative of брат?"
+        },
+        "solution": "брата",
+        "accepted": []
+      },
+      "tags": [
+        "cases",
+        "nominative_accusative",
+        "who_acts"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_dec_005",
+      "level": "A1",
+      "category": "cases",
+      "order": 30,
+      "title": {
+        "en": "Genitive singular: of, from, without, at someone's"
+      },
+      "summary": {
+        "en": "The genitive singular replaces English of and follows a fixed set of prepositions and negation."
+      },
+      "explanation": {
+        "en": "English uses of or 's: the roof of the house, my friend's car. Russian uses the genitive ending instead, with no extra word: masculine and neuter take -а or -я (стола, окна — of the table, of the window), feminine takes -ы or -и (книги — of the book), and -ия nouns take -ии (России — of Russia). The genitive is required after у (at), из (from inside), с (from), от (from a person), до (until), без (without), для (for), около (near), после (after) and after нет (there is no): у друга (at a friend's), из Москвы (from Moscow), без сахара (without sugar), после работы (after work). English word order cannot help here; the ending does the work.\n\nGenitive singular (кого? чего? — of whom? of what?):\n- Masculine → стол → стола → В комнате нет стола.\n- Masculine soft → словарь → словаря → У меня нет словаря.\n- Masculine animate → друг → друга → У друга есть машина.\n- Feminine → книга → книги → У меня нет книги.\n- Feminine in -ия → Россия → России → Это карта России.\n- Feminine soft → тетрадь → тетради → У меня нет тетради.\n- Neuter → окно → окна → Около окна стоит стол.\n- Feminine (mother) → мама → мамы → Это подарок для мамы.\n- Feminine (work) → работа → работы → Я иду с работы."
+      },
+      "contrast": {
+        "en": "English 'of' and 'from' use a preposition; Russian ends the noun in -а or -ы (нет книги)."
+      },
+      "examples": [
+        {
+          "l1": "I don't have a dictionary.",
+          "l2": "У меня нет словаря.",
+          "hint": {
+            "en": "нет plus genitive"
+          }
+        },
+        {
+          "l1": "This is a gift for mom.",
+          "l2": "Это подарок для мамы.",
+          "hint": {
+            "en": "для plus genitive"
+          }
+        },
+        {
+          "l1": "There is a store near the house.",
+          "l2": "Около дома есть магазин.",
+          "hint": {
+            "en": "около plus genitive"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "У меня нет книга.",
+        "correct": "У меня нет книги.",
+        "why": {
+          "en": "Keeping the nominative after нет gives 'У меня нет книга'; the genitive is required: 'У меня нет книги'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which case follows без?"
+        },
+        "solution": "genitive (родительный)",
+        "accepted": [
+          "родительный"
+        ]
+      },
+      "tags": [
+        "cases",
+        "genitive_singular",
+        "without_someone"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_dec_006",
+      "level": "A1",
+      "category": "cases",
+      "order": 40,
+      "title": {
+        "en": "Genitive plural: many, five, none"
+      },
+      "summary": {
+        "en": "Quantity words and the number five and above require the genitive plural."
+      },
+      "explanation": {
+        "en": "English says many books and five books with the same plural -s. Russian puts the noun in the genitive plural after quantity words: много книг (many books), пять столов (five tables), несколько друзей (several friends), нет времени (no time). Masculine nouns often take -ов or -ев, soft and sibilant stems take -ей, and many feminine and neuter nouns take no ending at all, sometimes with a fill vowel: окно (window) gives окон (windows), девушка (girl) gives девушек (girls), яблоко (apple) gives яблок (apples). Irregulars include людей (people), детей (children), братьев (brothers) and друзей (friends). After два, три and четыре (two, three, four) Russian uses the genitive singular instead, as the numbers block shows.\n\nGenitive plural (кого? чего? — of whom? of what?) after quantity words:\n- стол → столов → -ов after a hard consonant\n- книга → книг → zero ending for -а nouns\n- окно → окон → zero ending with a fill vowel\n- словарь → словарей → -ей for soft masculine\n- тетрадь → тетрадей → -ей for feminine -ь\n- девушка → девушек → zero ending with a fill vowel\n- яблоко → яблок → zero ending with a fill vowel\n- друг → друзей → irregular soft plural\n- брат → братьев → irregular -ьев\n- человек → людей → suppletive (people)\n- ребёнок → детей → suppletive (children)\n- место → мест → zero ending (places, seats)\n- письмо → писем → zero ending with a fill vowel"
+      },
+      "contrast": {
+        "en": "English 'five chairs' is plural; Russian uses the genitive plural after пять and above."
+      },
+      "examples": [
+        {
+          "l1": "There are many books on the table.",
+          "l2": "На столе много книг.",
+          "hint": {
+            "en": "много plus genitive plural"
+          }
+        },
+        {
+          "l1": "I have a few friends in Bern.",
+          "l2": "У меня несколько друзей в Берне.",
+          "hint": {
+            "en": "несколько plus genitive plural"
+          }
+        },
+        {
+          "l1": "They have no children.",
+          "l2": "У них нет детей.",
+          "hint": {
+            "en": "нет plus детей"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "пять столы",
+        "correct": "пять столов",
+        "why": {
+          "en": "Using the nominative plural after пять gives 'пять столы' or 'пять стола'; the genitive plural is 'пять столов'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the genitive plural of окно?"
+        },
+        "solution": "окон",
+        "accepted": []
+      },
+      "tags": [
+        "cases",
+        "genitive_plural",
+        "many_five"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_dec_007",
+      "level": "A1",
+      "category": "cases",
+      "order": 50,
+      "title": {
+        "en": "Dative: to whom, for whom"
+      },
+      "summary": {
+        "en": "The dative marks the recipient, often with no preposition at all."
+      },
+      "explanation": {
+        "en": "English marks the recipient with to: I give the book to him. Russian uses the dative ending, often with no preposition: Я даю книгу брату (I give the book to my brother), Я звоню маме (I call mom), Мне помогает друг (a friend helps me). Masculine and neuter take -у or -ю, feminine takes -е, and -ия nouns and soft -ь feminines take -и. Two prepositions govern the dative: к (toward a person), as in к врачу (to the doctor), and по (along or by a medium), as in по улице (along the street) and по телефону (by phone). Age and feelings also use the dative, as the verb blocks show.\n\nDative (кому? чему? — to whom? to what?):\n- Masculine → стол → столу → Я иду к столу.\n- Masculine animate → брат → брату → Я даю книгу брату.\n- Masculine soft → учитель → учителю → Я говорю учителю.\n- Feminine → мама → маме → Я звоню маме.\n- Feminine soft → площадь → площади → Я иду по площади.\n- Neuter → окно → окну → Я иду к окну.\n- Feminine (street) → улица → улице → Мы идём по улице.\n- Masculine (doctor) → врач → врачу → Я иду к врачу."
+      },
+      "contrast": {
+        "en": "English 'to my brother' needs 'to'; Russian marks the recipient with the dative ending alone."
+      },
+      "examples": [
+        {
+          "l1": "I give the book to my brother.",
+          "l2": "Я даю книгу брату.",
+          "hint": {
+            "en": "брату: dative recipient"
+          }
+        },
+        {
+          "l1": "A friend helps me.",
+          "l2": "Мне помогает друг.",
+          "hint": {
+            "en": "мне: dative with помогает"
+          }
+        },
+        {
+          "l1": "I call mom every day.",
+          "l2": "Я звоню маме каждый день.",
+          "hint": {
+            "en": "звонить plus dative"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "я даю книгу к брат",
+        "correct": "я даю книгу брату",
+        "why": {
+          "en": "Adding English to as a separate word gives 'я даю книгу к брат'; the recipient is plain dative: 'я даю книгу брату'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which case does к govern?"
+        },
+        "solution": "dative (дательный)",
+        "accepted": [
+          "дательный"
+        ]
+      },
+      "tags": [
+        "cases",
+        "dative_whom",
+        "whom"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_dec_008",
+      "level": "A1",
+      "category": "cases",
+      "order": 60,
+      "title": {
+        "en": "Instrumental: with, by, as"
+      },
+      "summary": {
+        "en": "The instrumental marks company, means, professions, and position after certain prepositions."
+      },
+      "explanation": {
+        "en": "English says with milk and by bus with prepositions. Russian uses the instrumental ending: masculine and neuter take -ом or -ем: столом (table), окном (window) in the instrumental; feminine takes -ой, -ей or -ёй: книгой (book), and soft feminine -ь takes -ью: тетрадью (notebook). With с (with) it names a companion: с другом (with a friend), с молоком (with milk). Without any preposition it names the means: автобусом (by bus), поездом (by train). It also marks professions and becoming: Я работаю врачом (I work as a doctor), Он стал инженером (he became an engineer). Location prepositions над (above), под (under), перед (in front of), между (between) and за (behind) take the instrumental.\n\nInstrumental (кем? чем? — with whom? with what?):\n- Masculine → стол → столом → Под столом спит кошка.\n- Masculine soft → словарь → словарём → Он пришёл с словарём.\n- Feminine → книга → книгой → Она пришла с книгой.\n- Feminine soft → тетрадь → тетрадью → Я иду с тетрадью.\n- Neuter → окно → окном → Перед окном стоит машина.\n- Masculine (friend) → друг → другом → Я иду с другом.\n- Neuter (milk) → молоко → молоком → Я пью кофе с молоком.\n- Masculine (doctor) → врач → врачом → Я работаю врачом.\n- Masculine (engineer) → инженер → инженером → Он стал инженером.\n- Masculine (bus) → автобус → автобусом → Я еду автобусом.\n- Masculine (train) → поезд → поездом → Мы едем поездом."
+      },
+      "contrast": {
+        "en": "English 'with a friend' uses a preposition; Russian puts the noun into the instrumental (с другом)."
+      },
+      "examples": [
+        {
+          "l1": "I drink coffee with milk.",
+          "l2": "Я пью кофе с молоком.",
+          "hint": {
+            "en": "с plus instrumental"
+          }
+        },
+        {
+          "l1": "She works as a doctor.",
+          "l2": "Она работает врачом.",
+          "hint": {
+            "en": "profession: врачом"
+          }
+        },
+        {
+          "l1": "We go by train.",
+          "l2": "Мы едем поездом.",
+          "hint": {
+            "en": "no preposition: поездом"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "с друг",
+        "correct": "с другом",
+        "why": {
+          "en": "Keeping the nominative after с gives 'с друг'; the instrumental is required: 'с другом'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say 'by train' without a preposition?"
+        },
+        "solution": "поездом",
+        "accepted": []
+      },
+      "tags": [
+        "cases",
+        "instrumental"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_dec_009",
+      "level": "A1",
+      "category": "cases",
+      "order": 70,
+      "title": {
+        "en": "Prepositional: in, on, about"
+      },
+      "summary": {
+        "en": "The prepositional case appears only after prepositions of place or topic."
+      },
+      "explanation": {
+        "en": "English says in Moscow and about the book with prepositions but no noun change. Russian requires the prepositional case, which never stands alone: it always follows a preposition. В (in) and на (on, at) mark location: в Москве (in Moscow), в школе (at school), на работе (at work), на почте (at the post office), на улице (outside, on the street). О or об (about) marks the topic: о книге (about the book), об окне (about the window), обо мне (about me). The ending is usually -е, but -ия, -ие and soft -ь nouns take -и: в России (in Russia). Thinking and speaking use о plus the prepositional: Я думаю о тебе (I think about you), Мы говорим о работе (we talk about work).\n\nPrepositional (о ком? о чём? — about whom? about what?), always after a preposition:\n- Masculine → стол → столе → Книга лежит на столе.\n- Masculine (museum) → музей → музее → Мы были в музее.\n- Feminine → книга → книге → Мы говорим о книге.\n- Feminine in -ия → Россия → России → Я живу в России.\n- Feminine soft → тетрадь → тетради → Я пишу в тетради.\n- Neuter → окно → окне → Мы говорим об окне.\n- Feminine (work) → работа → работе → Сейчас я на работе.\n- Feminine (post) → почта → почте → Она работает на почте.\n- Feminine (street) → улица → улице → Дети играют на улице.\n- Feminine (school) → школа → школе → Мы были в школе.\n- City → Москва → Москве → Я живу в Москве.\n- Masculine (fridge) → холодильник → холодильнике → В холодильнике есть молоко."
+      },
+      "contrast": {
+        "en": "English 'in Moscow' leaves the noun unchanged; Russian uses the prepositional (в Москве)."
+      },
+      "examples": [
+        {
+          "l1": "I live in Moscow.",
+          "l2": "Я живу в Москве.",
+          "hint": {
+            "en": "в plus prepositional"
+          }
+        },
+        {
+          "l1": "We are talking about work.",
+          "l2": "Мы говорим о работе.",
+          "hint": {
+            "en": "о plus prepositional"
+          }
+        },
+        {
+          "l1": "They are talking about me.",
+          "l2": "Они говорят обо мне.",
+          "hint": {
+            "en": "обо мне: special form"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "в Москва",
+        "correct": "в Москве",
+        "why": {
+          "en": "Leaving the noun unchanged after в gives 'в Москва' or 'о книга'; the prepositional is 'в Москве' and 'о книге'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which prepositional form fits 'in Russia'?"
+        },
+        "solution": "в России",
+        "accepted": []
+      },
+      "tags": [
+        "cases",
+        "prepositional_about"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_dec_010",
+      "level": "A1",
+      "category": "adjectives_adverbs",
+      "order": 10,
+      "title": {
+        "en": "Adjectives and demonstratives agree"
+      },
+      "summary": {
+        "en": "Adjectives and demonstratives agree with the noun in gender, number, and case."
+      },
+      "explanation": {
+        "en": "English adjectives never change: new book, new books, with the new book. Russian adjectives agree with the noun in gender, number and case: новый (new) gives новая, новое, новые; большой (big) gives большая, большое, большие; русский (Russian) gives русская, русское, русские. Case endings move too: нового (of the new) in the genitive, новой (new, feminine) for feminine forms, новым (new, instrumental) in the instrumental, о новом (about the new) in the prepositional, новых (new, plural cases) in plural cases. Demonstratives follow the same logic: этот, эта, это, эти (this, these), тот, та, то, те (that, those), and весь, вся, всё, все (all). The adjective normally stands before the noun: новая машина (a new car), русский язык (the Russian language).\n\nAdjective and demonstrative agreement by gender and number:\n- новый (new) → новая → новое → новые\n- большой (big) → большая → большое → большие\n- русский (Russian) → русская → русское → русские\n- хороший (good) → хорошая → хорошее → хорошие\n- этот (this) → эта → это → эти\n- тот (that) → та → то → те\n- весь (all) → вся → всё → все"
+      },
+      "contrast": {
+        "en": "English adjectives never change; Russian agrees in gender, number and case (новая книга)."
+      },
+      "examples": [
+        {
+          "l1": "This is my new cell phone.",
+          "l2": "Это мой новый мобильный телефон.",
+          "hint": {
+            "en": "новый agrees with телефон"
+          }
+        },
+        {
+          "l1": "I study the Russian language.",
+          "l2": "Я учу русский язык.",
+          "hint": {
+            "en": "русский agrees with язык"
+          }
+        },
+        {
+          "l1": "All my friends are here.",
+          "l2": "Все мои друзья здесь.",
+          "hint": {
+            "en": "все: plural of весь"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "новый книга",
+        "correct": "новая книга",
+        "why": {
+          "en": "Keeping adjectives flat like English gives 'новый книга'; the feminine needs 'новая книга'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the feminine form of новый?"
+        },
+        "solution": "новая",
+        "accepted": []
+      },
+      "tags": [
+        "adjectives_adverbs",
+        "adjectives_demonstratives",
+        "agree"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_dec_011",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 10,
+      "title": {
+        "en": "Possessives and one's own"
+      },
+      "summary": {
+        "en": "Possessives agree with the thing possessed, except the unchangeable his, her, and their."
+      },
+      "explanation": {
+        "en": "English my, your and his never change. Russian possessives agree with the thing possessed, not the owner: мой (my) gives мой брат, моя сестра, моё окно, мои друзья (my brother, sister, window, friends); твой (your, informal) works the same way. Наш (our) and ваш (your, plural or formal) decline too: нашего, нашей, нашим, о нашем (our in the genitive, feminine, instrumental and prepositional). A relief for English speakers: его (his), её (her) and их (their) never change at all. Свой (one's own) points back to the subject: Он любит свою работу (he loves his own job). No article comes before a possessive, and polite Ваш is capitalized: Ваш паспорт (your passport).\n\nPossessives agree with the thing possessed; его (his), её (her), их (their) never change:\n- my → мой → моя → моё → мои\n- your (informal) → твой → твоя → твоё → твои\n- our → наш → наша → наше → наши\n- your (plural or formal) → ваш → ваша → ваше → ваши\n- his / its → его → его → его → его\n- her → её → её → её → её\n- their → их → их → их → их\n- one's own → свой → своя → своё → свои"
+      },
+      "contrast": {
+        "en": "English his/her agrees with the owner; Russian его, её, их never change while мой agrees with the thing."
+      },
+      "examples": [
+        {
+          "l1": "This is my book.",
+          "l2": "Это моя книга.",
+          "hint": {
+            "en": "моя agrees with книга"
+          }
+        },
+        {
+          "l1": "Our team is big.",
+          "l2": "Наша команда большая.",
+          "hint": {
+            "en": "наша agrees with команда"
+          }
+        },
+        {
+          "l1": "He loves his (own) job.",
+          "l2": "Он любит свою работу.",
+          "hint": {
+            "en": "свой: subject's own"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "мой книга",
+        "correct": "моя книга",
+        "why": {
+          "en": "Making possessives agree with the owner gives 'мой книга' for my book; the thing possessed is feminine: 'моя книга'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which possessive never changes: мой or его?"
+        },
+        "solution": "его",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "possessives_one",
+        "own"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_dec_012",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 20,
+      "title": {
+        "en": "Personal pronouns and the formal you"
+      },
+      "summary": {
+        "en": "Russian splits you into informal, plural, and formal, and pronouns change by case."
+      },
+      "explanation": {
+        "en": "English has one word you; Russian splits it three ways. Ты (you, informal singular) takes the singular verb: ты говоришь (you speak). Вы (you, plural) takes the plural verb: вы говорите (you speak). For one person formally, Russian writes Вы capitalized but still uses the plural verb: Вы говорите по-русски? (Do you speak Russian?); the polite forms Вас, Вам, Вами and Ваш (you as object, to you, with you, your) are capitalized too. After prepositions, third-person pronouns add н-: у него (at his place), к ней (to her), с ними (with them), для неё (for her), о нём (about him). The reflexive себя (oneself) gives себе (to oneself) and собой (with oneself). Unlike Italian or Spanish, Russian keeps the subject pronoun, as English does.\n\nPersonal pronouns by case; formal Вы is explained in the text, not as a seventh person:\n- я → меня → мне, обо мне → мной\n- ты → тебя → тебе, о тебе → тобой\n- он → его → ему, о нём → им\n- она → её → ей, о ней → ею\n- оно → его → ему, о нём → им\n- мы → нас → нам, о нас → нами\n- вы → вас → вам, о вас → вами\n- они → их → им, о них → ими"
+      },
+      "contrast": {
+        "en": "English you is one form; Russian splits ты, вы and formal Вы, and the verb form follows."
+      },
+      "examples": [
+        {
+          "l1": "Do you speak Russian?",
+          "l2": "Вы говорите по-русски?",
+          "hint": {
+            "en": "formal Вы plus plural verb"
+          }
+        },
+        {
+          "l1": "You speak Russian.",
+          "l2": "Ты говоришь по-русски.",
+          "hint": {
+            "en": "ты говоришь: singular verb"
+          }
+        },
+        {
+          "l1": "I am thinking about you.",
+          "l2": "Я думаю о тебе.",
+          "hint": {
+            "en": "о тебе: prepositional"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Вы говорит.",
+        "correct": "Вы говорите.",
+        "why": {
+          "en": "Matching the verb to the meaning of formal Вы gives 'Вы говорит'; the verb stays plural: 'Вы говорите', and informal ты takes 'Ты говоришь', not 'Ты говорите'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which verb form follows formal Вы?"
+        },
+        "solution": "говорите",
+        "accepted": []
+      },
+      "tags": [
+        "pronouns",
+        "personal_pronouns",
+        "formal_you"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_dec_013",
+      "level": "A1",
+      "category": "determiners_quantifiers",
+      "order": 10,
+      "title": {
+        "en": "Numbers and the noun form after them"
+      },
+      "summary": {
+        "en": "The number decides the noun form: nominative singular, genitive singular, or genitive plural."
+      },
+      "explanation": {
+        "en": "English says two books and five books with the same plural. Russian changes the noun by the number. Один (one) agrees like an adjective: один стол, одна книга, одно окно (one table, book, window). Два or две (two), три (three) and четыре (four) take the genitive singular: два стола, две книги, три книги, четыре стола (two tables, two books, three books, four tables). Пять (five) and above take the genitive plural: пять столов (five tables). Compound numbers follow their last word: двадцать один стол, двадцать два стола, двадцать пять столов (twenty-one, twenty-two, twenty-five tables). Много (many), сколько (how many) and несколько (several) take the genitive plural. Год (year) switches to лет (years) after five: пять лет; час (hour) gives два часа but пять часов (two hours, five hours).\n\nNoun forms after один (one), два (two), пять (five), and quantity words:\n- один / одна / одно → nominative singular → один стол, одна книга, одно окно\n- два / две → genitive singular → два стола, две книги\n- три → genitive singular → три книги\n- четыре → genitive singular → четыре стола\n- пять → genitive plural → пять столов\n- десять → genitive plural → десять книг\n- двадцать один → nominative singular → двадцать один стол\n- двадцать два → genitive singular → двадцать два стола\n- двадцать пять → genitive plural → двадцать пять столов\n- много / сколько / несколько → genitive plural → много столов, несколько друзей\n- год → года after два, лет after пять → два года, пять лет\n- час → часа after два, часов after пять → два часа, пять часов"
+      },
+      "contrast": {
+        "en": "English 'two chairs' is plural; Russian uses the genitive singular after два to четыре and the genitive plural after пять."
+      },
+      "examples": [
+        {
+          "l1": "I have two books.",
+          "l2": "У меня две книги.",
+          "hint": {
+            "en": "две plus genitive singular"
+          }
+        },
+        {
+          "l1": "There are five tables here.",
+          "l2": "Здесь пять столов.",
+          "hint": {
+            "en": "пять plus genitive plural"
+          }
+        },
+        {
+          "l1": "I am twenty-five years old.",
+          "l2": "Мне двадцать пять лет.",
+          "hint": {
+            "en": "age: dative plus лет"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "два стол",
+        "correct": "два стола",
+        "why": {
+          "en": "Using one plural after every number gives 'два стол' or 'пять стола', and years need 'пять лет', not 'двадцать пять годов'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which noun form follows двадцать два?"
+        },
+        "solution": "genitive singular (двадцать два стула)",
+        "accepted": [
+          "genitive singular",
+          "родительный"
+        ]
+      },
+      "tags": [
+        "determiners_quantifiers",
+        "numbers_noun",
+        "form_after"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_prp_001",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 10,
+      "title": {
+        "en": "Place versus direction with in and on"
+      },
+      "summary": {
+        "en": "Location takes the prepositional and direction the accusative, with a fixed choice between the two prepositions."
+      },
+      "explanation": {
+        "en": "English in, at and to do not change the noun. Russian chooses between в (in, inside) and на (on, at) and then switches the case: prepositional for location, accusative for direction. Some places fixedly take на: на работе (at work), на почте (at the post office), на улице (outside), на уроке (in class), while schools, stores and cities take в: в школе (at school), в магазине (in the store), в Москве (in Moscow), в России (in Russia). The return trip pairs them: в goes with из (from inside), as in в Москву / из Москвы (to Moscow / from Moscow), and на goes with с (from), as in на работу / с работы (to work / from work). Ask где (where) for location and куда (where to) for direction.\n\nPlace versus direction with в (in) and на (on, at), and the return pairs из (from inside) and с (from):\n- Location in → в plus prepositional → Я живу в Москве.\n- Direction into → в plus accusative → Я иду в школу.\n- Location at (fixed) → на plus prepositional → Я работаю на почте.\n- Direction to (fixed) → на plus accusative → Я иду на работу.\n- Return from a в-place → из plus genitive → Я иду из школы.\n- Return from a на-place → с plus genitive → Я иду с работы.\n- Location question → где plus prepositional → Где ты живёшь?\n- Direction question → куда plus accusative → Куда ты идёшь?\n- Travel into a city → в plus accusative → Я еду в Москву.\n- Return from a city → из plus genitive → Я еду из Москвы."
+      },
+      "contrast": {
+        "en": "English 'in/on' is one word; Russian uses the prepositional for location (в школе) and the accusative for direction (в школу)."
+      },
+      "examples": [
+        {
+          "l1": "I live in Moscow.",
+          "l2": "Я живу в Москве.",
+          "hint": {
+            "en": "где: prepositional"
+          }
+        },
+        {
+          "l1": "I am going to school.",
+          "l2": "Я иду в школу.",
+          "hint": {
+            "en": "куда: accusative"
+          }
+        },
+        {
+          "l1": "She works at the post office.",
+          "l2": "Она работает на почте.",
+          "hint": {
+            "en": "на почте: fixed pairing"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Я иду в школе.",
+        "correct": "Я иду в школу.",
+        "why": {
+          "en": "Swapping location and direction gives 'Я иду в школе' or 'Я живу в Москву'; say 'Я иду в школу' and 'Я живу в Москве'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which preposition pairs with на for the return trip?"
+        },
+        "solution": "из",
+        "accepted": [
+          "из школы"
+        ]
+      },
+      "tags": [
+        "prepositions",
+        "place_direction"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_prp_002",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 20,
+      "title": {
+        "en": "Prepositions with the genitive"
+      },
+      "summary": {
+        "en": "A fixed set of common prepositions all govern the genitive case."
+      },
+      "explanation": {
+        "en": "English at, from, until, without, for, near and after are separate prepositions with no noun change. Russian serves all of them with the genitive case: у (at, by), из (from inside), с (from a surface or event), от (from a person), до (until), без (without), для (for), около (near), после (after). У plus the genitive also builds possession: У меня есть книга (I have a book). Third-person pronouns add н- after these prepositions: у него (at his place), для неё (for her). The negative нет (there is no) also takes the genitive: В городе нет музея (there is no museum in town). English speakers must remember the case, not just the preposition.\n\nGenitive prepositions and the negation нет (there is no):\n- у → at, by; possession → У меня есть книга.\n- из → from inside → Я еду из Москвы.\n- с → from a surface or event → Я иду с работы.\n- от → from a person → Я иду от врача.\n- до → until, up to → Я работаю до восьми часов.\n- без → without → Я пью кофе без сахара.\n- для → for → Это подарок для мамы.\n- около → near → Около дома есть магазин.\n- после → after → После работы я иду домой.\n- нет (negation) → there is no → В городе нет музея."
+      },
+      "contrast": {
+        "en": "English 'without sugar' leaves the noun unchanged; Russian puts it in the genitive (без сахара)."
+      },
+      "examples": [
+        {
+          "l1": "I drink coffee without sugar.",
+          "l2": "Я пью кофе без сахара.",
+          "hint": {
+            "en": "без plus genitive"
+          }
+        },
+        {
+          "l1": "I work until eight.",
+          "l2": "Я работаю до восьми часов.",
+          "hint": {
+            "en": "до plus genitive"
+          }
+        },
+        {
+          "l1": "This is a gift for her.",
+          "l2": "Это подарок для неё.",
+          "hint": {
+            "en": "для неё: н- after preposition"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "без сахар",
+        "correct": "без сахара",
+        "why": {
+          "en": "Keeping the nominative after genitive prepositions gives 'без сахар' or 'для мама'; say 'без сахара' and 'для мамы'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which case do у, из and без govern?"
+        },
+        "solution": "genitive (родительный)",
+        "accepted": [
+          "родительный"
+        ]
+      },
+      "tags": [
+        "prepositions",
+        "prepositions_genitive"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_prp_003",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 30,
+      "title": {
+        "en": "Prepositions with the dative"
+      },
+      "summary": {
+        "en": "Toward a person and along a path or medium use the dative case."
+      },
+      "explanation": {
+        "en": "English says to the doctor and along the street with no noun change. Russian к (toward) takes the dative and points to a person or place: к другу (to a friend's), к врачу (to the doctor). По (along, by) takes the dative for a path or medium: по улице (along the street), по телефону (by phone). Do not confuse the preposition with the hyphenated language adverbs по-русски (in Russian) and по-английски (in English), which are single adverbs, not case phrases. After к, third-person pronouns add н-: к нему (to him), к ней (to her), к ним (to them). The dative also carries age, feelings and liking, as other blocks show.\n\nDative prepositions к (toward) and по (along, by):\n- к → toward a person → Я иду к другу.\n- к → toward a professional → Я иду к врачу.\n- по → along, through → Мы идём по улице.\n- по → by a medium → Мы говорим по телефону.\n- по-русски / по-английски → language adverb, hyphenated → Я говорю по-русски и по-английски.\n- dative without preposition → age and feelings → Мне холодно.\n- dative without preposition → liking → Мне нравится музыка."
+      },
+      "contrast": {
+        "en": "English 'to the doctor' uses to; Russian к takes the dative (к врачу)."
+      },
+      "examples": [
+        {
+          "l1": "I am going to the doctor.",
+          "l2": "Я иду к врачу.",
+          "hint": {
+            "en": "к plus dative"
+          }
+        },
+        {
+          "l1": "We talk on the phone.",
+          "l2": "Мы говорим по телефону.",
+          "hint": {
+            "en": "по plus dative"
+          }
+        },
+        {
+          "l1": "I am going to her place.",
+          "l2": "Я иду к ней.",
+          "hint": {
+            "en": "к ней: н- after preposition"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "я иду к врач",
+        "correct": "я иду к врачу",
+        "why": {
+          "en": "Using the accusative after к gives 'я иду к врач'; the dative is required: 'я иду к врачу'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say 'to the doctor' with к?"
+        },
+        "solution": "к врачу",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions",
+        "prepositions_dative"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_prp_004",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 40,
+      "title": {
+        "en": "Prepositions with the instrumental"
+      },
+      "summary": {
+        "en": "Company and static position use the instrumental, while movement to a position switches to the accusative."
+      },
+      "explanation": {
+        "en": "English with a friend and behind the house keep the noun unchanged. Russian с (with) takes the instrumental for company: с другом (with a friend), с молоком (with milk). The location prepositions за (behind), над (above), под (under), перед (in front of) and между (between) also take the instrumental: за домом (behind the house), над столом (above the table), между домом и школой (between the house and the school). When there is movement to a position, за and под switch to the accusative: под стол (to under the table), за дом (to behind the house). Спасибо за помощь (thanks for the help) uses the accusative too. Vehicles need no preposition: автобусом (by bus), поездом (by train). С ними (with them) shows the н- after с.\n\nInstrumental prepositions, the accusative switch for direction, and bare instrumental for vehicles:\n- с → together with → Я иду с другом.\n- за → behind (location) → За домом есть сад.\n- над → above → Над столом висит лампа.\n- под → under (location) → Под столом спит кошка.\n- перед → in front of → Перед домом стоит машина.\n- между → between → Между домом и школой есть парк.\n- за plus accusative → behind (direction) → Кошка бежит за дом.\n- под plus accusative → under (direction) → Кошка бежит под стол.\n- за plus accusative → thanks for → Спасибо за помощь.\n- no preposition → by vehicle (bare instrumental) → Мы едем поездом."
+      },
+      "contrast": {
+        "en": "English 'thanks for' uses one form; Russian за takes the accusative in set phrases and the instrumental for position."
+      },
+      "examples": [
+        {
+          "l1": "I am walking with a friend.",
+          "l2": "Я иду с другом.",
+          "hint": {
+            "en": "с plus instrumental"
+          }
+        },
+        {
+          "l1": "The cat is sleeping under the table.",
+          "l2": "Кошка спит под столом.",
+          "hint": {
+            "en": "location: instrumental"
+          }
+        },
+        {
+          "l1": "Thanks for your help.",
+          "l2": "Спасибо за помощь.",
+          "hint": {
+            "en": "за plus accusative here"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "спасибо за помощью",
+        "correct": "спасибо за помощь",
+        "why": {
+          "en": "Using the instrumental after за in thanks gives 'спасибо за помощью'; the set phrase takes the accusative: 'спасибо за помощь'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which case follows под for a location?"
+        },
+        "solution": "instrumental (под столом)",
+        "accepted": [
+          "instrumental",
+          "творительный"
+        ]
+      },
+      "tags": [
+        "prepositions",
+        "prepositions_instrumental"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_prp_005",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 50,
+      "title": {
+        "en": "Time expressions and the case they need"
+      },
+      "summary": {
+        "en": "Each time expression assigns its own case to the time word."
+      },
+      "explanation": {
+        "en": "English says at eight, on Monday, in two days and two days ago. Russian assigns a case to each time pattern. В plus the accusative gives clock time and weekdays: в восемь часов (at eight), в понедельник (on Monday). В plus the prepositional gives months and years: в январе (in January), в этом году (this year); weeks use на: на этой неделе (this week), на прошлой неделе (last week). Через (in, after a span) plus the accusative means in so many days: через два дня (in two days), while назад (ago) follows the time and needs a past verb: два дня назад (two days ago). Parts of the day are instrumental adverbs: утром, днём, вечером, ночью (in the morning, afternoon, evening, night).\n\nTime expressions with their cases:\n- в понедельник → on Monday → в plus accusative → Я работаю в понедельник.\n- в восемь часов → at eight o'clock → в plus accusative → Я встаю в восемь часов.\n- в январе → in January → в plus prepositional → В январе холодно.\n- в этом году → this year → в plus prepositional → В этом году я учу русский.\n- на этой неделе → this week → на plus prepositional → На этой неделе я работаю.\n- на прошлой неделе → last week → на plus prepositional → На прошлой неделе я был в Берне.\n- с понедельника по пятницу → from Monday to Friday → с plus genitive, по plus accusative → Я работаю с понедельника по пятницу.\n- через два дня → in two days → через plus accusative → Через два дня я еду в Москву.\n- два дня назад → two days ago → accusative plus назад, past tense → Два дня назад я был дома.\n- во сколько → at what time → question word → Во сколько ты встаёшь?\n- с восьми до пяти → from eight to five → с plus genitive, до plus genitive → Я работаю с восьми до пяти.\n- утром, днём, вечером, ночью → in the morning, afternoon, evening, night → instrumental adverbs → Вечером я читаю."
+      },
+      "contrast": {
+        "en": "English 'in January' leaves the month unchanged; Russian uses the prepositional (в январе)."
+      },
+      "examples": [
+        {
+          "l1": "I get up at eight.",
+          "l2": "Я встаю в восемь часов.",
+          "hint": {
+            "en": "в plus accusative"
+          }
+        },
+        {
+          "l1": "In two days I will go to Moscow.",
+          "l2": "Через два дня я поеду в Москву.",
+          "hint": {
+            "en": "через plus accusative"
+          }
+        },
+        {
+          "l1": "Two days ago I was in Bern.",
+          "l2": "Два дня назад я был в Берне.",
+          "hint": {
+            "en": "назад plus past tense"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "в январь",
+        "correct": "в январе",
+        "why": {
+          "en": "Using в plus accusative for months gives 'в январь' for in January; the month takes the prepositional 'в январе'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say 'in two days' with через?"
+        },
+        "solution": "через два дня",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions",
+        "time_expressions",
+        "case_they"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_syn_001",
+      "level": "A1",
+      "category": "sentence_structure",
+      "order": 10,
+      "title": {
+        "en": "Word order and what goes last"
+      },
+      "summary": {
+        "en": "Case endings free up word order, and the newest information goes last."
+      },
+      "explanation": {
+        "en": "English fixes subject-verb-object and uses articles to mark old and new. Russian case endings mark the roles, so the order is freer and the newest information goes last: Мой брат живёт в Москве (my brother lives in Moscow) versus В Москве живёт мой брат (it is my brother who lives in Moscow). Adjectives stand before the noun: новая машина (a new car), русский язык (the Russian language). Это (this is) needs no verb: Это мой брат (this is my brother). Two nouns in the present take a dash: Москва — столица России (Moscow is the capital of Russia). The subject pronoun is normally stated, as in English.\n\nWord order slots and the dash between two nouns:\n- Subject → usually first → Мой брат живёт в Москве.\n- New information → last → В Москве живёт мой брат.\n- Adjective → before the noun → новая машина\n- это sentences → это first, no verb → Это мой брат.\n- Two nouns → dash between them → Москва — столица России.\n- Subject pronoun → normally stated → Я читаю книгу.\n- Place phrase → flexible, often first or last → Дома я читаю.\n- Verb → movable because cases mark roles → Книгу читает мой брат."
+      },
+      "contrast": {
+        "en": "English word order is fixed; Russian case endings free the order, new information comes last, and noun + noun takes a dash."
+      },
+      "examples": [
+        {
+          "l1": "My brother lives in Moscow.",
+          "l2": "Мой брат живёт в Москве.",
+          "hint": {
+            "en": "neutral order: place last"
+          }
+        },
+        {
+          "l1": "This is a new apartment.",
+          "l2": "Это новая квартира.",
+          "hint": {
+            "en": "это without a verb"
+          }
+        },
+        {
+          "l1": "It is my brother who lives in Moscow.",
+          "l2": "В Москве живёт мой брат.",
+          "hint": {
+            "en": "new information goes last"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Москва есть столица России.",
+        "correct": "Москва — столица России.",
+        "why": {
+          "en": "Copying fixed English order hides the emphasis, and two present-tense nouns need the dash, not 'Москва есть столица России'; write 'Москва — столица России'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Where does the new information usually go in a Russian sentence?"
+        },
+        "solution": "Am Ende des Satzes.",
+        "accepted": [
+          "at the end",
+          "last"
+        ]
+      },
+      "tags": [
+        "sentence_structure",
+        "word_order",
+        "goes_last"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_syn_002",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 10,
+      "title": {
+        "en": "Negation: not, none, and double negation"
+      },
+      "summary": {
+        "en": "Russian stacks negative words with the main negation instead of allowing only one."
+      },
+      "explanation": {
+        "en": "English allows only one negative: I see nothing or I don't see anything, never both. Russian requires the negative word and не (not) together: Я ничего не вижу (I see nothing), literally I nothing not see; Никто не пришёл (nobody came); Я никогда не был в Москве (I have never been to Moscow); Я нигде не работаю (I work nowhere). Никакой (no kind of) joins the pattern. Нет (there is no) plus the genitive denies existence: У меня нет времени (I have no time). Нельзя (it is forbidden) plus an infinitive bans an action: Здесь нельзя курить (no smoking here). English speakers must add the second negative, not drop it.\n\nNegation patterns: не (not), нет (there is no), and stacked negatives:\n- не plus verb → не directly before the verb → Я не читаю.\n- нет plus genitive → нет replaces there is no → У меня нет времени.\n- ничего не → negative word plus не → Я ничего не вижу.\n- никто не → nobody plus не → Никто не пришёл.\n- никогда не → never plus не → Я никогда не был в Москве.\n- нигде не → nowhere plus не → Я нигде не работаю.\n- никакой plus noun → agrees with the noun, negation stays → Здесь нет никакой аптеки.\n- нельзя plus infinitive → prohibition → Здесь нельзя курить."
+      },
+      "contrast": {
+        "en": "English allows one negative; Russian stacks negative words together with не (Я ничего не вижу)."
+      },
+      "examples": [
+        {
+          "l1": "I don't see anything.",
+          "l2": "Я ничего не вижу.",
+          "hint": {
+            "en": "ничего plus не"
+          }
+        },
+        {
+          "l1": "Nobody came.",
+          "l2": "Никто не пришёл.",
+          "hint": {
+            "en": "никто plus не"
+          }
+        },
+        {
+          "l1": "I have no time.",
+          "l2": "У меня нет времени.",
+          "hint": {
+            "en": "нет plus genitive"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Я ничего вижу.",
+        "correct": "Я ничего не вижу.",
+        "why": {
+          "en": "Dropping the second negative as in English gives 'Я ничего вижу' or 'Никто пришёл'; Russian needs 'Я ничего не вижу' and 'Никто не пришёл'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "How do you say 'I see nothing' with two negatives?"
+        },
+        "solution": "Я ничего не вижу.",
+        "accepted": []
+      },
+      "tags": [
+        "questions_negation",
+        "negation_not",
+        "none_double"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_syn_003",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 20,
+      "title": {
+        "en": "Questions without do"
+      },
+      "summary": {
+        "en": "Questions need no auxiliary verb: intonation or a question word does the work."
+      },
+      "explanation": {
+        "en": "English builds questions with do or does and inversion: Do you speak Russian? Russian keeps the statement order and simply raises the intonation: Ты говоришь по-русски? (Do you speak Russian?), formally Вы говорите по-русски? (the same question, polite). Question words do the rest: кто (who), что (what), когда (when), где (where, location), куда (where to, direction), почему (why), зачем (what for), как (how), сколько (how much), какой (which), чей (whose). Почему? and Зачем? can stand alone, and Какой? and Чей? ask about quality and owner. A quick echo question uses а ты? (and you?). No auxiliary verb ever appears.\n\nQuestion patterns without an auxiliary verb:\n- Yes-no question, intonation only → neutral → Ты говоришь по-русски?\n- Formal yes-no question → formal → Вы говорите по-русски?\n- кто → neutral → Кто это?\n- что → neutral → Что это?\n- где (location) → neutral → Где ты живёшь?\n- где (location) → neutral → Где туалет?\n- куда (direction) → neutral → Куда ты идёшь?\n- когда → neutral → Когда ты приедешь?\n- почему → neutral → Почему ты не работаешь?\n- зачем → neutral → Зачем ты звонишь?\n- как → neutral → Как дела?\n- сколько → neutral → Сколько это стоит?\n- какой → neutral → Какой это город?\n- чей → neutral → Чей это словарь?\n- а ты? echo question → informal → Я работаю. А ты?"
+      },
+      "contrast": {
+        "en": "English adds do for questions; Russian uses intonation or a question word and separates где (where) from куда (whither)."
+      },
+      "examples": [
+        {
+          "l1": "Where do you live?",
+          "l2": "Где ты живёшь?",
+          "hint": {
+            "en": "no do, no inversion"
+          }
+        },
+        {
+          "l1": "Where are you going?",
+          "l2": "Куда ты идёшь?",
+          "hint": {
+            "en": "куда: direction"
+          }
+        },
+        {
+          "l1": "How much does this cost?",
+          "l2": "Сколько это стоит?",
+          "hint": {
+            "en": "сколько: how much"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Где ты идёшь? (direction)",
+        "correct": "Куда ты идёшь? (direction)",
+        "why": {
+          "en": "Using где for direction gives 'Где ты идёшь?' for where are you going; direction needs 'Куда ты идёшь?'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which question word asks about direction?"
+        },
+        "solution": "куда",
+        "accepted": []
+      },
+      "tags": [
+        "questions_negation",
+        "questions_without"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_syn_004",
+      "level": "A1",
+      "category": "adjectives_adverbs",
+      "order": 20,
+      "title": {
+        "en": "Comparing things"
+      },
+      "summary": {
+        "en": "Comparatives are usually one word, and the superlative adds a separate word before the adjective."
+      },
+      "explanation": {
+        "en": "English compares with more beautiful and the most beautiful. Russian usually builds one word with -ее, -е or -ше: красивее (more beautiful), новее (newer), дороже (more expensive). Common irregulars: больше (bigger), меньше (smaller), лучше (better), хуже (worse), старше (older). The second item follows чем (than): Москва больше, чем Берн (Moscow is bigger than Bern), or stands in the genitive without чем: Мой брат старше меня (my brother is older than me). The superlative uses самый (the most) plus the adjective: самый красивый (the most beautiful); более красивый (more beautiful) is a bookish alternative. Never mark the comparison twice, as English never says more better.\n\nOne-word comparatives and the superlative with самый (the most):\n- красивый (beautiful) → красивее → Этот дом красивее.\n- новый (new) → новее → Моя машина новее.\n- дорогой (expensive) → дороже → Эта квартира дороже.\n- большой (big) → больше → Москва больше, чем Берн.\n- маленький (small) → меньше → Моя комната меньше.\n- хороший (good) → лучше → Этот магазин лучше.\n- плохой (bad) → хуже → Погода сегодня хуже.\n- старый (old) → старше → Мой брат старше меня."
+      },
+      "contrast": {
+        "en": "English 'better' and 'the best'; Russian uses более and самый only where no simple comparative or superlative exists."
+      },
+      "examples": [
+        {
+          "l1": "Moscow is bigger than Bern.",
+          "l2": "Москва больше, чем Берн.",
+          "hint": {
+            "en": "чем: than"
+          }
+        },
+        {
+          "l1": "This apartment is more expensive.",
+          "l2": "Эта квартира дороже.",
+          "hint": {
+            "en": "one-word comparative"
+          }
+        },
+        {
+          "l1": "This is the most beautiful city.",
+          "l2": "Это самый красивый город.",
+          "hint": {
+            "en": "самый plus adjective"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "более лучше",
+        "correct": "лучше",
+        "why": {
+          "en": "Doubling the comparison gives 'более лучше' or 'самый красивее'; say 'лучше' and 'самый красивый'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "What is the comparative of хороший?"
+        },
+        "solution": "лучше",
+        "accepted": []
+      },
+      "tags": [
+        "adjectives_adverbs",
+        "comparing_things"
+      ]
+    },
+    {
+      "id": "gr_a1_ru_syn_005",
+      "level": "A1",
+      "category": "conjunctions",
+      "order": 10,
+      "title": {
+        "en": "Connecting ideas: and, but, because"
+      },
+      "summary": {
+        "en": "Each conjunction has its own job, and several of them always require a comma."
+      },
+      "explanation": {
+        "en": "English and, but and because join ideas with loose comma habits. Russian splits the work: и (and) adds, а (and/but) contrasts, но (but) limits, или (or) offers a choice, and тоже and также (also) add a shared point. Потому что (because) gives the reason, поэтому (therefore) the result. Comma rules are strict: always a comma before что (that), потому что, если (if), когда (when) and который (which), and before а and но; no comma before a simple и joining two main clauses. English speakers tend to copy the English comma-free because, but Russian потому что always takes one.\n\nConjunctions, their functions, and comma behavior:\n- и → and, addition → Я читаю и пишу.\n- а → and/but, contrast → Я работаю, а он дома.\n- но → but, limitation → Я хочу, но не могу.\n- или → or → Чай или кофе?\n- тоже → also, too → Я тоже работаю.\n- также → also, as well → Я также говорю по-русски.\n- потому что → because → Я читаю, потому что это интересно.\n- поэтому → so, therefore → Я устал, поэтому я дома.\n- что → that → Я знаю, что ты дома.\n- если → if → Если будет время, я позвоню.\n- когда → when → Когда я дома, я читаю.\n- который → which, who (relative) → Это книга, которую я читаю."
+      },
+      "contrast": {
+        "en": "English 'I know that you are at home' takes no comma; Russian always puts a comma before что."
+      },
+      "examples": [
+        {
+          "l1": "I work, but he is at home.",
+          "l2": "Я работаю, а он дома.",
+          "hint": {
+            "en": "а: contrast with comma"
+          }
+        },
+        {
+          "l1": "I know that you are at home.",
+          "l2": "Я знаю, что ты дома.",
+          "hint": {
+            "en": "comma before что"
+          }
+        },
+        {
+          "l1": "I am tired, so I am at home.",
+          "l2": "Я устал, поэтому я дома.",
+          "hint": {
+            "en": "поэтому: result"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Я знаю что ты дома.",
+        "correct": "Я знаю, что ты дома.",
+        "why": {
+          "en": "Writing 'Я знаю что ты дома' without the comma copies English punctuation; Russian requires 'Я знаю, что ты дома'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "en": "Which conjunctions always take a comma before them?"
+        },
+        "solution": "что, потому что, если, когда",
+        "accepted": [
+          "что"
+        ]
+      },
+      "tags": [
+        "conjunctions",
+        "connecting_ideas",
+        "but_because"
+      ]
+    }
+  ]
+}
